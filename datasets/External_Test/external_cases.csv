@@ -1,0 +1,2 @@
+case_id,image_path,modality,diagnosis,view,source,source_case_id,notes
+case_dummy_001,E:\~Works\Cookies\fatel2\datasets\External_Test\heart\normal\case_dummy_001\image_01.png,ultrasound,Healthy,4CH,dummy_source,src_001,Dummy data for testing pipeline script
