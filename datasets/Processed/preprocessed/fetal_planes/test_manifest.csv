@@ -1,0 +1,1711 @@
+image_path,patient_id,plane,brain_plane,dataset,split
+fetal_planes/images/test/Patient00016_Plane1_1_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_2_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_3_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_4_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_5_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_6_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_7_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_8_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_9_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_10_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_11_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_12_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_13_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_14_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_15_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00016_Plane1_16_of_16.png,16,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_1_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_2_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_3_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_4_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_5_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_6_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_7_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_8_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_9_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_10_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_11_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_12_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_13_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_14_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_15_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00024_Plane1_16_of_16.png,24,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_1_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_2_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_3_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_4_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_5_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_6_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_7_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_8_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_9_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_10_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_11_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_12_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_13_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_14_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_15_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_16_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_17_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_18_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_19_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_20_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_21_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_22_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_23_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_24_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_25_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_26_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_27_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_28_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_29_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_30_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_31_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_32_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_33_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_34_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00030_Plane1_35_of_35.png,30,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_1_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_2_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_3_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_4_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_5_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_6_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_7_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_8_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_9_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_10_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_11_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_12_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_13_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_14_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_15_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_16_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_17_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_18_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_19_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_20_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_21_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_22_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_23_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_24_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_25_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_26_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00033_Plane1_27_of_27.png,33,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00044_Plane4_1_of_1.png,44,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00050_Plane4_1_of_1.png,50,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00052_Plane4_1_of_1.png,52,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00059_Plane4_1_of_1.png,59,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00066_Plane4_1_of_2.png,66,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00066_Plane4_2_of_2.png,66,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00071_Plane4_1_of_1.png,71,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00072_Plane4_1_of_2.png,72,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00072_Plane4_2_of_2.png,72,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00074_Plane4_1_of_1.png,74,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00079_Plane4_1_of_1.png,79,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00100_Plane4_1_of_1.png,100,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00116_Plane4_1_of_1.png,116,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00119_Plane4_1_of_1.png,119,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00125_Plane4_1_of_1.png,125,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00149_Plane4_1_of_1.png,149,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00164_Plane4_1_of_1.png,164,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00169_Plane4_1_of_1.png,169,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00171_Plane4_1_of_1.png,171,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00174_Plane4_1_of_2.png,174,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00174_Plane4_2_of_2.png,174,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00185_Plane4_1_of_1.png,185,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00193_Plane4_1_of_1.png,193,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00204_Plane4_1_of_1.png,204,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00211_Plane4_1_of_1.png,211,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00213_Plane4_1_of_1.png,213,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00219_Plane4_1_of_1.png,219,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00227_Plane4_1_of_1.png,227,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00238_Plane4_1_of_1.png,238,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00245_Plane4_1_of_1.png,245,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00248_Plane4_1_of_1.png,248,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00252_Plane4_1_of_1.png,252,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00255_Plane4_1_of_1.png,255,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00275_Plane4_1_of_1.png,275,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00287_Plane4_1_of_1.png,287,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00298_Plane4_1_of_1.png,298,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00299_Plane4_1_of_1.png,299,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00306_Plane4_1_of_1.png,306,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00308_Plane4_1_of_1.png,308,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00310_Plane4_1_of_1.png,310,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00311_Plane4_1_of_1.png,311,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00317_Plane4_1_of_1.png,317,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00332_Plane4_1_of_1.png,332,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00333_Plane4_1_of_1.png,333,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00340_Plane4_1_of_1.png,340,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00352_Plane4_1_of_1.png,352,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00353_Plane4_1_of_1.png,353,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00354_Plane4_1_of_1.png,354,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00355_Plane4_1_of_1.png,355,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00359_Plane4_1_of_1.png,359,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00362_Plane4_1_of_1.png,362,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00367_Plane4_1_of_1.png,367,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00372_Plane4_1_of_1.png,372,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00382_Plane4_1_of_1.png,382,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00383_Plane4_1_of_1.png,383,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00395_Plane4_1_of_1.png,395,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00406_Plane4_1_of_1.png,406,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00409_Plane4_1_of_1.png,409,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00412_Plane4_1_of_1.png,412,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00415_Plane4_1_of_1.png,415,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00416_Plane4_1_of_1.png,416,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00417_Plane4_1_of_1.png,417,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00421_Plane4_1_of_1.png,421,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00426_Plane4_1_of_1.png,426,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00439_Plane4_1_of_1.png,439,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00440_Plane4_1_of_1.png,440,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00479_Plane4_1_of_1.png,479,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00482_Plane4_1_of_1.png,482,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00483_Plane4_1_of_1.png,483,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00484_Plane4_1_of_1.png,484,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00486_Plane4_1_of_1.png,486,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00494_Plane4_1_of_1.png,494,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00495_Plane4_1_of_1.png,495,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00496_Plane4_1_of_1.png,496,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00498_Plane4_1_of_1.png,498,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00515_Plane4_1_of_1.png,515,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00523_Plane4_1_of_1.png,523,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00528_Plane4_1_of_1.png,528,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00530_Plane4_1_of_1.png,530,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00536_Plane4_1_of_1.png,536,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00544_Plane4_1_of_1.png,544,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00545_Plane4_1_of_1.png,545,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00553_Plane4_1_of_1.png,553,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00555_Plane4_1_of_1.png,555,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00568_Plane4_1_of_1.png,568,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00583_Plane4_1_of_1.png,583,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00584_Plane4_1_of_1.png,584,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00585_Plane4_1_of_1.png,585,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00586_Plane4_1_of_1.png,586,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00590_Plane4_1_of_1.png,590,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00592_Plane4_1_of_1.png,592,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00612_Plane4_1_of_1.png,612,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00618_Plane4_1_of_1.png,618,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00619_Plane4_1_of_2.png,619,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00619_Plane4_2_of_2.png,619,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00629_Plane3_1_of_1.png,629,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00629_Plane5_1_of_1.png,629,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00632_Plane4_1_of_1.png,632,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00638_Plane4_1_of_1.png,638,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane2_1_of_2.png,644,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane2_2_of_2.png,644,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane3_1_of_3.png,644,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane3_2_of_3.png,644,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane3_3_of_3.png,644,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane4_1_of_5.png,644,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane4_2_of_5.png,644,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane4_3_of_5.png,644,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane4_4_of_5.png,644,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane4_5_of_5.png,644,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane1_1_of_1.png,644,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00644_Plane6_1_of_1.png,644,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00675_Plane3_1_of_1.png,675,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00675_Plane5_1_of_1.png,675,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00678_Plane3_1_of_1.png,678,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00678_Plane5_1_of_1.png,678,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane3_1_of_3.png,694,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane3_2_of_3.png,694,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane3_3_of_3.png,694,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane4_1_of_1.png,694,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane5_1_of_1.png,694,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane6_1_of_3.png,694,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane6_2_of_3.png,694,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00694_Plane6_3_of_3.png,694,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00702_Plane3_1_of_1.png,702,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane3_1_of_5.png,706,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane3_2_of_5.png,706,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane3_3_of_5.png,706,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane3_4_of_5.png,706,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane3_5_of_5.png,706,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane4_1_of_2.png,706,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane4_2_of_2.png,706,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane6_1_of_2.png,706,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00706_Plane6_2_of_2.png,706,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane2_1_of_2.png,707,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane2_2_of_2.png,707,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_1_of_7.png,707,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_2_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_3_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_4_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_5_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_6_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane3_7_of_7.png,707,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane5_1_of_1.png,707,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00707_Plane6_1_of_1.png,707,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane3_1_of_1.png,711,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane1_1_of_1.png,711,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane6_1_of_4.png,711,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane6_2_of_4.png,711,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane6_3_of_4.png,711,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00711_Plane6_4_of_4.png,711,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane2_1_of_1.png,723,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane3_1_of_4.png,723,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane3_2_of_4.png,723,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane3_3_of_4.png,723,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane3_4_of_4.png,723,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane4_1_of_1.png,723,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane5_1_of_1.png,723,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane6_1_of_4.png,723,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane6_2_of_4.png,723,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane6_3_of_4.png,723,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00723_Plane6_4_of_4.png,723,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane2_1_of_1.png,742,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane3_1_of_4.png,742,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane3_2_of_4.png,742,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane3_3_of_4.png,742,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane3_4_of_4.png,742,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane4_1_of_2.png,742,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane4_2_of_2.png,742,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane5_1_of_1.png,742,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_1_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_2_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_3_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_4_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_5_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_6_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_7_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_8_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_9_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_10_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_11_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_12_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_13_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_14_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_15_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_16_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_17_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_18_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_19_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00742_Plane1_20_of_20.png,742,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00744_Plane3_1_of_2.png,744,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00744_Plane3_2_of_2.png,744,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00744_Plane6_1_of_2.png,744,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00744_Plane6_2_of_2.png,744,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane2_1_of_1.png,745,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane3_1_of_3.png,745,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane3_2_of_3.png,745,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane3_3_of_3.png,745,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane5_1_of_1.png,745,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane1_1_of_1.png,745,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane6_1_of_4.png,745,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane6_2_of_4.png,745,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane6_3_of_4.png,745,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00745_Plane6_4_of_4.png,745,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane2_1_of_1.png,755,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane3_1_of_2.png,755,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane3_2_of_2.png,755,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane4_1_of_2.png,755,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane4_2_of_2.png,755,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane1_1_of_1.png,755,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane6_1_of_3.png,755,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane6_2_of_3.png,755,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00755_Plane6_3_of_3.png,755,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane2_1_of_1.png,758,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane3_1_of_3.png,758,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane3_2_of_3.png,758,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane3_3_of_3.png,758,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane4_1_of_5.png,758,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane4_2_of_5.png,758,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane4_3_of_5.png,758,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane4_4_of_5.png,758,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane4_5_of_5.png,758,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane5_1_of_1.png,758,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane1_1_of_1.png,758,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane6_1_of_5.png,758,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane6_2_of_5.png,758,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane6_3_of_5.png,758,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane6_4_of_5.png,758,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00758_Plane6_5_of_5.png,758,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_1_of_6.png,765,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_2_of_6.png,765,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_3_of_6.png,765,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_4_of_6.png,765,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_5_of_6.png,765,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane3_6_of_6.png,765,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane1_1_of_1.png,765,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane6_1_of_4.png,765,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane6_2_of_4.png,765,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane6_3_of_4.png,765,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00765_Plane6_4_of_4.png,765,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane2_1_of_1.png,766,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane3_1_of_3.png,766,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane3_2_of_3.png,766,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane3_3_of_3.png,766,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane4_1_of_5.png,766,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane4_2_of_5.png,766,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane4_3_of_5.png,766,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane4_4_of_5.png,766,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane4_5_of_5.png,766,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane5_1_of_1.png,766,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane1_1_of_1.png,766,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_1_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_2_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_3_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_4_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_5_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00766_Plane6_6_of_6.png,766,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane2_1_of_1.png,775,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane3_1_of_3.png,775,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane3_2_of_3.png,775,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane3_3_of_3.png,775,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane4_1_of_1.png,775,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane5_1_of_1.png,775,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane1_1_of_1.png,775,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane6_1_of_3.png,775,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane6_2_of_3.png,775,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00775_Plane6_3_of_3.png,775,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane3_1_of_5.png,783,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane3_2_of_5.png,783,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane3_3_of_5.png,783,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane3_4_of_5.png,783,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane3_5_of_5.png,783,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00783_Plane1_1_of_1.png,783,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane2_1_of_1.png,786,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane3_1_of_3.png,786,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane3_2_of_3.png,786,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane3_3_of_3.png,786,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_1_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_2_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_3_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_4_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_5_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane4_6_of_6.png,786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane1_1_of_1.png,786,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane6_1_of_5.png,786,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane6_2_of_5.png,786,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane6_3_of_5.png,786,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane6_4_of_5.png,786,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00786_Plane6_5_of_5.png,786,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane3_1_of_3.png,788,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane3_2_of_3.png,788,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane3_3_of_3.png,788,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_1_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_2_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_3_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_4_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_5_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane4_6_of_6.png,788,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane1_1_of_1.png,788,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane6_1_of_3.png,788,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane6_2_of_3.png,788,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00788_Plane6_3_of_3.png,788,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane3_1_of_5.png,803,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane3_2_of_5.png,803,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane3_3_of_5.png,803,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane3_4_of_5.png,803,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane3_5_of_5.png,803,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane4_1_of_2.png,803,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane4_2_of_2.png,803,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane5_1_of_5.png,803,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane5_2_of_5.png,803,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane5_3_of_5.png,803,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane5_4_of_5.png,803,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane5_5_of_5.png,803,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane1_1_of_1.png,803,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_1_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_2_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_3_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_4_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_5_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_6_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_7_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_8_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_9_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_10_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_11_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00803_Plane6_12_of_12.png,803,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane3_1_of_5.png,807,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane3_2_of_5.png,807,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane3_3_of_5.png,807,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane3_4_of_5.png,807,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane3_5_of_5.png,807,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane6_1_of_4.png,807,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane6_2_of_4.png,807,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane6_3_of_4.png,807,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00807_Plane6_4_of_4.png,807,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00808_Plane3_1_of_2.png,808,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00808_Plane3_2_of_2.png,808,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane2_1_of_2.png,811,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane2_2_of_2.png,811,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane3_1_of_5.png,811,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane3_2_of_5.png,811,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane3_3_of_5.png,811,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane3_4_of_5.png,811,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane3_5_of_5.png,811,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane5_1_of_1.png,811,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane6_1_of_3.png,811,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane6_2_of_3.png,811,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane6_3_of_3.png,811,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_1_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_2_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_3_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_4_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_5_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_6_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00811_Plane1_7_of_7.png,811,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane3_1_of_2.png,817,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane3_2_of_2.png,817,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane1_1_of_1.png,817,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_1_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_2_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_3_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_4_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_5_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_6_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_7_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00817_Plane6_8_of_8.png,817,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00821_Plane3_1_of_3.png,821,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00821_Plane3_2_of_3.png,821,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00821_Plane3_3_of_3.png,821,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00821_Plane6_1_of_2.png,821,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00821_Plane6_2_of_2.png,821,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane3_1_of_2.png,825,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane3_2_of_2.png,825,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_1_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_2_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_3_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_4_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_5_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_6_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane4_7_of_7.png,825,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane1_1_of_1.png,825,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane6_1_of_5.png,825,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane6_2_of_5.png,825,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane6_3_of_5.png,825,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane6_4_of_5.png,825,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00825_Plane6_5_of_5.png,825,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane3_1_of_3.png,835,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane3_2_of_3.png,835,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane3_3_of_3.png,835,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane4_1_of_3.png,835,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane4_2_of_3.png,835,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane4_3_of_3.png,835,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane5_1_of_1.png,835,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_1_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane6_1_of_4.png,835,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane6_2_of_4.png,835,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane6_3_of_4.png,835,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane6_4_of_4.png,835,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_2_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_3_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_4_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_5_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_6_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_7_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_8_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_9_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_10_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_11_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_12_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_13_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_14_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_15_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_16_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_17_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_18_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_19_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_20_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_21_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_22_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_23_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_24_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_25_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_26_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_27_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_28_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_29_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_30_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_31_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_32_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_33_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_34_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_35_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_36_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00835_Plane1_37_of_37.png,835,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane3_1_of_4.png,839,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane3_2_of_4.png,839,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane3_3_of_4.png,839,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane3_4_of_4.png,839,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane6_1_of_2.png,839,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00839_Plane6_2_of_2.png,839,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane2_1_of_2.png,840,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane2_2_of_2.png,840,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane3_1_of_3.png,840,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane3_2_of_3.png,840,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane3_3_of_3.png,840,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane4_1_of_1.png,840,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane5_1_of_1.png,840,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00840_Plane6_1_of_1.png,840,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane3_1_of_2.png,842,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane3_2_of_2.png,842,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane6_1_of_4.png,842,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane6_2_of_4.png,842,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane6_3_of_4.png,842,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00842_Plane6_4_of_4.png,842,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane3_1_of_2.png,845,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane3_2_of_2.png,845,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane1_1_of_1.png,845,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane6_1_of_3.png,845,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane6_2_of_3.png,845,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00845_Plane6_3_of_3.png,845,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00865_Plane6_1_of_4.png,865,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00865_Plane6_2_of_4.png,865,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00865_Plane6_3_of_4.png,865,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00865_Plane6_4_of_4.png,865,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane2_1_of_2.png,868,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane2_2_of_2.png,868,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane3_1_of_2.png,868,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane3_2_of_2.png,868,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane1_1_of_4.png,868,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane1_2_of_4.png,868,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane1_3_of_4.png,868,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00868_Plane1_4_of_4.png,868,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane4_1_of_4.png,887,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane4_2_of_4.png,887,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane4_3_of_4.png,887,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane4_4_of_4.png,887,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane5_1_of_1.png,887,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane1_1_of_1.png,887,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_1_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_2_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_3_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_4_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_5_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_6_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00887_Plane6_7_of_7.png,887,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane2_1_of_1.png,889,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane3_1_of_1.png,889,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane4_1_of_4.png,889,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane4_2_of_4.png,889,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane4_3_of_4.png,889,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane4_4_of_4.png,889,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_1_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_2_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_3_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_4_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_5_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_6_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_7_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_8_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_9_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_10_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_11_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00889_Plane1_12_of_12.png,889,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane2_1_of_2.png,894,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane2_2_of_2.png,894,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_1_of_6.png,894,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_2_of_6.png,894,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_3_of_6.png,894,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_4_of_6.png,894,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_5_of_6.png,894,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane3_6_of_6.png,894,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane4_1_of_1.png,894,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane5_1_of_1.png,894,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00894_Plane6_1_of_1.png,894,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane2_1_of_1.png,899,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane3_1_of_4.png,899,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane3_2_of_4.png,899,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane3_3_of_4.png,899,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane3_4_of_4.png,899,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane1_1_of_1.png,899,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane6_1_of_3.png,899,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane6_2_of_3.png,899,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00899_Plane6_3_of_3.png,899,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane2_1_of_1.png,901,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane3_1_of_5.png,901,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane3_2_of_5.png,901,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane3_3_of_5.png,901,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane3_4_of_5.png,901,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane3_5_of_5.png,901,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_1_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_2_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_3_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_4_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_5_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_6_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_7_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_8_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane4_9_of_9.png,901,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane1_1_of_1.png,901,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane6_1_of_5.png,901,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane6_2_of_5.png,901,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane6_3_of_5.png,901,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane6_4_of_5.png,901,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00901_Plane6_5_of_5.png,901,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane3_1_of_1.png,905,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane4_1_of_3.png,905,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane4_2_of_3.png,905,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane4_3_of_3.png,905,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane5_1_of_1.png,905,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane1_1_of_1.png,905,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane6_1_of_5.png,905,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane6_2_of_5.png,905,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane6_3_of_5.png,905,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane6_4_of_5.png,905,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00905_Plane6_5_of_5.png,905,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane3_1_of_2.png,924,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane3_2_of_2.png,924,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane4_1_of_4.png,924,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane4_2_of_4.png,924,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane4_3_of_4.png,924,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane4_4_of_4.png,924,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane5_1_of_1.png,924,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane1_1_of_1.png,924,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00924_Plane6_1_of_1.png,924,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00938_Plane3_1_of_1.png,938,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00938_Plane1_1_of_1.png,938,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00938_Plane6_1_of_1.png,938,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00943_Plane4_1_of_1.png,943,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00943_Plane5_1_of_1.png,943,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00943_Plane6_1_of_1.png,943,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00947_Plane4_1_of_2.png,947,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00947_Plane4_2_of_2.png,947,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00947_Plane5_1_of_1.png,947,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00947_Plane1_1_of_1.png,947,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00947_Plane6_1_of_1.png,947,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane2_1_of_1.png,953,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane3_1_of_3.png,953,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane3_2_of_3.png,953,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane3_3_of_3.png,953,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane5_1_of_1.png,953,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00953_Plane6_1_of_1.png,953,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00966_Plane3_1_of_2.png,966,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00966_Plane3_2_of_2.png,966,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane3_1_of_4.png,969,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane3_2_of_4.png,969,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane3_3_of_4.png,969,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane3_4_of_4.png,969,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane4_1_of_4.png,969,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane4_2_of_4.png,969,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane4_3_of_4.png,969,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane4_4_of_4.png,969,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane5_1_of_1.png,969,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00969_Plane6_1_of_1.png,969,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00980_Plane1_1_of_1.png,980,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00980_Plane6_1_of_1.png,980,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00987_Plane3_1_of_3.png,987,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00987_Plane3_2_of_3.png,987,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00987_Plane3_3_of_3.png,987,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane3_1_of_4.png,999,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane3_2_of_4.png,999,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane3_3_of_4.png,999,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane3_4_of_4.png,999,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane5_1_of_1.png,999,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane6_1_of_3.png,999,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane6_2_of_3.png,999,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient00999_Plane6_3_of_3.png,999,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane2_1_of_1.png,1001,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane3_1_of_4.png,1001,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane3_2_of_4.png,1001,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane3_3_of_4.png,1001,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane3_4_of_4.png,1001,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane4_1_of_3.png,1001,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane4_2_of_3.png,1001,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane4_3_of_3.png,1001,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane5_1_of_1.png,1001,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane1_1_of_1.png,1001,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane6_1_of_3.png,1001,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane6_2_of_3.png,1001,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01001_Plane6_3_of_3.png,1001,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane2_1_of_1.png,1002,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane3_1_of_3.png,1002,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane3_2_of_3.png,1002,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane3_3_of_3.png,1002,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane4_1_of_3.png,1002,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane4_2_of_3.png,1002,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane4_3_of_3.png,1002,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane5_1_of_1.png,1002,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane1_1_of_1.png,1002,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane6_1_of_2.png,1002,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01002_Plane6_2_of_2.png,1002,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane2_1_of_1.png,1014,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane3_1_of_3.png,1014,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane3_2_of_3.png,1014,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane3_3_of_3.png,1014,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane5_1_of_1.png,1014,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane6_1_of_2.png,1014,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01014_Plane6_2_of_2.png,1014,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane2_1_of_5.png,1019,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane2_2_of_5.png,1019,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane2_3_of_5.png,1019,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane2_4_of_5.png,1019,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane2_5_of_5.png,1019,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane3_1_of_4.png,1019,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane3_2_of_4.png,1019,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane3_3_of_4.png,1019,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane3_4_of_4.png,1019,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_1_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_2_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_3_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_4_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_5_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane4_6_of_6.png,1019,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane5_1_of_3.png,1019,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane5_2_of_3.png,1019,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane5_3_of_3.png,1019,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane1_1_of_1.png,1019,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane6_1_of_4.png,1019,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane6_2_of_4.png,1019,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane6_3_of_4.png,1019,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01019_Plane6_4_of_4.png,1019,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01024_Plane2_1_of_1.png,1024,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01024_Plane3_1_of_1.png,1024,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01024_Plane6_1_of_1.png,1024,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01028_Plane3_1_of_3.png,1028,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01028_Plane3_2_of_3.png,1028,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01028_Plane3_3_of_3.png,1028,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01028_Plane5_1_of_1.png,1028,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01030_Plane3_1_of_1.png,1030,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01030_Plane5_1_of_3.png,1030,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01030_Plane5_2_of_3.png,1030,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01030_Plane5_3_of_3.png,1030,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane2_1_of_2.png,1031,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane2_2_of_2.png,1031,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane3_1_of_3.png,1031,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane3_2_of_3.png,1031,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane3_3_of_3.png,1031,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane5_1_of_1.png,1031,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane1_1_of_3.png,1031,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane6_1_of_1.png,1031,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane1_2_of_3.png,1031,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01031_Plane1_3_of_3.png,1031,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane3_1_of_3.png,1042,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane3_2_of_3.png,1042,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane3_3_of_3.png,1042,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane1_1_of_1.png,1042,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane6_1_of_2.png,1042,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01042_Plane6_2_of_2.png,1042,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01053_Plane3_1_of_2.png,1053,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01053_Plane3_2_of_2.png,1053,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01053_Plane6_1_of_2.png,1053,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01053_Plane6_2_of_2.png,1053,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01055_Plane2_1_of_1.png,1055,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01055_Plane3_1_of_2.png,1055,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01055_Plane3_2_of_2.png,1055,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01055_Plane5_1_of_1.png,1055,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01055_Plane6_1_of_1.png,1055,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane2_1_of_2.png,1058,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane2_2_of_2.png,1058,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane3_1_of_2.png,1058,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane3_2_of_2.png,1058,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane5_1_of_1.png,1058,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane6_1_of_2.png,1058,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01058_Plane6_2_of_2.png,1058,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane3_1_of_5.png,1059,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane3_2_of_5.png,1059,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane3_3_of_5.png,1059,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane3_4_of_5.png,1059,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane3_5_of_5.png,1059,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane4_1_of_4.png,1059,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane4_2_of_4.png,1059,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane4_3_of_4.png,1059,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane4_4_of_4.png,1059,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane5_1_of_1.png,1059,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane1_1_of_1.png,1059,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01059_Plane6_1_of_1.png,1059,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane2_1_of_1.png,1080,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane3_1_of_3.png,1080,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane3_2_of_3.png,1080,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane3_3_of_3.png,1080,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane5_1_of_2.png,1080,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane5_2_of_2.png,1080,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01080_Plane6_1_of_1.png,1080,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane3_1_of_3.png,1081,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane3_2_of_3.png,1081,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane3_3_of_3.png,1081,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane5_1_of_1.png,1081,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane1_1_of_1.png,1081,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01081_Plane6_1_of_1.png,1081,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01086_Plane5_1_of_1.png,1086,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01086_Plane1_1_of_1.png,1086,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01086_Plane6_1_of_1.png,1086,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane3_1_of_2.png,1089,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane3_2_of_2.png,1089,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane4_1_of_2.png,1089,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane4_2_of_2.png,1089,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane1_1_of_1.png,1089,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01089_Plane6_1_of_1.png,1089,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01091_Plane3_1_of_2.png,1091,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01091_Plane3_2_of_2.png,1091,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01091_Plane6_1_of_1.png,1091,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01104_Plane3_1_of_2.png,1104,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01104_Plane3_2_of_2.png,1104,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01108_Plane3_1_of_1.png,1108,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01108_Plane4_1_of_2.png,1108,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01108_Plane4_2_of_2.png,1108,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01108_Plane5_1_of_1.png,1108,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01109_Plane3_1_of_1.png,1109,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane3_1_of_1.png,1113,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane4_1_of_5.png,1113,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane4_2_of_5.png,1113,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane4_3_of_5.png,1113,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane4_4_of_5.png,1113,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane4_5_of_5.png,1113,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane5_1_of_2.png,1113,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane5_2_of_2.png,1113,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01113_Plane6_1_of_1.png,1113,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane3_1_of_4.png,1115,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane3_2_of_4.png,1115,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane3_3_of_4.png,1115,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane3_4_of_4.png,1115,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane5_1_of_1.png,1115,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01115_Plane1_1_of_1.png,1115,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane2_1_of_2.png,1118,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane2_2_of_2.png,1118,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_1_of_6.png,1118,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_2_of_6.png,1118,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_3_of_6.png,1118,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_4_of_6.png,1118,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_5_of_6.png,1118,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane3_6_of_6.png,1118,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane4_1_of_1.png,1118,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane5_1_of_3.png,1118,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane5_2_of_3.png,1118,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane5_3_of_3.png,1118,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane1_1_of_1.png,1118,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane6_1_of_5.png,1118,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane6_2_of_5.png,1118,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane6_3_of_5.png,1118,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane6_4_of_5.png,1118,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01118_Plane6_5_of_5.png,1118,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane3_1_of_3.png,1132,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane3_2_of_3.png,1132,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane3_3_of_3.png,1132,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane4_1_of_4.png,1132,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane4_2_of_4.png,1132,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane4_3_of_4.png,1132,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane4_4_of_4.png,1132,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane5_1_of_2.png,1132,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane5_2_of_2.png,1132,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane1_1_of_1.png,1132,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01132_Plane6_1_of_1.png,1132,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01143_Plane3_1_of_2.png,1143,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01143_Plane3_2_of_2.png,1143,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01152_Plane3_1_of_3.png,1152,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01152_Plane3_2_of_3.png,1152,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01152_Plane3_3_of_3.png,1152,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane2_1_of_1.png,1158,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane3_1_of_5.png,1158,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane3_2_of_5.png,1158,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane3_3_of_5.png,1158,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane3_4_of_5.png,1158,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane3_5_of_5.png,1158,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01158_Plane6_1_of_1.png,1158,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01164_Plane3_1_of_3.png,1164,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01164_Plane3_2_of_3.png,1164,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01164_Plane3_3_of_3.png,1164,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01164_Plane5_1_of_1.png,1164,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01164_Plane6_1_of_1.png,1164,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane2_1_of_1.png,1193,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane3_1_of_5.png,1193,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane3_2_of_5.png,1193,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane3_3_of_5.png,1193,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane3_4_of_5.png,1193,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane3_5_of_5.png,1193,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane5_1_of_1.png,1193,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01193_Plane6_1_of_1.png,1193,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01194_Plane3_1_of_1.png,1194,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01197_Plane2_1_of_1.png,1197,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01197_Plane3_1_of_3.png,1197,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01197_Plane3_2_of_3.png,1197,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01197_Plane3_3_of_3.png,1197,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01197_Plane6_1_of_1.png,1197,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01201_Plane2_1_of_1.png,1201,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01201_Plane3_1_of_1.png,1201,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01201_Plane6_1_of_1.png,1201,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01201_Plane1_1_of_1.png,1201,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane2_1_of_1.png,1202,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_1_of_7.png,1202,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_2_of_7.png,1202,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_3_of_7.png,1202,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_4_of_7.png,1202,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_5_of_7.png,1202,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_6_of_7.png,1202,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane3_7_of_7.png,1202,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane4_1_of_1.png,1202,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane5_1_of_2.png,1202,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane5_2_of_2.png,1202,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01202_Plane6_1_of_1.png,1202,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane2_1_of_1.png,1215,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane3_1_of_4.png,1215,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane3_2_of_4.png,1215,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane3_3_of_4.png,1215,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane3_4_of_4.png,1215,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane5_1_of_2.png,1215,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane5_2_of_2.png,1215,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane6_1_of_1.png,1215,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_1_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_2_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_3_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_4_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_5_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_6_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_7_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_8_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_9_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_10_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_11_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_12_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_13_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_14_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_15_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_16_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_17_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_18_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_19_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_20_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_21_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_22_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_23_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01215_Plane1_24_of_24.png,1215,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane3_1_of_3.png,1235,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane3_2_of_3.png,1235,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane3_3_of_3.png,1235,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane5_1_of_1.png,1235,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane1_1_of_1.png,1235,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane6_1_of_2.png,1235,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01235_Plane6_2_of_2.png,1235,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane2_1_of_2.png,1237,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane2_2_of_2.png,1237,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane3_1_of_2.png,1237,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane3_2_of_2.png,1237,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane4_1_of_3.png,1237,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane4_2_of_3.png,1237,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane4_3_of_3.png,1237,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane5_1_of_3.png,1237,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane5_2_of_3.png,1237,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane5_3_of_3.png,1237,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane1_1_of_1.png,1237,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane6_1_of_2.png,1237,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01237_Plane6_2_of_2.png,1237,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane3_1_of_3.png,1238,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane3_2_of_3.png,1238,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane3_3_of_3.png,1238,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane4_1_of_4.png,1238,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane4_2_of_4.png,1238,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane4_3_of_4.png,1238,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane4_4_of_4.png,1238,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane5_1_of_1.png,1238,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01238_Plane1_1_of_1.png,1238,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane2_1_of_1.png,1256,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane3_1_of_4.png,1256,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane3_2_of_4.png,1256,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane3_3_of_4.png,1256,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane3_4_of_4.png,1256,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane4_1_of_1.png,1256,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane5_1_of_2.png,1256,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01256_Plane5_2_of_2.png,1256,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01266_Plane3_1_of_2.png,1266,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01266_Plane3_2_of_2.png,1266,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01273_Plane2_1_of_1.png,1273,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01273_Plane3_1_of_2.png,1273,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01273_Plane3_2_of_2.png,1273,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01273_Plane5_1_of_1.png,1273,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01273_Plane1_1_of_1.png,1273,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane2_1_of_1.png,1274,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane3_1_of_4.png,1274,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane3_2_of_4.png,1274,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane3_3_of_4.png,1274,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane3_4_of_4.png,1274,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane4_1_of_4.png,1274,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane4_2_of_4.png,1274,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane4_3_of_4.png,1274,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane4_4_of_4.png,1274,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane5_1_of_3.png,1274,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane5_2_of_3.png,1274,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01274_Plane5_3_of_3.png,1274,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane2_1_of_1.png,1290,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane3_1_of_1.png,1290,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane5_1_of_1.png,1290,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane1_1_of_4.png,1290,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane1_2_of_4.png,1290,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane1_3_of_4.png,1290,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01290_Plane1_4_of_4.png,1290,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01302_Plane2_1_of_1.png,1302,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01302_Plane3_1_of_1.png,1302,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01302_Plane1_1_of_1.png,1302,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane3_1_of_3.png,1303,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane3_2_of_3.png,1303,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane3_3_of_3.png,1303,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane1_1_of_1.png,1303,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane6_1_of_2.png,1303,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01303_Plane6_2_of_2.png,1303,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane3_1_of_4.png,1306,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane3_2_of_4.png,1306,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane3_3_of_4.png,1306,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane3_4_of_4.png,1306,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane4_1_of_1.png,1306,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane5_1_of_1.png,1306,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01306_Plane6_1_of_1.png,1306,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01313_Plane3_1_of_2.png,1313,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01313_Plane3_2_of_2.png,1313,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01313_Plane1_1_of_1.png,1313,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01321_Plane3_1_of_1.png,1321,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane2_1_of_1.png,1327,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane3_1_of_3.png,1327,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane3_2_of_3.png,1327,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane3_3_of_3.png,1327,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane5_1_of_1.png,1327,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_1_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane6_1_of_1.png,1327,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_2_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_3_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_4_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_5_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_6_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_7_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_8_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_9_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_10_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_11_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_12_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_13_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_14_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_15_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_16_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_17_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_18_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_19_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_20_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01327_Plane1_21_of_21.png,1327,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane3_1_of_5.png,1345,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane3_2_of_5.png,1345,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane3_3_of_5.png,1345,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane3_4_of_5.png,1345,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane3_5_of_5.png,1345,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane5_1_of_1.png,1345,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01345_Plane1_1_of_1.png,1345,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01349_Plane3_1_of_3.png,1349,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01349_Plane3_2_of_3.png,1349,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01349_Plane3_3_of_3.png,1349,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01349_Plane1_1_of_2.png,1349,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01349_Plane1_2_of_2.png,1349,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01356_Plane1_1_of_1.png,1356,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01356_Plane6_1_of_4.png,1356,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01356_Plane6_2_of_4.png,1356,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01356_Plane6_3_of_4.png,1356,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01356_Plane6_4_of_4.png,1356,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01357_Plane3_1_of_1.png,1357,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01357_Plane6_1_of_2.png,1357,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01357_Plane6_2_of_2.png,1357,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane2_1_of_1.png,1365,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane3_1_of_1.png,1365,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane5_1_of_2.png,1365,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane5_2_of_2.png,1365,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_1_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane6_1_of_1.png,1365,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_2_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_3_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_4_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_5_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_6_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_7_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_8_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_9_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_10_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_11_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_12_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_13_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_14_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_15_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_16_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01365_Plane1_17_of_17.png,1365,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01371_Plane3_1_of_1.png,1371,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01371_Plane5_1_of_1.png,1371,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01376_Plane3_1_of_2.png,1376,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01376_Plane3_2_of_2.png,1376,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01376_Plane6_1_of_1.png,1376,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01379_Plane3_1_of_2.png,1379,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01379_Plane3_2_of_2.png,1379,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane2_1_of_1.png,1380,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane3_1_of_2.png,1380,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane3_2_of_2.png,1380,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane5_1_of_1.png,1380,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane6_1_of_3.png,1380,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane6_2_of_3.png,1380,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01380_Plane6_3_of_3.png,1380,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane3_1_of_2.png,1385,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane3_2_of_2.png,1385,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane1_1_of_1.png,1385,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane6_1_of_3.png,1385,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane6_2_of_3.png,1385,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01385_Plane6_3_of_3.png,1385,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01392_Plane3_1_of_2.png,1392,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01392_Plane3_2_of_2.png,1392,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01392_Plane5_1_of_1.png,1392,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01392_Plane6_1_of_1.png,1392,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane3_1_of_2.png,1404,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane3_2_of_2.png,1404,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane1_1_of_5.png,1404,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane1_2_of_5.png,1404,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane1_3_of_5.png,1404,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane1_4_of_5.png,1404,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01404_Plane1_5_of_5.png,1404,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01415_Plane2_1_of_1.png,1415,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01415_Plane3_1_of_1.png,1415,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01415_Plane1_1_of_1.png,1415,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01415_Plane6_1_of_2.png,1415,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01415_Plane6_2_of_2.png,1415,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01420_Plane2_1_of_1.png,1420,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01420_Plane3_1_of_1.png,1420,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01420_Plane5_1_of_1.png,1420,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01420_Plane1_1_of_1.png,1420,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane2_1_of_1.png,1426,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane3_1_of_4.png,1426,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane3_2_of_4.png,1426,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane3_3_of_4.png,1426,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane3_4_of_4.png,1426,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane6_1_of_1.png,1426,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_1_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_2_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_3_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_4_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_5_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_6_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01426_Plane1_7_of_7.png,1426,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01436_Plane3_1_of_2.png,1436,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01436_Plane3_2_of_2.png,1436,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01436_Plane5_1_of_1.png,1436,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01436_Plane6_1_of_1.png,1436,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane2_1_of_2.png,1441,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane2_2_of_2.png,1441,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane3_1_of_1.png,1441,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane5_1_of_1.png,1441,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_1_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_2_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_3_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_4_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_5_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01441_Plane1_6_of_6.png,1441,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane3_1_of_4.png,1453,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane3_2_of_4.png,1453,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane3_3_of_4.png,1453,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane3_4_of_4.png,1453,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane1_1_of_1.png,1453,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01453_Plane6_1_of_1.png,1453,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01458_Plane2_1_of_1.png,1458,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01458_Plane3_1_of_2.png,1458,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01458_Plane3_2_of_2.png,1458,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01458_Plane5_1_of_1.png,1458,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01458_Plane1_1_of_1.png,1458,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01459_Plane5_1_of_2.png,1459,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01459_Plane5_2_of_2.png,1459,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01459_Plane1_1_of_1.png,1459,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01459_Plane6_1_of_1.png,1459,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane5_1_of_1.png,1466,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane1_1_of_1.png,1466,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_1_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_2_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_3_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_4_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_5_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_6_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_7_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01466_Plane6_8_of_8.png,1466,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane2_1_of_1.png,1469,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane3_1_of_2.png,1469,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane3_2_of_2.png,1469,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane5_1_of_1.png,1469,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_1_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_2_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_3_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_4_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_5_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_6_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01469_Plane1_7_of_7.png,1469,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_1_of_12.png,1478,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_2_of_12.png,1478,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_3_of_12.png,1478,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_4_of_12.png,1478,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_5_of_12.png,1478,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_6_of_12.png,1478,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_7_of_12.png,1478,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_8_of_12.png,1478,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_9_of_12.png,1478,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_10_of_12.png,1478,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_11_of_12.png,1478,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane3_12_of_12.png,1478,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01478_Plane5_1_of_1.png,1478,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane2_1_of_1.png,1484,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane3_1_of_2.png,1484,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane3_2_of_2.png,1484,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane5_1_of_2.png,1484,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane5_2_of_2.png,1484,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_1_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane6_1_of_2.png,1484,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane6_2_of_2.png,1484,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_2_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_3_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_4_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_5_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_6_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_7_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_8_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_9_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_10_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_11_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_12_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_13_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_14_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_15_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01484_Plane1_16_of_16.png,1484,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane2_1_of_1.png,1487,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane3_1_of_2.png,1487,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane3_2_of_2.png,1487,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane4_1_of_2.png,1487,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane4_2_of_2.png,1487,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane5_1_of_1.png,1487,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane6_1_of_1.png,1487,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_1_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_2_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_3_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_4_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_5_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_6_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_7_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_8_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_9_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_10_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_11_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_12_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_13_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_14_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_15_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_16_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01487_Plane1_17_of_17.png,1487,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane3_1_of_5.png,1491,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane3_2_of_5.png,1491,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane3_3_of_5.png,1491,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane3_4_of_5.png,1491,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane3_5_of_5.png,1491,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane5_1_of_2.png,1491,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane5_2_of_2.png,1491,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane1_1_of_1.png,1491,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane6_1_of_2.png,1491,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01491_Plane6_2_of_2.png,1491,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01499_Plane3_1_of_4.png,1499,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01499_Plane3_2_of_4.png,1499,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01499_Plane3_3_of_4.png,1499,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01499_Plane3_4_of_4.png,1499,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01499_Plane5_1_of_1.png,1499,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane2_1_of_1.png,1505,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane3_1_of_3.png,1505,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane3_2_of_3.png,1505,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane3_3_of_3.png,1505,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane4_1_of_1.png,1505,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane5_1_of_1.png,1505,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_1_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_2_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_3_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_4_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_5_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_6_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_7_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_8_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_9_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_10_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_11_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_12_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_13_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_14_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_15_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_16_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_17_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_18_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_19_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_20_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_21_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_22_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_23_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01505_Plane1_24_of_24.png,1505,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane2_1_of_1.png,1510,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane3_1_of_4.png,1510,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane3_2_of_4.png,1510,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane3_3_of_4.png,1510,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane3_4_of_4.png,1510,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane5_1_of_1.png,1510,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_1_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_2_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_3_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_4_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_5_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_6_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_7_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_8_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_9_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_10_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_11_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01510_Plane1_12_of_12.png,1510,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane3_1_of_3.png,1525,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane3_2_of_3.png,1525,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane3_3_of_3.png,1525,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_1_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_2_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_3_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_4_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_5_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane4_6_of_6.png,1525,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01525_Plane5_1_of_1.png,1525,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane2_1_of_1.png,1527,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane3_1_of_3.png,1527,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane3_2_of_3.png,1527,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane3_3_of_3.png,1527,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane4_1_of_2.png,1527,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane4_2_of_2.png,1527,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01527_Plane6_1_of_1.png,1527,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01533_Plane2_1_of_1.png,1533,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01533_Plane3_1_of_4.png,1533,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01533_Plane3_2_of_4.png,1533,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01533_Plane3_3_of_4.png,1533,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01533_Plane3_4_of_4.png,1533,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane2_1_of_1.png,1540,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane3_1_of_2.png,1540,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane3_2_of_2.png,1540,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane1_1_of_3.png,1540,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane6_1_of_1.png,1540,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane1_2_of_3.png,1540,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01540_Plane1_3_of_3.png,1540,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01546_Plane3_1_of_3.png,1546,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01546_Plane3_2_of_3.png,1546,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01546_Plane3_3_of_3.png,1546,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01546_Plane5_1_of_1.png,1546,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01552_Plane2_1_of_1.png,1552,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01552_Plane3_1_of_2.png,1552,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01552_Plane3_2_of_2.png,1552,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01552_Plane6_1_of_1.png,1552,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01554_Plane2_1_of_1.png,1554,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01554_Plane3_1_of_1.png,1554,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01561_Plane6_1_of_1.png,1561,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane3_1_of_4.png,1565,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane3_2_of_4.png,1565,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane3_3_of_4.png,1565,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane3_4_of_4.png,1565,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane1_1_of_1.png,1565,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane6_1_of_2.png,1565,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01565_Plane6_2_of_2.png,1565,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane2_1_of_1.png,1566,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane3_1_of_3.png,1566,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane3_2_of_3.png,1566,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane3_3_of_3.png,1566,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane4_1_of_4.png,1566,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane4_2_of_4.png,1566,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane4_3_of_4.png,1566,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane4_4_of_4.png,1566,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane5_1_of_1.png,1566,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_1_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane6_1_of_4.png,1566,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane6_2_of_4.png,1566,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane6_3_of_4.png,1566,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane6_4_of_4.png,1566,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_2_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_3_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_4_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_5_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_6_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_7_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_8_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_9_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_10_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_11_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_12_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_13_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_14_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_15_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_16_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_17_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_18_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_19_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_20_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_21_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_22_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_23_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_24_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_25_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_26_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_27_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_28_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01566_Plane1_29_of_29.png,1566,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01574_Plane3_1_of_1.png,1574,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01574_Plane6_1_of_2.png,1574,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01574_Plane6_2_of_2.png,1574,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane3_1_of_4.png,1588,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane3_2_of_4.png,1588,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane3_3_of_4.png,1588,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane3_4_of_4.png,1588,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane4_1_of_1.png,1588,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane1_1_of_1.png,1588,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane6_1_of_2.png,1588,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01588_Plane6_2_of_2.png,1588,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01595_Plane3_1_of_2.png,1595,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01595_Plane3_2_of_2.png,1595,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01595_Plane5_1_of_1.png,1595,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane3_1_of_5.png,1596,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane3_2_of_5.png,1596,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane3_3_of_5.png,1596,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane3_4_of_5.png,1596,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane3_5_of_5.png,1596,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane4_1_of_3.png,1596,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane4_2_of_3.png,1596,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane4_3_of_3.png,1596,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01596_Plane5_1_of_1.png,1596,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01603_Plane2_1_of_1.png,1603,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01603_Plane3_1_of_3.png,1603,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01603_Plane3_2_of_3.png,1603,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01603_Plane3_3_of_3.png,1603,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01603_Plane5_1_of_1.png,1603,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01611_Plane3_1_of_3.png,1611,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01611_Plane3_2_of_3.png,1611,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01611_Plane3_3_of_3.png,1611,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01611_Plane5_1_of_1.png,1611,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01611_Plane1_1_of_1.png,1611,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane2_1_of_1.png,1612,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane3_1_of_3.png,1612,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane3_2_of_3.png,1612,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane3_3_of_3.png,1612,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane5_1_of_1.png,1612,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane6_1_of_3.png,1612,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane6_2_of_3.png,1612,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane6_3_of_3.png,1612,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_1_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_2_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_3_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_4_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_5_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_6_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_7_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_8_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_9_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_10_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_11_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_12_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_13_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_14_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_15_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_16_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_17_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_18_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_19_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_20_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01612_Plane1_21_of_21.png,1612,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01625_Plane4_1_of_1.png,1625,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01625_Plane6_1_of_1.png,1625,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01626_Plane3_1_of_2.png,1626,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01626_Plane3_2_of_2.png,1626,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01629_Plane2_1_of_1.png,1629,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01629_Plane3_1_of_2.png,1629,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01629_Plane3_2_of_2.png,1629,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01629_Plane5_1_of_1.png,1629,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane2_1_of_1.png,1636,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane3_1_of_2.png,1636,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane3_2_of_2.png,1636,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane5_1_of_1.png,1636,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane1_1_of_1.png,1636,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane6_1_of_3.png,1636,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane6_2_of_3.png,1636,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01636_Plane6_3_of_3.png,1636,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane2_1_of_1.png,1653,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_1_of_11.png,1653,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_2_of_11.png,1653,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_3_of_11.png,1653,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_4_of_11.png,1653,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_5_of_11.png,1653,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_6_of_11.png,1653,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_7_of_11.png,1653,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_8_of_11.png,1653,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_9_of_11.png,1653,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_10_of_11.png,1653,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane3_11_of_11.png,1653,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_1_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_2_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_3_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_4_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_5_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane4_6_of_6.png,1653,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane5_1_of_3.png,1653,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane5_2_of_3.png,1653,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane5_3_of_3.png,1653,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01653_Plane1_1_of_1.png,1653,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane2_1_of_1.png,1654,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane3_1_of_1.png,1654,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane5_1_of_1.png,1654,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_1_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane6_1_of_1.png,1654,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_2_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_3_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_4_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_5_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_6_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_7_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_8_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_9_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_10_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_11_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01654_Plane1_12_of_12.png,1654,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane3_1_of_3.png,1655,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane3_2_of_3.png,1655,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane3_3_of_3.png,1655,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane5_1_of_1.png,1655,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_1_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_2_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_3_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_4_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_5_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_6_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_7_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_8_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_9_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_10_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_11_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01655_Plane1_12_of_12.png,1655,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01658_Plane2_1_of_1.png,1658,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01658_Plane3_1_of_2.png,1658,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01658_Plane3_2_of_2.png,1658,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01658_Plane5_1_of_1.png,1658,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01665_Plane2_1_of_1.png,1665,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01665_Plane3_1_of_3.png,1665,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01665_Plane3_2_of_3.png,1665,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01665_Plane3_3_of_3.png,1665,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane2_1_of_1.png,1671,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane3_1_of_3.png,1671,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane3_2_of_3.png,1671,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane3_3_of_3.png,1671,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane4_1_of_2.png,1671,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane4_2_of_2.png,1671,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane5_1_of_1.png,1671,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane1_1_of_3.png,1671,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane1_2_of_3.png,1671,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01671_Plane1_3_of_3.png,1671,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane2_1_of_1.png,1673,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane3_1_of_1.png,1673,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane1_1_of_4.png,1673,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane1_2_of_4.png,1673,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane1_3_of_4.png,1673,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01673_Plane1_4_of_4.png,1673,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane2_1_of_3.png,1676,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane2_2_of_3.png,1676,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane2_3_of_3.png,1676,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane3_1_of_3.png,1676,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane3_2_of_3.png,1676,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane3_3_of_3.png,1676,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane5_1_of_1.png,1676,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_1_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_2_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_3_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_4_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_5_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_6_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_7_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_8_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_9_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_10_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_11_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_12_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_13_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01676_Plane1_14_of_14.png,1676,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane2_1_of_1.png,1677,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane3_1_of_3.png,1677,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane3_2_of_3.png,1677,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane3_3_of_3.png,1677,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane5_1_of_1.png,1677,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_1_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane6_1_of_1.png,1677,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_2_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_3_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_4_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_5_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_6_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_7_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_8_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01677_Plane1_9_of_9.png,1677,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane2_1_of_2.png,1712,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane2_2_of_2.png,1712,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane3_1_of_5.png,1712,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane3_2_of_5.png,1712,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane3_3_of_5.png,1712,Fetal brain,Other,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane3_4_of_5.png,1712,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane3_5_of_5.png,1712,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane4_1_of_1.png,1712,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane5_1_of_1.png,1712,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01712_Plane6_1_of_1.png,1712,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane2_1_of_1.png,1718,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane3_1_of_4.png,1718,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane3_2_of_4.png,1718,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane3_3_of_4.png,1718,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane3_4_of_4.png,1718,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane4_1_of_2.png,1718,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane4_2_of_2.png,1718,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane5_1_of_1.png,1718,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane6_1_of_2.png,1718,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01718_Plane6_2_of_2.png,1718,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01720_Plane2_1_of_1.png,1720,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01720_Plane3_1_of_1.png,1720,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01720_Plane4_1_of_1.png,1720,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01720_Plane5_1_of_1.png,1720,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01720_Plane6_1_of_1.png,1720,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01727_Plane2_1_of_1.png,1727,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01727_Plane3_1_of_2.png,1727,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01727_Plane3_2_of_2.png,1727,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01727_Plane5_1_of_1.png,1727,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01735_Plane3_1_of_2.png,1735,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01735_Plane3_2_of_2.png,1735,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01735_Plane6_1_of_1.png,1735,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane2_1_of_1.png,1736,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane3_1_of_2.png,1736,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane3_2_of_2.png,1736,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane1_1_of_1.png,1736,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane6_1_of_2.png,1736,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01736_Plane6_2_of_2.png,1736,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane2_1_of_1.png,1738,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane3_1_of_2.png,1738,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane3_2_of_2.png,1738,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane5_1_of_1.png,1738,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane1_1_of_2.png,1738,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01738_Plane1_2_of_2.png,1738,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01739_Plane2_1_of_1.png,1739,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01739_Plane3_1_of_3.png,1739,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01739_Plane3_2_of_3.png,1739,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01739_Plane3_3_of_3.png,1739,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01739_Plane5_1_of_1.png,1739,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01755_Plane5_1_of_1.png,1755,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01755_Plane1_1_of_1.png,1755,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane2_1_of_1.png,1773,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane3_1_of_2.png,1773,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane3_2_of_2.png,1773,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane5_1_of_1.png,1773,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane1_1_of_1.png,1773,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane6_1_of_5.png,1773,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane6_2_of_5.png,1773,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane6_3_of_5.png,1773,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane6_4_of_5.png,1773,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01773_Plane6_5_of_5.png,1773,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane2_1_of_2.png,1780,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane2_2_of_2.png,1780,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane3_1_of_3.png,1780,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane3_2_of_3.png,1780,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane3_3_of_3.png,1780,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01780_Plane5_1_of_1.png,1780,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane3_1_of_2.png,1782,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane3_2_of_2.png,1782,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane5_1_of_2.png,1782,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane5_2_of_2.png,1782,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane1_1_of_1.png,1782,Other,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_1_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_2_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_3_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_4_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_5_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01782_Plane6_6_of_6.png,1782,Fetal thorax,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane2_1_of_1.png,1786,Fetal abdomen,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane3_1_of_3.png,1786,Fetal brain,Trans-cerebellum,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane3_2_of_3.png,1786,Fetal brain,Trans-ventricular,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane3_3_of_3.png,1786,Fetal brain,Trans-thalamic,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane4_1_of_3.png,1786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane4_2_of_3.png,1786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane4_3_of_3.png,1786,Maternal cervix,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane5_1_of_1.png,1786,Fetal femur,Not A Brain,fetal_planes,test
+fetal_planes/images/test/Patient01786_Plane6_1_of_1.png,1786,Fetal thorax,Not A Brain,fetal_planes,test
