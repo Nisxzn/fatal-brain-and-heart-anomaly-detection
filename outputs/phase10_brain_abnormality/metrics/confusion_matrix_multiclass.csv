@@ -1,0 +1,17 @@
+,normal,mild-ventriculomegaly,moderate-ventriculomegaly,encephalocele,arachnoid-cyst,cerebellah-hypoplasia,severe-ventriculomegaly,polencephaly,colphocephaly,intracranial-hemorrdge,anold-chiari-malformation,m-magna,hydracenphaly,holoprosencephaly,intracranial-tumor,vein-of-galen
+normal,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+mild-ventriculomegaly,0,20,1,0,0,0,1,0,0,0,0,1,0,0,0,0
+moderate-ventriculomegaly,0,0,14,0,0,1,1,0,0,0,0,0,0,0,0,0
+encephalocele,0,1,0,13,0,0,0,0,0,0,0,0,0,0,0,0
+arachnoid-cyst,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0
+cerebellah-hypoplasia,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0
+severe-ventriculomegaly,0,0,1,0,0,0,4,0,0,0,0,0,0,0,0,0
+polencephaly,0,1,0,0,0,0,0,11,0,0,0,1,0,0,0,0
+colphocephaly,1,1,2,0,1,0,0,0,8,0,0,0,0,0,0,0
+intracranial-hemorrdge,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0
+anold-chiari-malformation,0,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0
+m-magna,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0
+hydracenphaly,0,0,1,0,0,0,0,0,0,0,0,0,2,0,0,0
+holoprosencephaly,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+intracranial-tumor,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+vein-of-galen,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

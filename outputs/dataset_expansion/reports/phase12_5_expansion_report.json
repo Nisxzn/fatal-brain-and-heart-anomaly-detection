@@ -1,0 +1,75 @@
+{
+  "audit_metadata": {
+    "date": "2026-09-09",
+    "raw_source": "datasets/Raw/FeEcho4D.zip",
+    "raw_zip_untouched": true,
+    "existing_checkpoints_untouched": true
+  },
+  "zip_inventory": {
+    "total_entries": 883606,
+    "compressed_size_gb": 10.37,
+    "uncompressed_size_gb": 11.46,
+    "total_patients": 102,
+    "annotated_patients": 52,
+    "unannotated_patients": 50,
+    "total_images": 130277,
+    "total_masks": 68265,
+    "total_scribbles": 682650,
+    "total_meshes": 1845,
+    "total_mp4_videos": 52,
+    "total_bbox_csv": 52,
+    "total_cfg_files": 102
+  },
+  "cohort_statistics": {
+    "annotated_diagnoses": {
+      "healthy": 47,
+      "dTGA": 3,
+      "ToF": 2
+    },
+    "unannotated_diagnoses": {
+      "healthy": 47,
+      "ToF": 3
+    },
+    "combined_diagnoses": {
+      "healthy": 94,
+      "ToF": 5,
+      "dTGA": 3
+    },
+    "total_healthy": 94,
+    "total_chd": 8
+  },
+  "temporal_statistics": {
+    "spatial_slices_per_volume": 37,
+    "annotated_frames_range": [
+      19,
+      40
+    ],
+    "annotated_frames_mean": 35.5,
+    "unannotated_frames_range": [
+      15,
+      40
+    ],
+    "unannotated_frames_mean": 33.5,
+    "total_3d_temporal_volumes": 3519,
+    "frames_used_phase7": 3848,
+    "frames_used_phase8": 520,
+    "unused_annotated_2d_frames": 64417,
+    "unused_unannotated_2d_frames": 62012,
+    "total_unused_2d_frames": 126429
+  },
+  "mask_findings": {
+    "mask_availability": "All 52 annotated patients have masks for EVERY slice and EVERY temporal frame",
+    "total_available_masks": 68265,
+    "currently_used_masks": 3848,
+    "unused_available_masks": 64417,
+    "structures_labeled": [
+      "LV (Left Ventricle)",
+      "MYO (Myocardium)"
+    ],
+    "unannotated_set_masks": 0
+  },
+  "decision_and_verdict": {
+    "recommendation": "A. KEEP CURRENT DATASET AND CONTINUE (with selective extraction reserved as future work)",
+    "scientific_rationale": "Extracting more frames from the same 52 patients multiplies image count by ~17x but does NOT increase the number of independent CHD patients (remains 5). Adding the unannotated cohort adds 47 healthy and only 3 ToF patients, lacking segmentation masks and ED/ES labels. For an exploratory IEEE paper, rigorous disclosure of the 52-patient benchmark is scientifically superior to artificial frame inflation."
+  }
+}

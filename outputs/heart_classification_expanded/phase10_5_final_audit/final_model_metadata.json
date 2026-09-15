@@ -1,0 +1,21 @@
+{
+  "selected_model": "Phase 10-A Unweighted",
+  "source_checkpoint": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification_expanded\\phase10\\A_unweighted\\checkpoints\\best.pth",
+  "frozen_checkpoint": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth",
+  "architecture": "EfficientNet-B0 Image-Only (224x224 RGB)",
+  "loss_function": "Unweighted CrossEntropyLoss",
+  "training_dataset": "Expanded Train v1 (FeEcho4D Train + CARDIUM Train, 3,946 images, 192 patients)",
+  "validation_dataset": "Expanded Validation v1 (883 images, 41 patients)",
+  "final_threshold": 0.5,
+  "validation_f1": 0.8526522593320236,
+  "validation_auc": 0.9690021231422505,
+  "cardium_image_sensitivity": 0.8211382113821138,
+  "cardium_image_specificity": 0.6573426573426573,
+  "cardium_patient_sensitivity": 0.9090909090909091,
+  "cardium_patient_specificity": 0.7727272727272727,
+  "fecho_patient_auc": 1.0,
+  "selection_reason": "Phase 10-A Unweighted removes artificial class-weight logit displacement, achieving the lowest calibration error (ECE 0.0248), highest cross-dataset CARDIUM AUC (0.7874), and an unprecedented surge in CARDIUM Healthy patient specificity from 18.18% to 77.27% (+59.09% absolute gain) while maintaining 90.91% CHD sensitivity and 100% patient AUC on FeEcho4D.",
+  "model_hash_sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+  "freeze_date": "2026-09-12 10:21:11",
+  "experiment_version": "Phase 10.5"
+}

@@ -1,0 +1,16 @@
+Category,Item,Count,Details
+Overall,Total Entries in ZIP,883606,All files and directory records
+Overall,Compressed Size (GB),10.37,"11,135,166,400 bytes"
+Overall,Uncompressed Size (GB),11.46,"12,306,447,787 bytes"
+Cohort,Total Independent Patients,102,52 Annotated + 50 Unannotated
+Cohort,Annotated Patients,52,"Patient001 to Patient052 (47 Healthy, 3 dTGA, 2 ToF)"
+Cohort,Unannotated Patients,50,"Patient101 to Patient200 (47 Healthy, 3 ToF)"
+Cohort,Total Healthy Patients,94,47 Annotated + 47 Unannotated
+Cohort,Total CHD Patients,8,"5 Annotated (3 dTGA, 2 ToF) + 3 Unannotated (3 ToF)"
+Files,Ultrasound Image Frames (.png),130277,"68,265 Annotated + 62,012 Unannotated"
+Files,Segmentation Masks (.png),68265,"Available for ALL 68,265 Annotated images"
+Files,Scribble Annotations (.png),682650,10 scribble types per slice/frame (Annotated only)
+Files,3D Ventricular Meshes (.obj),1845,3D surface meshes per temporal phase (Annotated only)
+Files,Cine Video Files (.mp4),52,1 pre-rendered cineloop video per Annotated patient
+Files,Bounding Box Files (.csv),52,1 bounding box CSV per Annotated patient
+Files,Configuration Files (.cfg),102,1 metadata config file per patient (all 102)

@@ -1,0 +1,79 @@
+{
+    "timestamp": "2026-09-09T17:09:12.204079",
+    "phase_status": "PASS WITH LIMITATIONS",
+    "dataset_test_cohort": "52 annotated patients (47 Healthy, 5 CHD), case-level leakage-safe split for brain",
+    "heart_segmentation_failures": [
+        {
+            "fact": "Segmentation Dice scores: [0.9872475240167182, 0.8899179049969925, 0.6623536662820664]",
+            "likely_explanation": "Segmentation model generally performed well, but edge cases might have poor MYO segmentation."
+        }
+    ],
+    "heart_image_classification_failures": [
+        {
+            "observation": "Patient051 analysis",
+            "fact": "Patient051 predicted as 1",
+            "likely_explanation": "Anatomical similarity with healthy cases or limited examples of ToF in training."
+        }
+    ],
+    "heart_video_failures": [
+        {
+            "patient": "Patient047",
+            "fact": "Ground truth Healthy (0), predicted as 1 with prob 0.69",
+            "possible_explanation": "Temporal instability or confounding background attention."
+        },
+        {
+            "patient": "Patient051",
+            "fact": "Ground truth CHD (ToF, 1), predicted as 0 with prob 0.42",
+            "likely_explanation": "Class imbalance and limited pathological patients. The model might have weak cardiac representation for ToF specifically."
+        }
+    ],
+    "brain_plane_failures": [
+        {
+            "fact": "Evaluated 6-plane classification and brain subplane classification.",
+            "likely_explanation": "Errors likely concentrated in visually similar planes."
+        }
+    ],
+    "brain_abnormality_failures": [
+        {
+            "fact": "Rare classes have zero-support.",
+            "likely_explanation": "Low-support classes naturally have zero test samples or incorrect predictions due to lack of training data, this is not a model failure per se but a dataset limitation."
+        }
+    ],
+    "cross_phase_observations": [
+        {
+            "observation": "Correlation between heart segmentation and ROI-guided failures",
+            "possible_explanation": "Poor MYO segmentation might slightly degrade ROI-guided performance in boundary-heavy frames."
+        }
+    ],
+    "error_taxonomy": [
+        {
+            "category": "Class imbalance",
+            "evidence": "Low recall on CHD in images/video."
+        },
+        {
+            "category": "Limited pathological patients",
+            "evidence": "Only 1 CHD test patient (Patient051 ToF) in FeEcho4D."
+        },
+        {
+            "category": "Patient-specific variation",
+            "evidence": "Patient047 falsely predicted as CHD despite being healthy."
+        },
+        {
+            "category": "Low-support class",
+            "evidence": "Many brain abnormality classes have 0 test support."
+        }
+    ],
+    "major_limitations": [],
+    "minor_limitations": [],
+    "future_improvements": [
+        "Collect more pathological videos for ToF, dTGA, etc.",
+        "Implement temporal smoothing for video analysis.",
+        "Improve dataset balance."
+    ],
+    "must_fix_issues": [],
+    "acceptable_limitations": [
+        "Small test set for CHD (N=1)",
+        "Zero-support brain abnormality classes",
+        "Absence of patient IDs in brain dataset"
+    ]
+}

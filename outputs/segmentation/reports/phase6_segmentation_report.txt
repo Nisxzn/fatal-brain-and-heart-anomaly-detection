@@ -1,0 +1,26 @@
+PHASE 6: FEECHO4D HEART SEGMENTATION REPORT
+=========================================
+Model: PyTorch U-Net (Init Features: 16)
+Loss: Dice Loss + Cross Entropy
+Epochs: 5
+Batch Size: 4
+
+Test Results:
+-------------
+Left Ventricle (LV)
+- Dice: 0.8899
+- IoU:  0.8017
+- Precision: 0.9126
+- Recall: 0.8683
+
+Myocardium (MYO)
+- Dice: 0.6624
+- IoU:  0.4952
+- Precision: 0.6352
+- Recall: 0.6920
+
+Mean Foreground Dice: 0.7761
+Mean Foreground IoU:  0.6484
+
+STATUS: 
+The segmentation model is READY for Phase 7 (Heart Abnormality Classification and downstream tasks).

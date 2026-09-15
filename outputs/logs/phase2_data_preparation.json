@@ -1,0 +1,33 @@
+{
+    "fecho4d": {
+        "train_patients": 36,
+        "val_patients": 8,
+        "test_patients": 8,
+        "train_images": 2664,
+        "val_images": 592,
+        "test_images": 592,
+        "train_chd_patients": 3,
+        "val_chd_patients": 1,
+        "test_chd_patients": 1
+    },
+    "fetal_planes": {
+        "train_patients": 1254,
+        "val_patients": 269,
+        "test_patients": 269,
+        "train_images": 9029,
+        "val_images": 1661,
+        "test_images": 1710
+    },
+    "brain_abnormalities": {
+        "total_images_original": 1768,
+        "total_case_clusters": 870,
+        "train_cases": 609,
+        "val_cases": 130,
+        "test_cases": 131
+    },
+    "cross_dataset_leakage": {
+        "fecho4d_vs_fetal_planes": 0,
+        "fecho4d_vs_brain_abnormalities": 0,
+        "fetal_planes_vs_brain_abnormalities": 0
+    }
+}

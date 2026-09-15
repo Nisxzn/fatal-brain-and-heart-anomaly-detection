@@ -1,0 +1,45 @@
+======================================================================
+PHASE 9: FETAL BRAIN PLANE CLASSIFICATION — FINAL REPORT
+======================================================================
+
+Primary Task: 6 Anatomical Planes
+Accuracy:    94.21%
+Macro F1:    0.9304
+Weighted F1: 0.9426
+
+                 precision    recall  f1-score   support
+
+    Fetal brain     0.9978    0.9891    0.9934       458
+   Fetal thorax     0.9194    0.9767    0.9472       257
+  Fetal abdomen     0.8435    0.9700    0.9023       100
+    Fetal femur     0.7412    0.9767    0.8428       129
+Maternal cervix     0.9923    1.0000    0.9961       257
+          Other     0.9727    0.8389    0.9008       509
+
+       accuracy                         0.9421      1710
+      macro avg     0.9111    0.9586    0.9304      1710
+   weighted avg     0.9493    0.9421    0.9426      1710
+
+
+Secondary Task: 4 Brain Sub-Planes
+Accuracy:    73.58%
+Macro F1:    0.6818
+Weighted F1: 0.7369
+
+                   precision    recall  f1-score   support
+
+   Trans-thalamic     0.8902    0.6109    0.7246       239
+ Trans-cerebellum     0.7609    0.9375    0.8400       112
+Trans-ventricular     0.5906    0.8427    0.6944        89
+            Other     0.3793    0.6111    0.4681        18
+
+         accuracy                         0.7358       458
+        macro avg     0.6552    0.7505    0.6818       458
+     weighted avg     0.7803    0.7358    0.7369       458
+
+
+Artifacts Generated:
+ - Best Checkpoint: E:\~Works\Cookies\fatel2\outputs\brain_plane_classification\checkpoints\best_model.pth
+ - Test Metrics:    E:\~Works\Cookies\fatel2\outputs\brain_plane_classification\metrics\phase9_test_metrics.json
+ - Plane Confusion: E:\~Works\Cookies\fatel2\outputs\brain_plane_classification\metrics\confusion_matrix_plane.csv
+ - Brain Confusion: E:\~Works\Cookies\fatel2\outputs\brain_plane_classification\metrics\confusion_matrix_brain.csv

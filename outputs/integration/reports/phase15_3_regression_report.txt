@@ -1,0 +1,17 @@
+======================================================================
+PHASE 15.3 ROUTING REGRESSION VALIDATION REPORT
+======================================================================
+Timestamp: 2026-09-11 09:34:51
+Overall Status: PASS
+
+[PASS] TEST_1_normal_heart
+  Details: {'status': 'PASS', 'predicted_modality': 'HEART', 'heart_validity': 'VALID', 'brain_validity': 'INVALID'}
+[PASS] TEST_2_abnormal_heart_chd
+  Details: {'status': 'PASS', 'predicted_modality': 'HEART', 'heart_validity': 'VALID', 'brain_validity': 'INVALID'}
+[PASS] TEST_3_normal_brain
+  Details: {'status': 'PASS', 'predicted_modality': 'BRAIN', 'heart_validity': 'INVALID', 'brain_validity': 'VALID'}
+[PASS] TEST_4_unsupported_anatomy
+  Details: {'status': 'PASS', 'abdomen_modality': 'OTHER', 'external_modality': 'OTHER'}
+[PASS] TEST_5_invalid_input
+  Details: {'status': 'PASS', 'handled_gracefully': True, 'error_type': 'InvalidImageInput'}
+======================================================================

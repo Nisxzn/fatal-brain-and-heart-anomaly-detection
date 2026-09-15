@@ -1,0 +1,9 @@
+{
+    "batch_size": 4,
+    "lr": 0.001,
+    "head_epochs": 1,
+    "ft_epochs": 10,
+    "patience": 3,
+    "device": "cpu",
+    "platform": "Windows-10-10.0.26200-SP0"
+}

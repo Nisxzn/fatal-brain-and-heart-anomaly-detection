@@ -1,0 +1,50 @@
+{
+    "FeEcho4D": {
+        "total_patients": 52,
+        "train_patients": 36,
+        "val_patients": 8,
+        "test_patients": 8,
+        "train_chd_patients": [
+            "Patient016",
+            "Patient017",
+            "Patient052"
+        ],
+        "val_chd_patients": [
+            "Patient018"
+        ],
+        "test_chd_patients": [
+            "Patient051"
+        ],
+        "test_chd_patient_count": 1,
+        "patient_overlap_count": 0,
+        "image_overlap_count": 0,
+        "patient_leakage_status": "PASS (0 patient overlap)",
+        "image_leakage_status": "PASS (0 image overlap)",
+        "test_images_total": 592,
+        "test_chd_images": 74,
+        "test_healthy_images": 518
+    },
+    "FETAL_PLANES_DB": {
+        "total_images": 12400,
+        "train_images": 9029,
+        "val_images": 1661,
+        "test_images": 1710,
+        "total_patients": 1792,
+        "patient_overlap_count": 0,
+        "image_overlap_count": 0,
+        "patient_leakage_status": "PASS (0 patient overlap)",
+        "image_leakage_status": "PASS (0 image overlap)"
+    },
+    "fetal_brain_abnormalities": {
+        "total_case_representatives": 870,
+        "train_cases": 609,
+        "val_cases": 130,
+        "test_cases": 131,
+        "test_normal_cases": 13,
+        "test_abnormal_cases": 118,
+        "case_overlap_count": 0,
+        "image_overlap_count": 0,
+        "case_leakage_status": "PASS (0 case overlap)",
+        "patient_id_availability": "DOCUMENTED LIMITATION: Verified patient tracking IDs unavailable in public dataset; partitioned strictly at case level."
+    }
+}

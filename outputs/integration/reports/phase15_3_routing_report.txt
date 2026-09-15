@@ -1,0 +1,7 @@
+PHASE 15.3 ROUTING STATUS:
+PASS
+
+[PASS] Test: Normal fetal heart image routes to HEART
+[PASS] Test: Abnormal fetal heart image routes to HEART
+[PASS] Test: Normal fetal brain image routes to BRAIN
+[PASS] Test: Ambiguous/non-target image routes to UNCERTAIN

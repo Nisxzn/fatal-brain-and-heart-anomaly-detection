@@ -1,0 +1,10 @@
+Phase,Task,Model,Dataset,Level,Test Support,Accuracy,Precision,Recall,Specificity,F1_Dice,ROC_AUC,Notes
+Phase 6,Heart Segmentation (LV),U-Net,FeEcho4D,Pixel-level,592 frames (8 patients),N/A,0.9126,0.8683,N/A,0.8899,N/A,IoU: 0.8017
+Phase 6,Heart Segmentation (MYO),U-Net,FeEcho4D,Pixel-level,592 frames (8 patients),N/A,0.6352,0.692,N/A,0.6624,N/A,IoU: 0.4952
+Phase 7,Heart Image Classification,Image-Only EfficientNet-B0,FeEcho4D,Patient-level,"8 patients (1 CHD, 7 Healthy)",1.0,1.0,1.0,1.0,1.0,1.0,"Image-level Acc: 0.9628, AUC: 1.0000"
+Phase 7,Heart Image Classification,ROI-Guided EfficientNet-B0,FeEcho4D,Patient-level,"8 patients (1 CHD, 7 Healthy)",0.75,0.3333,1.0,0.7143,0.5,0.8571,"Image-level Acc: 0.6807, AUC: 0.7688"
+Phase 8,Heart Video Temporal Classification,Temporal EfficientNet-B0,FeEcho4D Genuine Cineloops,Sequence/Patient,"8 patients (1 CHD, 7 Healthy)",0.75,0.0,0.0,0.8571,0.0,0.8571,"10 frames/patient; Patient047 FP, Patient051 FN"
+Phase 9,Anatomical Plane (6-class),DualHeadFetalPlaneModel,FETAL_PLANES_DB,Image-level,"1,710 images (359 patients)",0.9421,0.9111,0.9586,N/A,0.9304,N/A,Weighted F1: 0.9426
+Phase 9,Brain Subplane (4-class),DualHeadFetalPlaneModel,FETAL_PLANES_DB (Brain subset),Image-level,458 brain images,0.7358,0.6552,0.7505,N/A,0.6818,N/A,Weighted F1: 0.7369; Trans-thalamic recall: 0.6109
+Phase 10,Brain Abnormality (Binary),DualHeadBrainModel,fetal_brain_abnormalities,Case-level,"131 cases (13 Normal, 118 Abnormal)",0.9924,0.9643,0.9958,1.0000,0.9794,N/A,Weighted F1: 0.9925
+Phase 10,Brain Abnormality (16-class),DualHeadBrainModel,fetal_brain_abnormalities,Case-level,"131 cases (14 active, 2 zero-support)",0.8779,0.7817,0.7668,N/A,0.8714,N/A,Active 14-class F1: 0.8714; Nominal 16-class F1: 0.7625

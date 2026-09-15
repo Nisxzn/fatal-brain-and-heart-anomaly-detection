@@ -1,0 +1,12 @@
+{
+    "checkpoints_loaded": true,
+    "gradcam_layers_valid": true,
+    "heatmaps_match_dimensions": true,
+    "no_image_distortion": true,
+    "no_labels_changed": true,
+    "no_split_changed": true,
+    "no_leakage_introduced": true,
+    "no_synthetic_video_generated": true,
+    "previous_results_untouched": true,
+    "fecho4d_zip_untouched": true
+}

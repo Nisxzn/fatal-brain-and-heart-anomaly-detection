@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "project": "Fatel2",
+    "phase": "Phase 0: Dataset & Environment Audit",
+    "audit_timestamp": "2026-09-04T21:59:11.152268",
+    "project_root": "E:\\~Works\\Cookies\\fatel2"
+  },
+  "summary": {
+    "check1_environment": "WARNING",
+    "check2_packages": "WARNING",
+    "check3_dataset_paths": "PASS",
+    "check4_fecho4d_reduced_integrity": "PASS",
+    "check5_datasets_readability": "PASS",
+    "check6_scripts_and_configs": "WARNING"
+  },
+  "details": {
+    "environment": {
+      "python_version": "3.10.6",
+      "python_compiler": "MSC v.1932 64 bit (AMD64)",
+      "python_executable": "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "platform": "Windows-10-10.0.26100-SP0",
+      "architecture": "64bit",
+      "is_virtual_env": false,
+      "conda_prefix": null,
+      "status": "WARNING",
+      "notes": [
+        "Python 3.10.6 is compatible with standard deep learning toolchains.",
+        "No active virtual environment or conda environment detected (using base/system Python). Recommended to isolate dependencies."
+      ]
+    },
+    "packages": {
+      "installed_packages": {
+        "torch": {
+          "installed": true,
+          "version": "2.13.0+cpu",
+          "description": "Core PyTorch deep learning framework",
+          "required": true
+        },
+        "torchvision": {
+          "installed": true,
+          "version": "0.28.0+cpu",
+          "description": "Computer vision datasets and transforms",
+          "required": true
+        },
+        "numpy": {
+          "installed": true,
+          "version": "2.2.6",
+          "description": "Numerical array manipulation",
+          "required": true
+        },
+        "pandas": {
+          "installed": true,
+          "version": "2.2.3",
+          "description": "Tabular data processing",
+          "required": true
+        },
+        "scipy": {
+          "installed": true,
+          "version": "1.15.3",
+          "description": "Scientific computing",
+          "required": true
+        },
+        "sklearn": {
+          "installed": true,
+          "version": "1.7.2",
+          "description": "Machine learning utilities (scikit-learn)",
+          "required": true
+        },
+        "cv2": {
+          "installed": true,
+          "version": "4.12.0",
+          "description": "OpenCV image processing (opencv-python)",
+          "required": true
+        },
+        "PIL": {
+          "installed": true,
+          "version": "12.3.0",
+          "description": "Pillow image library",
+          "required": true
+        },
+        "matplotlib": {
+          "installed": true,
+          "version": "3.10.6",
+          "description": "Plotting and visualization",
+          "required": true
+        },
+        "seaborn": {
+          "installed": true,
+          "version": "0.13.2",
+          "description": "Statistical plotting",
+          "required": true
+        },
+        "yaml": {
+          "installed": true,
+          "version": "6.0.3",
+          "description": "YAML configuration parsing (pyyaml)",
+          "required": true
+        },
+        "tqdm": {
+          "installed": true,
+          "version": "4.67.3",
+          "description": "Progress bars",
+          "required": true
+        },
+        "albumentations": {
+          "installed": true,
+          "version": "2.0.8",
+          "description": "Image augmentation library",
+          "required": true
+        },
+        "openpyxl": {
+          "installed": true,
+          "version": "3.1.5",
+          "description": "Excel dataset reading support",
+          "required": true
+        },
+        "pydantic": {
+          "installed": true,
+          "version": "2.12.5",
+          "description": "Data validation and settings management",
+          "required": false
+        },
+        "monai": {
+          "installed": false,
+          "version": null,
+          "description": "Medical open network for AI (segmentation/classification)",
+          "required": false
+        },
+        "timm": {
+          "installed": false,
+          "version": null,
+          "description": "PyTorch image models backbone library",
+          "required": false
+        },
+        "torchaudio": {
+          "installed": false,
+          "version": null,
+          "description": "Audio processing library",
+          "required": false
+        }
+      },
+      "missing_required": [],
+      "missing_optional": [
+        "monai",
+        "timm",
+        "torchaudio"
+      ],
+      "cuda_available": false,
+      "cuda_version": null,
+      "device_count": 0,
+      "device_names": [],
+      "status": "WARNING",
+      "notes": [
+        "Missing recommended packages for medical DL phases: monai, timm, torchaudio (e.g., 'monai' for medical segmentation, 'timm' for model architectures)",
+        "PyTorch is running on CPU only. CUDA is not available. GPU acceleration will be needed for model training phases."
+      ]
+    },
+    "dataset_paths": {
+      "items": {
+        "fecho4d_zip": {
+          "path": "E:\\~Works\\Cookies\\fatel2\\datasets\\Raw\\FeEcho4D.zip",
+          "relative_path": "datasets/Raw/FeEcho4D.zip",
+          "exists": true,
+          "type": "file",
+          "size_bytes": 11423073355,
+          "size_mb": 10893.89,
+          "size_gb": 10.639
+        },
+        "fetal_brain_abnormalities": {
+          "path": "E:\\~Works\\Cookies\\fatel2\\datasets\\Raw\\fetal_brain_abnormalities",
+          "relative_path": "datasets/Raw/fetal_brain_abnormalities",
+          "exists": true,
+          "type": "directory",
+          "size_bytes": 56416145,
+          "size_mb": 53.8,
+          "size_gb": 0.053
+        },
+        "fetal_planes_db": {
+          "path": "E:\\~Works\\Cookies\\fatel2\\datasets\\Raw\\fetal_planes_db",
+          "relative_path": "datasets/Raw/fetal_planes_db",
+          "exists": true,
+          "type": "directory",
+          "size_bytes": 2088026430,
+          "size_mb": 1991.3,
+          "size_gb": 1.945
+        },
+        "fecho4d_reduced": {
+          "path": "E:\\~Works\\Cookies\\fatel2\\datasets\\Processed\\FeEcho4D_reduced",
+          "relative_path": "datasets/Processed/FeEcho4D_reduced",
+          "exists": true,
+          "type": "directory",
+          "size_bytes": 372960049,
+          "size_mb": 355.68,
+          "size_gb": 0.347
+        }
+      },
+      "status": "PASS",
+      "notes": [
+        "All 4 target dataset locations exist and are accessible."
+      ]
+    },
+    "fecho4d_reduced_integrity": {
+      "images_count": 3848,
+      "masks_count": 3848,
+      "matched_pairs_count": 3848,
+      "unmatched_images_count": 0,
+      "unmatched_masks_count": 0,
+      "patient_count": 52,
+      "patient_diagnoses": {
+        "healthy": 47,
+        "dtga": 3,
+        "tof": 2
+      },
+      "image_metadata_count": 3848,
+      "image_diagnoses": {
+        "healthy": 3478,
+        "dtga": 222,
+        "tof": 148
+      },
+      "phase_distribution": {
+        "ED": 1924,
+        "ES": 1924
+      },
+      "metadata_files_status": {
+        "patient_metadata_csv": true,
+        "image_metadata_csv": true,
+        "extraction_summary_json": true,
+        "phase_dir_exists": true,
+        "phase_csvs_count": 0
+      },
+      "sample_verified_ok": 100,
+      "corrupt_files_count": 0,
+      "corrupt_files": [],
+      "status": "PASS",
+      "notes": [
+        "Integrity verified: Exactly 3848 images and 3848 masks match 1-to-1 with metadata.",
+        "Patient distribution (52 total): {'healthy': 47, 'dtga': 3, 'tof': 2}.",
+        "Phase distribution (3848 total): {'ED': 1924, 'ES': 1924}."
+      ]
+    },
+    "datasets_readability": {
+      "datasets": {
+        "fecho4d_zip": {
+          "status": "PASS",
+          "total_archive_members": 883606,
+          "sample_read_verified": 1,
+          "message": "Successfully opened ZIP archive (883606 members indexed) and verified member reads."
+        },
+        "fetal_brain_abnormalities": {
+          "status": "PASS",
+          "total_images": 1768,
+          "splits": {
+            "train": 1418,
+            "valid": 174,
+            "test": 176
+          },
+          "classes_count": 16,
+          "classes": [
+            "anold-chiari-malformation",
+            "arachnoid-cyst",
+            "cerebellah-hypoplasia",
+            "colphocephaly",
+            "encephalocele",
+            "holoprosencephaly",
+            "hydracenphaly",
+            "intracranial-hemorrdge",
+            "intracranial-tumor",
+            "m-magna",
+            "mild-ventriculomegaly",
+            "moderate-ventriculomegaly",
+            "normal",
+            "polencephaly",
+            "severe-ventriculomegaly",
+            "vein-of-galen"
+          ],
+          "sample_read_verified": 10,
+          "message": "Verified 1768 images across 16 classes in train/valid/test splits."
+        },
+        "fetal_planes_db": {
+          "status": "PASS",
+          "csv_readable": true,
+          "csv_rows": 12400,
+          "csv_columns": [
+            "Image_name",
+            "Patient_num",
+            "Plane",
+            "Brain_plane",
+            "Operator",
+            "US_Machine",
+            "Train "
+          ],
+          "total_images": 12400,
+          "sample_read_verified": 10,
+          "message": "Successfully parsed CSV (12400 entries) and verified 12400 images in Images/."
+        }
+      },
+      "status": "PASS",
+      "notes": [
+        "All three datasets (FeEcho4D.zip, fetal_brain_abnormalities, fetal_planes_db) are verified readable."
+      ]
+    },
+    "scripts_and_configs": {
+      "scripts": {
+        "extract_fecho4d.py": {
+          "exists": true,
+          "size_bytes": 15491,
+          "hardcoded_old_zip_path": true,
+          "notes": "References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased."
+        },
+        "inspect_cfg.py": {
+          "exists": true,
+          "size_bytes": 243,
+          "hardcoded_old_zip_path": true,
+          "notes": "References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased."
+        },
+        "inspect_zip.py": {
+          "exists": true,
+          "size_bytes": 916,
+          "hardcoded_old_zip_path": true,
+          "notes": "References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased."
+        }
+      },
+      "missing_configs": [
+        {
+          "file": "requirements.txt",
+          "description": "Package pinning and reproducibility"
+        },
+        {
+          "file": ".gitignore",
+          "description": "Ignore large data files (*.zip, datasets/), logs, cache, checkpoints"
+        }
+      ],
+      "status": "WARNING",
+      "notes": [
+        "Existing scripts (extract_fecho4d.py, inspect_cfg.py, inspect_zip.py) reference 'datasets/FeEcho4D.zip'. The actual file resides in 'datasets/Raw/FeEcho4D.zip'.",
+        "In extract_fecho4d.py, line 142 expects '{patient_id}_phase.csv' inside FeEcho4D.zip. The ZIP actually contains '{patient_id}_bbox.csv' (bounding boxes for 52 patients), which explains why 'metadata/phase/' is empty.",
+        "Missing configuration/dependency files: requirements.txt, .gitignore."
+      ]
+    }
+  }
+}

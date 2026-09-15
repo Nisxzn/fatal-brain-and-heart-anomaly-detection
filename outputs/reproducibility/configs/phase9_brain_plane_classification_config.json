@@ -1,0 +1,31 @@
+{
+    "task": "Dual-Head Anatomical Plane and Brain Subplane Classification",
+    "model_architecture": "DualHeadFetalPlaneModel (EfficientNet-B0 backbone)",
+    "heads": {
+        "plane_head": [
+            "Fetal brain",
+            "Fetal thorax",
+            "Fetal abdomen",
+            "Fetal femur",
+            "Maternal cervix",
+            "Other"
+        ],
+        "brain_head": [
+            "Trans-thalamic",
+            "Trans-cerebellum",
+            "Trans-ventricular",
+            "Other"
+        ]
+    },
+    "input_size": [
+        224,
+        224
+    ],
+    "dataset": "FETAL_PLANES_DB (12,400 images across 1,792 patients)",
+    "loss_function": "Joint CrossEntropyLoss",
+    "optimizer": "AdamW (lr=1e-4)",
+    "batch_size": 16,
+    "epochs": 10,
+    "random_seed": 42,
+    "checkpoint": "outputs/brain_plane_classification/checkpoints/best_model.pth"
+}

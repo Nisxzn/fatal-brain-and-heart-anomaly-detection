@@ -1,0 +1,8 @@
+{
+    "focus_images_checked": 298,
+    "internal_files_scanned": 47841,
+    "internal_files_candidate_hashed": 3,
+    "leakages_found": 0,
+    "leaked_files": [],
+    "status": "PASS"
+}

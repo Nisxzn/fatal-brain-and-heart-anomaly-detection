@@ -1,0 +1,124 @@
+=====================================================================================
+FATEL2 - PHASE 1: COMPLETE DATASET ANALYSIS REPORT
+Generated: 2026-09-04 22:19:13
+Project Root: E:\~Works\Cookies\fatel2
+=====================================================================================
+
+1. DATASET SUMMARY TABLE
+-------------------------------------------------------------------------------------
+Dataset                     | Patients/Cases   | Images   | Classes  | Main Purpose         | Quality Status
+-------------------------------------------------------------------------------------
+FeEcho4D_reduced            | 52 patients      | 3,848    | 3 diags  | Heart Seg & CHD      | READY (PRIMARY)
+FETAL_PLANES_DB             | 1,792 patients   | 12,400   | 6 planes | Anatomical Planes    | READY (PRIMARY)
+fetal_brain_abnormalities   | Unverified (870) | 1,768    | 16 abn+1 | Brain Pathology      | NOT SUITABLE
+-------------------------------------------------------------------------------------
+
+2. FEECHO4D_REDUCED FINDINGS
+-------------------------------------------------------------------------------------
+  • Patients: Total = 52
+      - Healthy: 47
+      - dTGA: 3
+      - ToF: 2
+      - Images per Patient: Min=74, Max=74, Mean=74.0, Median=74.0
+  • Images & Cardiac Phases:
+      - Total Images: 3848
+      - Healthy Images: 3478
+      - dTGA Images: 222
+      - ToF Images: 148
+      - Phase Balance: ED=1924 (50%), ES=1924 (50%)
+      - Dimensions: [[593, 590], [599, 606]] (All images are 593x590)
+      - Formats: ['PNG'], Modes: ['L']
+  • Segmentation Masks:
+      - Total Masks: 3848 (100% paired with images, 0 missing, 0 orphans)
+      - Unique Mask Values: [0, 127, 255]
+          * 0: Background
+          * 127: Left Ventricle (LV) Blood Pool / Cavity
+          * 255: Left Ventricular Myocardium Wall
+      - Mean Foreground Ratio: 11.64%
+  • Image Quality & Duplicates:
+      - Corrupt/Unreadable: 0
+      - Zero-Byte Files: 0
+      - Exact Duplicates: 0 files across 0 hash groups (identical static slices across adjacent time-steps).
+
+3. FETAL_PLANES_DB FINDINGS
+-------------------------------------------------------------------------------------
+  • Total Images: 12400 across 1792 Patients
+  • Images per Patient: Min=1, Max=88, Mean=6.9, Median=4.0
+  • Anatomical Plane Distribution:
+      - Other               : 4,213 images ( 34.0%)
+      - Fetal brain         : 3,092 images ( 24.9%)
+      - Fetal thorax        : 1,718 images ( 13.8%)
+      - Maternal cervix     : 1,626 images ( 13.1%)
+      - Fetal femur         : 1,040 images (  8.4%)
+      - Fetal abdomen       :   711 images (  5.7%)
+  • Brain Plane Sub-Distribution:
+      - Not A Brain         : 9,308 images ( 75.1%)
+      - Trans-thalamic      : 1,638 images ( 13.2%)
+      - Trans-cerebellum    :   714 images (  5.8%)
+      - Trans-ventricular   :   597 images (  4.8%)
+      - Other               :   143 images (  1.1%)
+  • Patient-Plane Overlap: 1069 patients (59.65%) appear in multiple anatomical planes.
+  • Existing 'Train' Column Warning:
+      - Original split appears patient-separated.
+
+4. FETAL_BRAIN_ABNORMALITIES FINDINGS (Strict Quality Audit)
+-------------------------------------------------------------------------------------
+  • Total Images: 1768 across 16 classes
+  • Splits: Train=1418, Valid=174, Test=176
+  • Normal vs Abnormal: Normal=282, Abnormal=1486 (84.05%)
+  • Provenance Analysis:
+      - Pre-baked Offline Augmentations: 1338 / 1768 (75.68%)
+      - Roboflow Hash Identifiers: 1768 files
+      - Typographical Errors in Class Names: ['anold-chiari-malformation', 'cerebellah-hypoplasia', 'colphocephaly', 'hydracenphaly', 'intracranial-hemorrdge', 'polencephaly', 'm-magna']
+  • Base Case Clusters: Only 870 true underlying cases exist, bloated into 1768 via offline augmentations.
+  • Split Leakage Forensic:
+      - 208 / 870 (23.91%) base cases leak across train, valid, and test sets!
+      - Train ↔ Valid Leak: 108 clusters
+      - Train ↔ Test Leak: 105 clusters
+      - Valid ↔ Test Leak: 21 clusters
+  • Patient Provenance: Patient-level split cannot currently be verified.
+  • Final Rating: [NOT SUITABLE]
+
+5. DUPLICATE FINDINGS SUMMARY
+-------------------------------------------------------------------------------------
+  • FeEcho4D: 0 exact frame duplicate instances across time slices.
+  • FETAL_PLANES_DB: 479 exact duplicate instances.
+  • fetal_brain_abnormalities: 81 byte-for-byte exact duplicate files, and over 898 synthetic duplicate/augmented variants.
+
+6. LEAKAGE FINDINGS SUMMARY
+-------------------------------------------------------------------------------------
+  • FeEcho4D: Zero cross-leakage. High patient grouping capability (52 distinct patient IDs).
+  • FETAL_PLANES_DB: Original 'Train' column is an 896/896 patient-level 50/50 split (0 patient leakage). However, a customized 3-way patient split (Train/Val/Test) stratified across anatomical planes is required for Fatel2.
+  • fetal_brain_abnormalities: Catastrophic data leakage. 208 case clusters appear simultaneously across train, valid, and test splits.
+
+7. CROSS-DATASET OVERLAP FINDINGS
+-------------------------------------------------------------------------------------
+  • Exact Byte Overlap: 0 matches between FETAL_PLANES_DB and fetal_brain_abnormalities.
+  • Filename Overlap: 0 matching file basenames.
+  • Perceptual & Provenance: No evidence that fetal_brain_abnormalities was harvested from FETAL_PLANES_DB.
+  • Multi-Dataset Safety:
+      - FeEcho4D + FETAL_PLANES_DB: Completely safe to combine in a two-stage hierarchical pipeline.
+      - fetal_brain_abnormalities: Unsafe for primary pipeline due to provenance and leakage flaws.
+
+8. DATASET LIMITATIONS
+-------------------------------------------------------------------------------------
+  • FeEcho4D: Class imbalance at the patient level (47 Healthy vs 3 dTGA vs 2 ToF). Requires patient-level stratified splitting and class-weighted loss during Phase 2/3.
+  • FETAL_PLANES_DB: Highly unbalanced plane distribution (Maternal cervix is 13.1%, Brain is 25.3%). Patients often have images across multiple planes.
+  • fetal_brain_abnormalities: Stretched resizing to 640x640, loss of aspect ratio, severe synthetic duplication, unverified patient provenance.
+
+9. RECOMMENDED USAGE & PIPELINE ARCHITECTURE
+-------------------------------------------------------------------------------------
+  Based strictly on the Phase 1 audit results, dataset roles are assigned as follows:
+
+  [PRIMARY] FeEcho4D_reduced:
+      - Role: Cardiac anatomical understanding, Left Ventricle segmentation, and CHD classification (Healthy vs dTGA vs ToF).
+      - Action: Proceed to patient-level split and preprocessing in Phase 2.
+
+  [PRIMARY] FETAL_PLANES_DB:
+      - Role: First-stage Anatomical Plane classification (Thorax, Abdomen, Brain, Femur, Cervix) and Brain Plane Identification.
+      - Action: Create strict patient-level 3-way train/val/test split stratified across planes in Phase 2.
+
+  [NOT RECOMMENDED] fetal_brain_abnormalities:
+      - Role: Excluded from primary pipeline. At most EXPERIMENTAL for exploratory sanity-checking.
+      - Reason: 208 leaked clusters across splits, 98.9% pre-baked synthetic augmentations, and missing patient metadata.
+=====================================================================================

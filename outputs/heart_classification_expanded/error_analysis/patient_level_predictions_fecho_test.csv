@@ -1,0 +1,9 @@
+patient_id,source_dataset,diagnosis,trimester,ground_truth,n_frames,mean_prob_chd,pred_class,correct
+Patient044,fecho4d,healthy,unknown,0,74,0.0011837633176374103,0,True
+Patient045,fecho4d,healthy,unknown,0,74,0.0026660853339967308,0,True
+Patient046,fecho4d,healthy,unknown,0,74,0.0027890155054199174,0,True
+Patient047,fecho4d,healthy,unknown,0,74,0.0052484599167328455,0,True
+Patient048,fecho4d,healthy,unknown,0,74,0.003084466202057352,0,True
+Patient049,fecho4d,healthy,unknown,0,74,0.000642659193956845,0,True
+Patient050,fecho4d,healthy,unknown,0,74,0.0007431506716264649,0,True
+Patient051,fecho4d,tof,unknown,1,74,0.5528024592613047,1,True

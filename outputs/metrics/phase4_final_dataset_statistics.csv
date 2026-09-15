@@ -1,0 +1,10 @@
+Dataset,Split,Patients/Cases,Images,Healthy,Abnormal,Class distribution,Invalid count,Review count,Extra
+FeEcho4D,train,36,2664,2442,222,"{'healthy': np.int64(2442), 'dtga': np.int64(148), 'tof': np.int64(74)}",0,474,ED:1332|ES:1332
+FeEcho4D,val,8,592,518,74,"{'healthy': np.int64(518), 'tof': np.int64(74)}",0,0,ED:296|ES:296
+FeEcho4D,test,8,592,518,74,"{'healthy': np.int64(518), 'dtga': np.int64(74)}",0,41,ED:296|ES:296
+FETAL_PLANES_DB,train,1254,9029,N/A,N/A,"{'Other': np.int64(3193), 'Fetal brain': np.int64(2201), 'Fetal thorax': np.int64(1239), 'Maternal cervix': np.int64(1135), 'Fetal femur': np.int64(754), 'Fetal abdomen': np.int64(507)}",0,0,
+FETAL_PLANES_DB,val,269,1661,N/A,N/A,"{'Other': np.int64(511), 'Fetal brain': np.int64(433), 'Maternal cervix': np.int64(234), 'Fetal thorax': np.int64(222), 'Fetal femur': np.int64(157), 'Fetal abdomen': np.int64(104)}",0,0,
+FETAL_PLANES_DB,test,269,1710,N/A,N/A,"{'Other': np.int64(509), 'Fetal brain': np.int64(458), 'Maternal cervix': np.int64(257), 'Fetal thorax': np.int64(257), 'Fetal femur': np.int64(129), 'Fetal abdomen': np.int64(100)}",0,0,
+Brain_Abnormalities,train,609,609,94,515,"{1: np.int64(515), 0: np.int64(94)}",0,0,
+Brain_Abnormalities,val,130,130,25,105,"{1: np.int64(105), 0: np.int64(25)}",0,0,
+Brain_Abnormalities,test,131,131,13,118,"{1: np.int64(118), 0: np.int64(13)}",0,0,

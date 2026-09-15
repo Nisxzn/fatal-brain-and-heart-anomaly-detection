@@ -1,0 +1,33 @@
+{
+    "task": "Fetal Left Ventricle and Myocardium Segmentation",
+    "model_architecture": "UNet (in_channels=3, num_classes=3, init_features=16)",
+    "classes": {
+        "0": "Background",
+        "1": "Left Ventricle",
+        "2": "Myocardium"
+    },
+    "input_size": [
+        224,
+        224
+    ],
+    "dataset": "FeEcho4D (52 annotated patients)",
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "loss_function": "DiceCELoss (Dice + CrossEntropy)",
+    "optimizer": "AdamW (lr=1e-3, weight_decay=1e-4)",
+    "scheduler": "CosineAnnealingLR",
+    "batch_size": 8,
+    "epochs": 15,
+    "random_seed": 42,
+    "checkpoint": "outputs/segmentation/checkpoints/best_unet_model.pth"
+}

@@ -1,0 +1,1 @@
+image_path,patient_id,diagnosis,ground_truth,prob_chd,log_odds,pred_class_0.5,correct_0.5,source_dataset,trimester,phase

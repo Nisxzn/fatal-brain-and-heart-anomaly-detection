@@ -1,0 +1,70 @@
+{
+  "phase": 5,
+  "cohort": "expanded_v1",
+  "balancing_strategy": "2:1 Controlled Patient Ratio",
+  "cardium_selected_patients": 222,
+  "cardium_healthy_patients": 148,
+  "cardium_chd_patients": 74,
+  "cardium_images_total": 1839,
+  "cardium_healthy_images": 771,
+  "cardium_chd_images": 1068,
+  "phenotype_breakdown": {
+    "vsd_cases": 39,
+    "tof_cases": 3,
+    "dtga_cases": 3,
+    "avsd_cases": 5,
+    "hlhs_cases": 3,
+    "other_cases": 46,
+    "total_defect_instances": 103
+  },
+  "splits": {
+    "cardium_train": {
+      "patients": 156,
+      "images": 1282,
+      "chd_images": 764,
+      "healthy_images": 518
+    },
+    "cardium_val": {
+      "patients": 33,
+      "images": 291,
+      "chd_images": 181,
+      "healthy_images": 110
+    },
+    "cardium_test": {
+      "patients": 33,
+      "images": 266,
+      "chd_images": 123,
+      "healthy_images": 143
+    },
+    "expanded_train": {
+      "patients": 192,
+      "images": 3946,
+      "healthy_images": 2960,
+      "chd_images": 986
+    },
+    "expanded_val": {
+      "patients": 41,
+      "images": 883,
+      "healthy_images": 628,
+      "chd_images": 255
+    },
+    "frozen_fecho4d_test": {
+      "patients": 8,
+      "images": 592,
+      "healthy_images": 518,
+      "tof_images": 74
+    }
+  },
+  "integrity_checks": {
+    "train_val_patient_leakage": 0,
+    "train_test_patient_leakage": 0,
+    "val_test_patient_leakage": 0,
+    "fecho4d_test_leakage": 0,
+    "original_fecho4d_manifests_altered": false,
+    "fecho4d_images_verified_present": 3256,
+    "cardium_images_indexed": 1839,
+    "cardium_images_on_disk": 1839,
+    "cardium_images_pending_download": 0
+  },
+  "status": "APPROVED_AND_READY_FOR_EXTRACTION"
+}

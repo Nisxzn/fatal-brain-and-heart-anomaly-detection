@@ -1,0 +1,146 @@
+{
+    "binary_accuracy": 0.9923664122137404,
+    "binary_macro_f1": 0.9793538219070134,
+    "binary_weighted_f1": 0.9924915332743821,
+    "binary_classification_report": {
+        "Normal": {
+            "precision": 0.9285714285714286,
+            "recall": 1.0,
+            "f1-score": 0.9629629629629629,
+            "support": 13.0
+        },
+        "Abnormal": {
+            "precision": 1.0,
+            "recall": 0.9915254237288136,
+            "f1-score": 0.9957446808510638,
+            "support": 118.0
+        },
+        "accuracy": 0.9923664122137404,
+        "macro avg": {
+            "precision": 0.9642857142857143,
+            "recall": 0.9957627118644068,
+            "f1-score": 0.9793538219070134,
+            "support": 131.0
+        },
+        "weighted avg": {
+            "precision": 0.9929116684841877,
+            "recall": 0.9923664122137404,
+            "f1-score": 0.9924915332743821,
+            "support": 131.0
+        }
+    },
+    "multiclass_accuracy": 0.8778625954198473,
+    "multiclass_macro_f1": 0.8713783361390232,
+    "multiclass_weighted_f1": 0.876985757677271,
+    "multiclass_classification_report": {
+        "normal": {
+            "precision": 0.9285714285714286,
+            "recall": 1.0,
+            "f1-score": 0.9629629629629629,
+            "support": 13.0
+        },
+        "mild-ventriculomegaly": {
+            "precision": 0.8695652173913043,
+            "recall": 0.8695652173913043,
+            "f1-score": 0.8695652173913043,
+            "support": 23.0
+        },
+        "moderate-ventriculomegaly": {
+            "precision": 0.7368421052631579,
+            "recall": 0.875,
+            "f1-score": 0.8,
+            "support": 16.0
+        },
+        "encephalocele": {
+            "precision": 0.9285714285714286,
+            "recall": 0.9285714285714286,
+            "f1-score": 0.9285714285714286,
+            "support": 14.0
+        },
+        "arachnoid-cyst": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 8.0
+        },
+        "cerebellah-hypoplasia": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 8.0
+        },
+        "severe-ventriculomegaly": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1-score": 0.7272727272727273,
+            "support": 5.0
+        },
+        "polencephaly": {
+            "precision": 1.0,
+            "recall": 0.8461538461538461,
+            "f1-score": 0.9166666666666666,
+            "support": 13.0
+        },
+        "colphocephaly": {
+            "precision": 1.0,
+            "recall": 0.6153846153846154,
+            "f1-score": 0.7619047619047619,
+            "support": 13.0
+        },
+        "intracranial-hemorrdge": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 7.0
+        },
+        "anold-chiari-malformation": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+        },
+        "m-magna": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+        },
+        "hydracenphaly": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.8,
+            "support": 3.0
+        },
+        "holoprosencephaly": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "intracranial-tumor": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+        },
+        "vein-of-galen": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "accuracy": 0.8778625954198473,
+        "macro avg": {
+            "precision": 0.7817496640151103,
+            "recall": 0.766750527552158,
+            "f1-score": 0.7624560441216451,
+            "support": 131.0
+        },
+        "weighted avg": {
+            "precision": 0.8947821206961423,
+            "recall": 0.8778625954198473,
+            "f1-score": 0.8769857576772709,
+            "support": 131.0
+        }
+    }
+}

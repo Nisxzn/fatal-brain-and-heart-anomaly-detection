@@ -1,0 +1,116 @@
+{
+    "project": "Fatel Risk",
+    "title": "Deep Learning-Based Detection of Fetal Heart and Brain Abnormalities from Ultrasound Images and Videos",
+    "timestamp": "2026-09-12T11:02:44Z",
+    "phase_status": "PASS",
+    "integrated_components": [
+        "Phase 6: Heart U-Net segmentation (LV + Myocardium)",
+        "Phase 7: Heart Image Classification (Image-Only & ROI-Guided EfficientNet-B0)",
+        "Phase 8: Heart Temporal Video Classification (EfficientNet-B0)",
+        "Phase 9: Fetal Plane Classification (6 anatomical planes + 4 conditional brain subplanes)",
+        "Phase 10: Brain Abnormality Classification (Binary Normal/Abnormal + 16-class subset)",
+        "Phase 13: Grad-CAM explainability across image and video modalities",
+        "Phase 14: Error and failure analysis taxonomy integration"
+    ],
+    "checkpoints_used": {
+        "heart_unet": "E:\\~Works\\Cookies\\fatel2\\outputs\\segmentation\\checkpoints\\best_unet_model.pth",
+        "heart_image_only": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth",
+        "heart_roi_guided": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification\\checkpoints\\ROIGuided_best.pth",
+        "heart_video": "E:\\~Works\\Cookies\\fatel2\\outputs\\video_analysis\\checkpoints\\best_video_model.pth",
+        "brain_plane": "E:\\~Works\\Cookies\\fatel2\\outputs\\brain_plane_classification\\checkpoints\\best_model.pth",
+        "brain_abnormality": "E:\\~Works\\Cookies\\fatel2\\outputs\\phase10_brain_abnormality\\checkpoints\\best_model.pth"
+    },
+    "pipelines": {
+        "image_pipeline": "Phase 9 Anatomical routing -> Heart Segmentation/Classification and/or Brain Subplane/Abnormality",
+        "video_pipeline": "Temporal frame extraction preserving chronological order -> Phase 8 temporal model -> Temporal Grad-CAM",
+        "heart_pipeline": "U-Net segmentation -> ROI generation -> ROI-guided classification + Image-Only comparison + Grad-CAM",
+        "brain_pipeline": "6-plane classification -> 4-subplane classification -> binary abnormality + experimental 16-class + Grad-CAM"
+    },
+    "explainability": {
+        "method": "Grad-CAM",
+        "target_layers": "terminal convolutional layer (backbone.features[-1])",
+        "modalities": [
+            "heart_image",
+            "brain_image",
+            "heart_video"
+        ]
+    },
+    "ui_prototype": {
+        "framework": "Streamlit (app/main.py)",
+        "tabs": [
+            "[ IMAGE ANALYSIS ]",
+            "[ VIDEO ANALYSIS ]"
+        ],
+        "features": [
+            "File upload",
+            "Routing override",
+            "Segmentation overlays",
+            "Temporal cineloop frames",
+            "Grad-CAM heatmaps",
+            "Structured JSON export"
+        ]
+    },
+    "scientific_limitations": [
+        "Exploratory research prototype \u2014 not clinically validated.",
+        "FeEcho4D cardiac cohort limited to 5 CHD cases across 52 annotated patients (1 in test split).",
+        "Fetal brain dataset lacks verified patient tracking identifiers; partitioned at case level.",
+        "Rare brain abnormality categories exhibit low/zero test support.",
+        "Heart and brain outcomes are presented as separate outputs without a merged risk score."
+    ],
+    "validation_summary": {
+        "TEST_7_model_loading": {
+            "status": "PASS",
+            "device": "cpu",
+            "models_count": 6,
+            "models": [
+                "heart_unet",
+                "heart_image_only",
+                "heart_roi_guided",
+                "heart_video",
+                "brain_plane",
+                "brain_abnormality"
+            ]
+        },
+        "TEST_8_cpu_execution": {
+            "status": "PASS",
+            "inference_device": "cpu",
+            "cpu_compatible": true
+        },
+        "TEST_1_valid_heart_image": {
+            "status": "PASS",
+            "prediction": "Healthy",
+            "probability": 0.9999983310699463,
+            "segmentation_lv_pct": 6.46,
+            "segmentation_myo_pct": 4.26
+        },
+        "TEST_2_valid_brain_image": {
+            "status": "PASS",
+            "anatomical_plane": "Fetal brain",
+            "brain_subplane": "Trans-thalamic",
+            "abnormality_prediction": "Normal",
+            "abnormal_prob": 0.17901001870632172
+        },
+        "TEST_3_valid_genuine_video": {
+            "status": "PASS",
+            "prediction": "Healthy",
+            "chd_probability": 0.48755133152008057,
+            "frames_analyzed": 10,
+            "total_frames": 160
+        },
+        "TEST_4_invalid_image": {
+            "status": "PASS",
+            "handled_gracefully": true,
+            "error_message": "Image preprocessing failed: Failed to decode or load image. File may be corrupted or unsupported."
+        },
+        "TEST_5_invalid_video": {
+            "status": "PASS",
+            "handled_gracefully": true
+        },
+        "TEST_6_gradcam": {
+            "status": "PASS",
+            "heart_cam_success": true,
+            "brain_cam_success": true,
+            "video_cam_success": true
+        }
+    }
+}

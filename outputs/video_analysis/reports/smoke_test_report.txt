@@ -1,0 +1,10 @@
+PHASE 8 SMOKE TEST REPORT
+=========================
+Train sequences: 36
+Val sequences: 8
+Test sequences: 8
+Frames per sequence: 10
+Leakage check: PASSED
+Execution: PASSED (1 epoch CPU-safe run completed)
+Genuine Temporal Used: YES
+Status: READY FOR FULL TRAINING

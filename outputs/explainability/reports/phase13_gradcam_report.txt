@@ -1,0 +1,102 @@
+===============================================================
+PHASE 13: GRAD-CAM EXPLAINABILITY REPORT
+===============================================================
+
+SCIENTIFIC NOTE & LIMITATIONS:
+The models evaluated in this phase are exploratory proof-of-concept models.
+Due to the limited dataset size (e.g., 5 annotated CHD cases in FeEcho4D),
+these models and their explainability visualizations (Grad-CAM) should not
+be interpreted as clinically validated tools. The highlighted regions
+indicate features the model uses for classification, which may include
+confounding features rather than genuine anatomical markers of disease.
+
+Models Evaluated: 5
+Examples Analyzed: 9
+Successful Visualizations: 9
+Failed Cases: 0
+
+
+[HEART_IMAGE_OBSERVATIONS]
+--------------------------------------------------
+Sample: N/A
+  Patient ID: Patient044
+  True Label: 0 | Pred Label: 0
+  Confidence: 1.0000
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_image\correct\ImageOnly_Correct_Healthy_Patient044.png
+
+Sample: N/A
+  Patient ID: Patient051
+  True Label: 1 | Pred Label: 1
+  Confidence: 0.1288
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_image\correct\ImageOnly_Correct_CHD_Patient051.png
+
+Sample: N/A
+  Patient ID: Patient044
+  True Label: 0 | Pred Label: 0
+  Confidence: 1.0000
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_image\correct\ROIGuided_Correct_Healthy_Patient044.png
+
+Sample: N/A
+  Patient ID: Patient051
+  True Label: 1 | Pred Label: 1
+  Confidence: 0.1144
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_image\correct\ROIGuided_Correct_CHD_Patient051.png
+
+Sample: N/A
+  Patient ID: Patient046
+  True Label: 0 | Pred Label: 1
+  Confidence: 0.1007
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_image\false_positive\ROIGuided_False_Positive_Patient046.png
+
+
+[HEART_VIDEO_OBSERVATIONS]
+--------------------------------------------------
+
+[BRAIN_PLANE_OBSERVATIONS]
+--------------------------------------------------
+Sample: Other
+  True Plane: Other | Pred: Other
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\brain_plane\Phase9_Plane_Other.png
+
+
+[BRAIN_ABNORMALITY_OBSERVATIONS]
+--------------------------------------------------
+Sample: Binary_Correct_Normal
+  True Class: normal
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\brain_abnormality\Phase10_Binary_Correct_Normal.png
+
+Sample: Binary_Correct_Abnormal
+  True Class: anold-chiari-malformation
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\brain_abnormality\Phase10_Binary_Correct_Abnormal.png
+
+Sample: 16Class_normal
+  True Class: normal
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\brain_abnormality\Phase10_16Class_normal.png
+
+
+[HEART_VIDEO_OBSERVATIONS_UPDATED]
+--------------------------------------------------
+SCIENTIFIC NOTE: The visualization indicates regions that contributed to the model's prediction.
+Sequences Analyzed: 3
+Frames Analyzed: 15
+Successful Visualizations: 3
+Failed Cases: 0
+
+Sample: False_Positive
+  Patient ID: Patient047
+  True Label: 0 | Pred Label: 1
+  Confidence: 0.7073
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_video\sequences\Phase8_False_Positive_Patient047.png
+
+Sample: False_Negative
+  Patient ID: Patient051
+  True Label: 1 | Pred Label: 0
+  Confidence: 0.6912
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_video\sequences\Phase8_False_Negative_Patient051.png
+
+Sample: Correct_Healthy
+  Patient ID: Patient044
+  True Label: 0 | Pred Label: 0
+  Confidence: 0.9471
+  Saved to: E:\~Works\Cookies\fatel2\outputs\explainability\heart_video\sequences\Phase8_Correct_Healthy_Patient044.png
+

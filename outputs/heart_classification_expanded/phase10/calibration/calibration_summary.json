@@ -1,0 +1,30 @@
+{
+  "Phase 8 Baseline": {
+    "learned_temperature": 1.139648913364051,
+    "val_ece_raw": 0.05151053996636578,
+    "val_brier_raw": 0.08024004812840031,
+    "cardium_ece_raw": 0.2862688780839282,
+    "cardium_brier_raw": 0.274268508022369
+  },
+  "Phase 10-A Unweighted": {
+    "learned_temperature": 0.8471623066932451,
+    "val_ece_raw": 0.02483213399268091,
+    "val_brier_raw": 0.06484070920770063,
+    "cardium_ece_raw": 0.12294342745571653,
+    "cardium_brier_raw": 0.20294115476935803
+  },
+  "Phase 10-B Domain-Augmented": {
+    "learned_temperature": 1.0256329319776185,
+    "val_ece_raw": 0.02711557876341655,
+    "val_brier_raw": 0.0631563268265522,
+    "cardium_ece_raw": 0.15780987182309977,
+    "cardium_brier_raw": 0.21063773416527168
+  },
+  "Phase 10-C Focal": {
+    "learned_temperature": 0.2751539091444414,
+    "val_ece_raw": 0.10995532403546328,
+    "val_brier_raw": 0.07812983497058794,
+    "cardium_ece_raw": 0.09942790532582682,
+    "cardium_brier_raw": 0.226394255294943
+  }
+}

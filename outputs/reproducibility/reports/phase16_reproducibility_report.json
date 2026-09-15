@@ -1,0 +1,253 @@
+{
+    "timestamp": "2026-09-09T16:50:38Z",
+    "phase_status": "PASS",
+    "discrepancy_resolution": {
+        "top_level_metric_json": 0.8713783361390232,
+        "classification_report_macro_avg": 0.7624560441216451,
+        "active_class_count": 14,
+        "zero_support_class_count": 2,
+        "zero_support_classes": [
+            "holoprosencephaly",
+            "vein-of-galen"
+        ],
+        "mathematical_explanation": "14 active classes sum to 12.1993. Divided by 14 gives 0.8714 (top-level); divided by 16 gives 0.7625 (table)."
+    },
+    "split_verification": {
+        "FeEcho4D": {
+            "total_patients": 52,
+            "train_patients": 36,
+            "val_patients": 8,
+            "test_patients": 8,
+            "train_chd_patients": [
+                "Patient016",
+                "Patient017",
+                "Patient052"
+            ],
+            "val_chd_patients": [
+                "Patient018"
+            ],
+            "test_chd_patients": [
+                "Patient051"
+            ],
+            "test_chd_patient_count": 1,
+            "patient_overlap_count": 0,
+            "image_overlap_count": 0,
+            "patient_leakage_status": "PASS (0 patient overlap)",
+            "image_leakage_status": "PASS (0 image overlap)",
+            "test_images_total": 592,
+            "test_chd_images": 74,
+            "test_healthy_images": 518
+        },
+        "FETAL_PLANES_DB": {
+            "total_images": 12400,
+            "train_images": 9029,
+            "val_images": 1661,
+            "test_images": 1710,
+            "total_patients": 1792,
+            "patient_overlap_count": 0,
+            "image_overlap_count": 0,
+            "patient_leakage_status": "PASS (0 patient overlap)",
+            "image_leakage_status": "PASS (0 image overlap)"
+        },
+        "fetal_brain_abnormalities": {
+            "total_case_representatives": 870,
+            "train_cases": 609,
+            "val_cases": 130,
+            "test_cases": 131,
+            "test_normal_cases": 13,
+            "test_abnormal_cases": 118,
+            "case_overlap_count": 0,
+            "image_overlap_count": 0,
+            "case_leakage_status": "PASS (0 case overlap)",
+            "patient_id_availability": "DOCUMENTED LIMITATION: Verified patient tracking IDs unavailable in public dataset; partitioned strictly at case level."
+        }
+    },
+    "verified_metrics": {
+        "Phase6_Segmentation": {
+            "LV_Dice": 0.8899179049969925,
+            "LV_IoU": 0.801668551364773,
+            "MYO_Dice": 0.6623536662820664,
+            "MYO_IoU": 0.49516351937456504,
+            "Mean_FG_Dice": 0.7761357856395295,
+            "Mean_FG_IoU": 0.6484160353696691,
+            "LV_Precision": 0.9126206498377063,
+            "LV_Recall": 0.8683172701350417,
+            "MYO_Precision": 0.6351642699751158,
+            "MYO_Recall": 0.6919749501673975,
+            "source": "E:\\~Works\\Cookies\\fatel2\\outputs\\segmentation\\metrics\\final_metrics.json",
+            "status": "VERIFIED"
+        },
+        "Phase7_Heart_ImageOnly": {
+            "Image_Level": {
+                "Accuracy": 0.9628378378378378,
+                "Precision": 1.0,
+                "Recall": 0.7027027027027027,
+                "Specificity": 1.0,
+                "F1": 0.8253968253968254,
+                "AUC": 1.0,
+                "CM": [
+                    [
+                        518,
+                        0
+                    ],
+                    [
+                        22,
+                        52
+                    ]
+                ],
+                "TN": 518,
+                "FP": 0,
+                "FN": 22,
+                "TP": 52
+            },
+            "Patient_Level": {
+                "Accuracy": 1.0,
+                "Precision": 1.0,
+                "Recall": 1.0,
+                "Specificity": 1.0,
+                "F1": 1.0,
+                "AUC": 1.0,
+                "TN": 7,
+                "FP": 0,
+                "FN": 0,
+                "TP": 1
+            },
+            "test_patients_total": 8,
+            "test_chd_patients": 1,
+            "status": "VERIFIED (Recalculated match)"
+        },
+        "Phase7_Heart_ROIGuided": {
+            "Image_Level": {
+                "Accuracy": 0.6807432432432432,
+                "Precision": 0.24444444444444444,
+                "Recall": 0.7432432432432432,
+                "Specificity": 0.6718146718146718,
+                "F1": 0.36789297658862874,
+                "AUC": 0.7687832620265053,
+                "CM": [
+                    [
+                        348,
+                        170
+                    ],
+                    [
+                        19,
+                        55
+                    ]
+                ],
+                "TN": 348,
+                "FP": 170,
+                "FN": 19,
+                "TP": 55
+            },
+            "Patient_Level": {
+                "Accuracy": 0.75,
+                "Precision": 0.3333333333333333,
+                "Recall": 1.0,
+                "Specificity": 0.7142857142857143,
+                "F1": 0.5,
+                "AUC": 0.8571428571428572,
+                "TN": 5,
+                "FP": 2,
+                "FN": 0,
+                "TP": 1
+            },
+            "test_patients_total": 8,
+            "test_chd_patients": 1,
+            "status": "VERIFIED (Recalculated match)"
+        },
+        "Phase8_Heart_Video": {
+            "Accuracy": 0.75,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "Specificity": 0.8571428571428571,
+            "F1": 0.0,
+            "AUC": 0.8571428571428572,
+            "TN": 6,
+            "FP": 1,
+            "FN": 1,
+            "TP": 0,
+            "test_patients": 8,
+            "test_chd_patients": 1,
+            "sampled_frames_per_patient": 10,
+            "patient047_false_positive": true,
+            "patient051_false_negative": true,
+            "status": "VERIFIED (Recalculated match)"
+        },
+        "Phase9_Brain_Planes": {
+            "6_Plane_Accuracy": 0.9421052631578948,
+            "6_Plane_Macro_F1": 0.9304489537934115,
+            "6_Plane_Weighted_F1": 0.9426303284298007,
+            "Brain_Subplane_Accuracy": 0.7358078602620087,
+            "Brain_Subplane_Macro_F1": 0.6817738269128112,
+            "Brain_Subplane_Weighted_F1": 0.7368609243479093,
+            "source": "E:\\~Works\\Cookies\\fatel2\\outputs\\brain_plane_classification\\metrics\\phase9_test_metrics.json",
+            "status": "VERIFIED"
+        },
+        "Phase10_Brain_Abnormality": {
+            "Binary_Accuracy": 0.9923664122137404,
+            "Binary_Macro_F1": 0.9793538219070134,
+            "Binary_Weighted_F1": 0.9924915332743821,
+            "Multiclass_Accuracy": 0.8778625954198473,
+            "Multiclass_Weighted_F1": 0.876985757677271,
+            "Multiclass_Macro_F1_Active_14_Classes": 0.8713783361390232,
+            "Multiclass_Macro_F1_Nominal_16_Classes": 0.7624560441216452,
+            "Discrepancy_Details": {
+                "top_level_metric_json": 0.8713783361390232,
+                "classification_report_macro_avg": 0.7624560441216451,
+                "active_class_count": 14,
+                "zero_support_class_count": 2,
+                "zero_support_classes": [
+                    "holoprosencephaly",
+                    "vein-of-galen"
+                ],
+                "mathematical_explanation": "14 active classes sum to 12.1993. Divided by 14 gives 0.8714 (top-level); divided by 16 gives 0.7625 (table)."
+            },
+            "status": "DISCREPANCY RESOLVED & MATHEMATICALLY VERIFIED"
+        }
+    },
+    "environment": {
+        "timestamp": "2026-09-09 16:50:38",
+        "system": {
+            "os": "Windows",
+            "os_release": "10",
+            "os_version": "10.0.26200",
+            "architecture": "AMD64",
+            "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+            "cpu_cores_physical": 8,
+            "cpu_cores_logical": 12,
+            "total_ram_gb": 15.63
+        },
+        "python": {
+            "version": "3.10.6",
+            "executable": "C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
+        },
+        "packages": {
+            "torch": "2.13.0+cpu",
+            "torchvision": "0.28.0+cpu",
+            "numpy": "2.2.6",
+            "pandas": "2.2.3",
+            "opencv-python": "4.12.0",
+            "Pillow": "12.3.0",
+            "scikit-learn": "1.7.2",
+            "albumentations": "2.0.8"
+        },
+        "acceleration": {
+            "cuda_available": false,
+            "cuda_version": "None",
+            "device_count": 0,
+            "current_device": "CPU"
+        }
+    },
+    "data_integrity": {
+        "raw_zip_present": true,
+        "raw_zip_size_gb": 10.639,
+        "raw_zip_header_sha256": "feff2b0abf2aa7076c382b10462264e70463d8e23b4efd71dc906d9afc667ce9",
+        "manifests_present": {
+            "fecho4d_train": true,
+            "fetal_planes_train": true,
+            "brain_abnormalities_train": true
+        },
+        "raw_zip_modified": false,
+        "status": "PASS"
+    }
+}

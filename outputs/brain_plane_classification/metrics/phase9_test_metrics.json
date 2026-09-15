@@ -1,0 +1,99 @@
+{
+  "plane_accuracy": 0.9421052631578948,
+  "plane_macro_f1": 0.9304489537934115,
+  "plane_weighted_f1": 0.9426303284298007,
+  "brain_plane_accuracy": 0.7358078602620087,
+  "brain_plane_macro_f1": 0.6817738269128112,
+  "brain_plane_weighted_f1": 0.7368609243479093,
+  "composite_f1": 0.8309789030411714,
+  "plane_classification_report": {
+    "Fetal brain": {
+      "precision": 0.9977973568281938,
+      "recall": 0.9890829694323144,
+      "f1-score": 0.993421052631579,
+      "support": 458.0
+    },
+    "Fetal thorax": {
+      "precision": 0.9194139194139194,
+      "recall": 0.9766536964980544,
+      "f1-score": 0.9471698113207547,
+      "support": 257.0
+    },
+    "Fetal abdomen": {
+      "precision": 0.8434782608695652,
+      "recall": 0.97,
+      "f1-score": 0.9023255813953488,
+      "support": 100.0
+    },
+    "Fetal femur": {
+      "precision": 0.7411764705882353,
+      "recall": 0.9767441860465116,
+      "f1-score": 0.842809364548495,
+      "support": 129.0
+    },
+    "Maternal cervix": {
+      "precision": 0.9922779922779923,
+      "recall": 1.0,
+      "f1-score": 0.9961240310077519,
+      "support": 257.0
+    },
+    "Other": {
+      "precision": 0.9726651480637813,
+      "recall": 0.8388998035363457,
+      "f1-score": 0.9008438818565401,
+      "support": 509.0
+    },
+    "accuracy": 0.9421052631578948,
+    "macro avg": {
+      "precision": 0.9111348580069478,
+      "recall": 0.9585634425855377,
+      "f1-score": 0.9304489537934115,
+      "support": 1710.0
+    },
+    "weighted avg": {
+      "precision": 0.9493229016897297,
+      "recall": 0.9421052631578948,
+      "f1-score": 0.9426303284298007,
+      "support": 1710.0
+    }
+  },
+  "brain_plane_classification_report": {
+    "Trans-thalamic": {
+      "precision": 0.8902439024390244,
+      "recall": 0.6108786610878661,
+      "f1-score": 0.7245657568238213,
+      "support": 239.0
+    },
+    "Trans-cerebellum": {
+      "precision": 0.7608695652173914,
+      "recall": 0.9375,
+      "f1-score": 0.84,
+      "support": 112.0
+    },
+    "Trans-ventricular": {
+      "precision": 0.5905511811023622,
+      "recall": 0.8426966292134831,
+      "f1-score": 0.6944444444444444,
+      "support": 89.0
+    },
+    "Other": {
+      "precision": 0.3793103448275862,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.46808510638297873,
+      "support": 18.0
+    },
+    "accuracy": 0.7358078602620087,
+    "macro avg": {
+      "precision": 0.655243748396591,
+      "recall": 0.7505466003531152,
+      "f1-score": 0.6817738269128112,
+      "support": 458.0
+    },
+    "weighted avg": {
+      "precision": 0.7802889198958111,
+      "recall": 0.7358078602620087,
+      "f1-score": 0.7368609243479093,
+      "support": 458.0
+    }
+  }
+}

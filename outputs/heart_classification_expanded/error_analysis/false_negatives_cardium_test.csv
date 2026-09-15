@@ -1,0 +1,2 @@
+image_path,patient_id,diagnosis,ground_truth,prob_chd,log_odds,pred_class_0.5,correct_0.5,source_dataset,trimester,phase
+datasets/Processed/expanded_v1/preprocessed/cardium/test/18_aedxf00014rrfgkl0.png,aedxf00014rrfgkl0,chd,1,0.36511120200157166,-0.55324786901474,0,False,cardium,second_trimester,STATIC

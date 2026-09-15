@@ -1,0 +1,221 @@
+{
+    "project": "FATEL RISK",
+    "title": "Deep Learning-Based Detection of Fetal Heart and Brain Abnormalities from Ultrasound Images and Videos",
+    "freeze_phase": "Phase 12 \u2014 Final Validation, Audit & Project Freeze",
+    "freeze_timestamp": "2026-09-12T11:10:32Z",
+    "system_status": "COMPLETE / PROJECT FROZEN",
+    "environment": {
+        "python_version": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+        "pytorch_version": "2.13.0+cpu",
+        "inference_device": "cpu"
+    },
+    "final_models": {
+        "heart_image_only": {
+            "role": "Primary Heart Image-Only Classifier",
+            "checkpoint": "outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth",
+            "sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+            "architecture": "EfficientNet-B0 (Linear 1280 -> 2)",
+            "input_resolution": "224x224 RGB",
+            "operating_threshold": 0.5,
+            "status": "OFFICIAL / FROZEN",
+            "decision_rule": "P(CHD) >= 0.50 -> CHD, else Healthy"
+        },
+        "heart_roi_guided": {
+            "role": "Heart ROI-Guided Classifier (Segmentation Gated)",
+            "checkpoint": "outputs\\heart_classification\\checkpoints\\ROIGuided_best.pth",
+            "sha256": "4a0072514b3b7f0c0fc36d4a7b7c0ac8a043c536961a2fe19219bfa93ffca8ab",
+            "status": "LEGACY / REFERENCE",
+            "safety_gate": "Blocked if U-Net segmentation is INVALID"
+        },
+        "heart_unet": {
+            "role": "Heart Anatomical Segmentation (LV + MYO)",
+            "checkpoint": "outputs\\segmentation\\checkpoints\\best_unet_model.pth",
+            "sha256": "9c67bb6657b1a12dc45857e6c48638cb6a242e9b7d76fe8a027a8df695132eca",
+            "architecture": "U-Net (init_features=16, 3 classes)",
+            "status": "OFFICIAL / FROZEN"
+        },
+        "heart_video": {
+            "role": "Temporal Cardiac Cineloop Classifier",
+            "checkpoint": "outputs\\video_analysis\\checkpoints\\best_video_model.pth",
+            "sha256": "8b40d9a2291c4fe128dba97d90bae9d36a0006d5f4d3e80e01f60eb7fca7fd43",
+            "architecture": "Temporal EfficientNet-B0 (10 ordered frames, adaptive 1d pool)",
+            "status": "OFFICIAL / FROZEN"
+        },
+        "brain_plane": {
+            "role": "Anatomical Plane & Brain Subplane Router",
+            "checkpoint": "outputs\\brain_plane_classification\\checkpoints\\best_model.pth",
+            "sha256": "e4cb4245eac742c6a6040d8d2c61391f055f70f83b3c3673d6e5f7d4971bf369",
+            "architecture": "Dual-Head EfficientNet-B0 (6 planes + 4 subplanes)",
+            "status": "OFFICIAL / FROZEN"
+        },
+        "brain_abnormality": {
+            "role": "Fetal Brain Abnormality Classifier",
+            "checkpoint": "outputs\\phase10_brain_abnormality\\checkpoints\\best_model.pth",
+            "sha256": "f72f483d6c65ef343efbc923a6f4c628f712c34eb0efa967b592bed93aca5ab6",
+            "architecture": "Dual-Head EfficientNet-B0 (Binary Normal/Abnormal + 16 classes)",
+            "status": "OFFICIAL / FROZEN"
+        }
+    },
+    "datasets_and_manifests": {
+        "frozen_fecho4d_test_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\frozen_fecho4d_test.csv",
+            "sha256": "7809b75f87e35264a84bdba0db936a480c2643662cdd10805ac63642222c35ab",
+            "exists": true
+        },
+        "cardium_test_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\cardium_test.csv",
+            "sha256": "93bc0eea9b7a95c6dab4081ff179dff7045a259551a865d125c29ca11f04b319",
+            "exists": true
+        },
+        "expanded_train_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\expanded_train.csv",
+            "sha256": "e95bf2ab14ae7ba3e5ea118a293709526ce1831a59d40fcc30b88a4afd73b344",
+            "exists": true
+        },
+        "expanded_val_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\expanded_val.csv",
+            "sha256": "17c527a8fc681f12c5fd942c7e36524b35c62600ba5dd36ab0722e2debf39d01",
+            "exists": true
+        },
+        "raw_fecho4d_zip": {
+            "path": "datasets\\Raw\\FeEcho4D.zip",
+            "sha256": "25f58e17d00e0afd63e8a03736021b931b72474262f9163aa7b10cf80f95f9f4",
+            "exists": true
+        }
+    },
+    "validation_summary": {
+        "total_tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "all_tests_passed": true,
+        "test_details": [
+            {
+                "test": "Final Heart Model SHA-256 Match",
+                "status": "PASS",
+                "detail": "Hash=51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef"
+            },
+            {
+                "test": "Active App Model Points to Final Frozen Model",
+                "status": "PASS",
+                "detail": "Loaded: outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth"
+            },
+            {
+                "test": "FeEcho4D Internal Healthy Image E2E",
+                "status": "PASS",
+                "detail": "Pred=Healthy (Prob=0.9997, Threshold=0.5)"
+            },
+            {
+                "test": "FeEcho4D Internal CHD Image E2E",
+                "status": "PASS",
+                "detail": "Pred=CHD (Prob=0.6632, CHD_prob=0.6632)"
+            },
+            {
+                "test": "CARDIUM Healthy Image E2E",
+                "status": "PASS",
+                "detail": "Pred=Healthy (Prob=0.9106, CHD_prob=0.0894)"
+            },
+            {
+                "test": "CARDIUM CHD Image E2E",
+                "status": "PASS",
+                "detail": "Pred=CHD (Prob=0.8591, CHD_prob=0.8591)"
+            },
+            {
+                "test": "External Image Qualitative Sanity Check",
+                "status": "PASS",
+                "detail": "Processed safely without crash (Pred=Healthy)"
+            },
+            {
+                "test": "Segmentation Gate \u2014 VALID State",
+                "status": "PASS",
+                "detail": "Status=VALID, ROI Status=SUCCESS, LV=6.46%"
+            },
+            {
+                "test": "Segmentation Gate \u2014 INVALID State Blocks ROI",
+                "status": "PASS",
+                "detail": "Status=INVALID, ROI=NOT_AVAILABLE, Image-Only preserved=Healthy"
+            },
+            {
+                "test": "Segmentation Gate \u2014 UNCERTAIN State Handled",
+                "status": "PASS",
+                "detail": "Status=UNCERTAIN, Warning flag raised: 'Segmentation is unusually small. Prediction may be unreliable.'"
+            },
+            {
+                "test": "Routing \u2014 Fetal Brain -> Brain Only",
+                "status": "PASS",
+                "detail": "Plane=Fetal brain, Heart is None=True"
+            },
+            {
+                "test": "Routing \u2014 Cardiac -> Heart Only (No Brain Report)",
+                "status": "PASS",
+                "detail": "Decision=Heart analysis, Brain routed away=True"
+            },
+            {
+                "test": "Routing \u2014 Zero Universal Dual Execution",
+                "status": "PASS",
+                "detail": "Single modality report guaranteed per image"
+            },
+            {
+                "test": "Heart Video Temporal Inference E2E",
+                "status": "PASS",
+                "detail": "Frames=10, Pred=Healthy (CHD_prob=0.4876)"
+            },
+            {
+                "test": "Heart Video Model Independence",
+                "status": "PASS",
+                "detail": "Temporal model verified separate from image-only classifier"
+            },
+            {
+                "test": "Brain Pipeline E2E & Multi-Head Classification",
+                "status": "PASS",
+                "detail": "Plane=Fetal brain, Subplane=Trans-thalamic, Abn=Normal, 16-Class=normal"
+            },
+            {
+                "test": "Heart Image-Only Grad-CAM Overlay Validation",
+                "status": "PASS",
+                "detail": "Shape=(224, 224, 3), Class_idx=0"
+            },
+            {
+                "test": "Grad-CAM Fallback for Invalid Segmentation",
+                "status": "PASS",
+                "detail": "Fallback correctly generates final Image-Only CAM: 'Heart Image-Only Grad-CAM (Phase 10-A Unweighted)'"
+            },
+            {
+                "test": "JSON Export \u2014 Heart Image",
+                "status": "PASS",
+                "detail": "Bytes=2504, Model version preserved"
+            },
+            {
+                "test": "JSON Export \u2014 Brain Image",
+                "status": "PASS",
+                "detail": "Bytes=2469, Brain sections preserved"
+            },
+            {
+                "test": "JSON Export \u2014 Heart Video",
+                "status": "PASS",
+                "detail": "Bytes=1625, Temporal metadata preserved"
+            },
+            {
+                "test": "JSON Export \u2014 Invalid Segmentation Case",
+                "status": "PASS",
+                "detail": "Bytes=1542, Blocked ROI preserved in JSON"
+            },
+            {
+                "test": "Deterministic Repeated Inference (3 Runs)",
+                "status": "PASS",
+                "detail": "Prob 1=0.000293, Prob 2=0.000293, Prob 3=0.000293"
+            }
+        ]
+    },
+    "scientific_limitations": [
+        "FeEcho4D contains only 5 CHD patients in the annotated cohort (1 in test split).",
+        "FeEcho4D frozen test contains only 1 CHD patient.",
+        "FeEcho4D CHD diversity is limited primarily to dTGA and ToF.",
+        "VSD is not represented in the FeEcho4D training cohort.",
+        "CARDIUM provides additional CHD diversity but its current test cohort is limited.",
+        "CARDIUM external generalization results should not be described as clinical validation.",
+        "Heart video test performance is limited.",
+        "Brain pipeline is image-only.",
+        "No combined Heart + Brain clinical risk score exists.",
+        "System is a research prototype, not a clinical diagnostic device."
+    ]
+}

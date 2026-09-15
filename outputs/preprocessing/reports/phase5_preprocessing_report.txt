@@ -1,0 +1,37 @@
+PHASE 5 PREPROCESSING REPORT
+============================
+
+Dataset: FeEcho4D
+  Total Images: 3848
+  Train: 2664
+  Val: 592
+  Test: 592
+  Dimensions: [224, 224, 3] (Height, Width, Channels)
+  Leakage Detected: False
+
+Dataset: FETAL_PLANES_DB
+  Total Images: 12400
+  Train: 9029
+  Val: 1661
+  Test: 1710
+  Dimensions: [224, 224, 3] (Height, Width, Channels)
+  Leakage Detected: False
+
+Dataset: Brain_Abnormalities
+  Total Images: 870
+  Train: 609
+  Val: 130
+  Test: 131
+  Dimensions: [224, 224, 3] (Height, Width, Channels)
+  Leakage Detected: False
+  Note: EXPERIMENTAL DATASET ONLY
+
+
+SUMMARY:
+- All images resized to 224x224 using aspect-ratio preserving padding.
+- Converted to 3-channel RGB.
+- Datasets saved physically without normalization to allow visual inspection.
+- ImageNet Normalization and augmentations (horizontal flip, small rotations, brightness/contrast) defined as transformations for use strictly during model training loops.
+- Masks preserved and transformed identically where applicable.
+
+DATASETS ARE READY FOR MODEL DEVELOPMENT.

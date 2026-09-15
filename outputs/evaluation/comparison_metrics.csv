@@ -1,0 +1,15 @@
+Phase,Task,Metric,Value
+Phase 6,LV Segmentation,Dice,0.8899
+Phase 6,LV Segmentation,IoU,0.8017
+Phase 6,Myocardium Segmentation,Dice,0.6624
+Phase 7,Image-Only Heart Classification,Accuracy,0.9628
+Phase 7,Image-Only Heart Classification,ROC-AUC,1.0
+Phase 7,ROI-Guided Heart Classification,Accuracy,0.6807
+Phase 8,Heart Video Classification,Accuracy,0.75
+Phase 8,Heart Video Classification,AUC,0.8571428571428572
+Phase 9,Brain Plane (6-class),Accuracy,0.9421
+Phase 9,Brain Plane (6-class),Macro F1,0.9304
+Phase 9,Brain Plane (4-class),Accuracy,0.7358
+Phase 10,Brain Abnormality (Binary),Accuracy,0.9924
+Phase 10,Brain Abnormality (Binary),Macro F1,0.9794
+Phase 10,Brain Abnormality (16-class),Accuracy,0.8779

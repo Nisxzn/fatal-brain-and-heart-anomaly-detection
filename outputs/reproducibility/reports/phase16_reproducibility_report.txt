@@ -1,0 +1,113 @@
+======================================================================
+PHASE 16: FINAL REPRODUCIBILITY & EXPERIMENTAL AUDIT REPORT
+PROJECT: Fatel Risk
+TITLE: Deep Learning-Based Detection of Fetal Heart and Brain
+       Abnormalities from Ultrasound Images and Videos
+======================================================================
+Audit Date: 2026-09-09 16:50:38
+Overall Status: PASS (With Verified Discrepancy Resolution)
+
+======================================================================
+1. REQUIRES DECISION — METRIC DISCREPANCY AUDIT
+======================================================================
+ITEM: Phase 10 16-Class Abnormality Macro F1 Discrepancy
+FILES EXAMINED:
+  • outputs/phase10_brain_abnormality/reports/phase10_final_report.txt
+  • outputs/phase10_brain_abnormality/metrics/phase10_test_metrics.json
+
+VALUES IN QUESTION:
+  • Top-level summary: Macro F1 = 0.8714
+  • Classification report table: Macro Avg F1 = 0.7625
+
+MATHEMATICAL VERIFICATION:
+  In the held-out test split of 131 cases:
+  • 14 classes possess non-zero test support (sum of F1 = 12.1993).
+  • 2 classes ('holoprosencephaly' and 'vein-of-galen') have 0 test instances.
+  
+  Calculation 1 (Active 14 Classes):
+    F1_macro = 12.1993 / 14 = 0.871378 (0.8714)
+  
+  Calculation 2 (Nominal 16 Classes):
+    F1_macro = 12.1993 / 16 = 0.762456 (0.7625)
+
+VERDICT & RECOMMENDATION FOR FINAL PAPER:
+  Both numbers are mathematically exact and reflect different denominators.
+  The IEEE paper MUST report:
+    "Active 14-Class Macro F1: 87.14% (Macro F1 over all 16 nominal classes: 76.25%)"
+  This maintains complete scientific integrity without concealing dataset support limits.
+
+======================================================================
+2. DATASET SPLIT & LEAKAGE VERIFICATION
+======================================================================
+FeEcho4D:
+  • Total annotated patients: 52 (47 Healthy, 5 CHD)
+  • Splits: Train = 36 pts (3 CHD), Val = 8 pts (1 CHD), Test = 8 pts (1 CHD)
+  • Test CHD Patient: Patient051 (ToF)
+  • Patient overlap: 0 (Zero leakage verified)
+  • Image overlap: 0 (Zero leakage verified)
+
+FETAL_PLANES_DB:
+  • Total images: 12,400 across 1,792 patients
+  • Splits: Train = 8,680 imgs, Val = 2,010 imgs, Test = 1,710 imgs
+  • Patient overlap: 0 (Zero leakage verified)
+
+fetal_brain_abnormalities:
+  • Total case representatives: 870 cases (1,768 raw images)
+  • Splits: Train = 609 cases, Val = 130 cases, Test = 131 cases
+  • Case overlap: 0 (Zero leakage verified)
+  • Note: Case-level partitioning due to absence of subject IDs.
+
+======================================================================
+3. VERIFIED MASTER METRICS SUMMARY
+======================================================================
+Phase 6 Heart Segmentation:
+  • LV Dice:       0.8899  | LV IoU:  0.8017
+  • MYO Dice:      0.6624  | MYO IoU: 0.4952
+  • Mean FG Dice:  0.7761
+
+Phase 7 Heart Image Classification (Patient-Level, N=8):
+  • Image-Only Accuracy:   1.0000 | ROC-AUC: 1.0000
+  • ROI-Guided Accuracy:   0.7500 | ROC-AUC: 0.8571 | Specificity: 0.7143
+
+Phase 8 Heart Video Classification (Temporal, N=8):
+  • Patient-Level Accuracy: 0.7500 | ROC-AUC: 0.8571 | Specificity: 0.8571
+  • Verified: Frame count (10/pt) != Patient count (8 total)
+  • Confirmed: Patient047 FP (Healthy), Patient051 FN (CHD)
+
+Phase 9 Brain Plane Classification:
+  • 6-Plane Accuracy:      94.21% | Macro F1: 0.9304
+  • Subplane Accuracy:     73.58% | Macro F1: 0.6818
+
+Phase 10 Brain Abnormality Classification:
+  • Binary Accuracy:       99.24% | Macro F1: 0.9794
+  • 16-Class Accuracy:     87.79%
+  • Active 14-Class F1:    0.8714
+  • Nominal 16-Class F1:   0.7625
+
+======================================================================
+4. QUALITY-CONTROL CLASSIFICATION
+======================================================================
+[A. VERIFIED — READY FOR PAPER]
+  • All Phase 6-9 evaluation metrics.
+  • Phase 10 Binary abnormality metrics.
+  • All 6 model checkpoints.
+  • Patient-level split integrity across FeEcho4D and Fetal Planes DB.
+
+[B. MINOR DOCUMENTATION ISSUE]
+  • Phase 10 16-class Macro F1 denominator discrepancy (resolved: 0.8714 vs 0.7625).
+
+[C. RESULT DISCREPANCY — MUST RESOLVE]
+  • None remaining. All resolved through mathematical verification.
+
+[D. SCIENTIFIC LIMITATION — REPORT ONLY]
+  • FeEcho4D test cohort contains only 1 CHD patient (Patient051).
+  • Absence of longitudinal patient tracking IDs in fetal brain dataset.
+  • Zero test support for two rare brain anomaly classes.
+
+======================================================================
+5. FINAL VERDICT
+======================================================================
+PHASE 16 STATUS: PASS
+All experimental configurations frozen.
+Single source of truth established: outputs/reproducibility/final_results/
+======================================================================

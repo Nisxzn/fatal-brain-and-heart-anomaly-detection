@@ -1,0 +1,42 @@
+# =====================================================================
+# Fatel2 Project - Centralized Path Configurations
+# Phase 0: Dataset & Environment Audit
+# =====================================================================
+
+project:
+  name: "fatel2"
+  root: "."
+
+datasets:
+  raw:
+    fecho4d_zip: "datasets/Raw/FeEcho4D.zip"
+    fetal_brain_abnormalities: "datasets/Raw/fetal_brain_abnormalities"
+    fetal_planes_db: "datasets/Raw/fetal_planes_db"
+  processed:
+    root: "datasets/Processed"
+    preprocessed: "datasets/Processed/preprocessed"
+    final_manifests: "datasets/Processed/final_manifests"
+    fecho4d: "datasets/Processed/preprocessed/fecho4d"
+    fecho4d_images: "datasets/Processed/preprocessed/fecho4d/images"
+    fecho4d_masks: "datasets/Processed/preprocessed/fecho4d/masks"
+    fecho4d_metadata: "datasets/Processed/preprocessed/fecho4d/metadata"
+    patient_metadata_csv: "datasets/Processed/preprocessed/fecho4d/metadata/patient_metadata.csv"
+    image_metadata_csv: "datasets/Processed/preprocessed/fecho4d/metadata/image_metadata.csv"
+    extraction_summary_json: "datasets/Processed/preprocessed/fecho4d/metadata/extraction_summary.json"
+    phase_dir: "datasets/Processed/preprocessed/fecho4d/metadata/phase"
+    fetal_planes: "datasets/Processed/preprocessed/fetal_planes"
+    fetal_planes_images: "datasets/Processed/preprocessed/fetal_planes/images"
+    brain_abnormalities: "datasets/Processed/preprocessed/brain_abnormalities"
+    brain_abnormalities_images: "datasets/Processed/preprocessed/brain_abnormalities/images"
+
+outputs:
+  logs: "outputs/logs"
+  audit_report_json: "outputs/logs/phase0_audit_report.json"
+  audit_report_txt: "outputs/logs/phase0_audit.txt"
+  segmentation:
+    root: "outputs/segmentation"
+    checkpoints: "outputs/segmentation/checkpoints"
+    metrics: "outputs/segmentation/metrics"
+    figures: "outputs/segmentation/figures"
+    logs: "outputs/segmentation/logs"
+    reports: "outputs/segmentation/reports"

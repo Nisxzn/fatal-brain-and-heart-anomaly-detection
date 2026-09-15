@@ -1,0 +1,12 @@
+patient_id,n_images,trimester,mean_prob_chd,detected_at_0.50,detected_at_tau_0.20
+aedxf00029rrfgkl0,12,first_trimester,0.883365198969841,True,True
+aedxf00004rrfgkl0,14,second_trimester,0.8979644179344177,True,True
+aedxf00014rrfgkl0,22,second_trimester,0.7886909612200477,True,True
+aedxf00032rrfgkl0,37,second_trimester,0.8769380337483174,True,True
+aedxf00018rrfgkl0,11,second_trimester,0.9028832370584662,True,True
+aedxf00073rrfgkl0,9,second_trimester,0.7896528442700704,True,True
+aedxf00005rrfgkl0,9,third_trimester,0.9424800276756287,True,True
+aedxf00012rrfgkl0,2,third_trimester,0.7030106484889984,True,True
+aedxf00015rrfgkl0,3,third_trimester,0.7250203092892965,True,True
+aedxf00036rrfgkl0,2,third_trimester,0.7637840807437897,True,True
+aedxf00055rrfgkl0,2,third_trimester,0.7437972128391266,True,True

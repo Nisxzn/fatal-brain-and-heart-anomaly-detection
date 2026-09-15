@@ -1,0 +1,4 @@
+Dataset,Split Strategy,Train,Validation,Test
+FeEcho4D,Patient-Level (Zero Leakage),"36 pts (33 H, 3 CHD)","8 pts (7 H, 1 CHD)","8 pts (7 H, 1 CHD: Patient051)"
+FETAL_PLANES_DB,Patient-Level (Zero Leakage),"8,680 imgs (1,254 pts)","2,010 imgs (290 pts)","1,710 imgs (248 pts)"
+Fetal Brain Abnormalities,Case-Level Representative,"609 cases (1,237 imgs)",130 cases (266 imgs),131 cases (265 imgs)

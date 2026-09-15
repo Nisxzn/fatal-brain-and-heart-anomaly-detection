@@ -1,0 +1,48 @@
+{
+    "image_level": {
+        "Accuracy": 0.6875,
+        "Precision": 1.0,
+        "Recall": 0.375,
+        "Specificity": 1.0,
+        "F1": 0.5454545454545454,
+        "AUC": 0.828125,
+        "CM": [
+            [
+                8,
+                0
+            ],
+            [
+                5,
+                3
+            ]
+        ]
+    },
+    "patient_level": {
+        "Accuracy": 0.5,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Specificity": 1.0,
+        "F1": 0.0,
+        "AUC": 1.0,
+        "CM": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                0
+            ]
+        ]
+    },
+    "patient_breakdown": {
+        "healthy_acc": 1.0,
+        "chd_acc": 0.0,
+        "tof_acc": 0.0,
+        "dtga_acc": 0.0,
+        "healthy_count": 1,
+        "chd_count": 1,
+        "tof_count": 1,
+        "dtga_count": 0
+    }
+}

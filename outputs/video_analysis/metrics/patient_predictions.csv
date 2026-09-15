@@ -1,0 +1,9 @@
+patient_id,diagnosis,true_label,predicted_label,chd_probability
+Patient044,healthy,0,0,0.04318802431225777
+Patient045,healthy,0,0,0.11662407219409943
+Patient046,healthy,0,0,0.4189150631427765
+Patient047,healthy,0,1,0.6891871094703674
+Patient048,healthy,0,0,0.05104340612888336
+Patient049,healthy,0,0,0.1352086365222931
+Patient050,healthy,0,0,0.09576776623725891
+Patient051,ToF,1,0,0.42454078793525696

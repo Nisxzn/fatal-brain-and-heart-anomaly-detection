@@ -1,0 +1,99 @@
+{
+    "timestamp": "2026-09-12T11:09:53Z",
+    "final_heart_image_only_sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+    "expected_final_heart_image_only_sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+    "hash_verified": true,
+    "checkpoints": {
+        "final_heart_image_only": {
+            "path": "outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth",
+            "sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+            "exists": true
+        },
+        "phase10_a_unweighted_source": {
+            "path": "outputs\\heart_classification_expanded\\phase10\\A_unweighted\\checkpoints\\best.pth",
+            "sha256": "51365ebd62c84a8d5ac37d89bb4e3607e1bff47e0d1993e16c16b87518b7e3ef",
+            "exists": true
+        },
+        "phase8_expanded_heart_image_only": {
+            "path": "outputs\\heart_classification_expanded\\checkpoints\\HeartExpanded_ImageOnly_best.pth",
+            "sha256": "46c85f0ee8a83a8512aba85b39e4ffa637c1b3d4075df32b8dc3dcc1d4e410a0",
+            "exists": true
+        },
+        "baseline_heart_image_only": {
+            "path": "outputs\\heart_classification\\checkpoints\\ImageOnly_best.pth",
+            "sha256": "a381572fa2982704ebf812543df536a700dec48fe187d716d653ef31ffa317b9",
+            "exists": true
+        },
+        "heart_roi_guided": {
+            "path": "outputs\\heart_classification\\checkpoints\\ROIGuided_best.pth",
+            "sha256": "4a0072514b3b7f0c0fc36d4a7b7c0ac8a043c536961a2fe19219bfa93ffca8ab",
+            "exists": true
+        },
+        "heart_unet": {
+            "path": "outputs\\segmentation\\checkpoints\\best_unet_model.pth",
+            "sha256": "9c67bb6657b1a12dc45857e6c48638cb6a242e9b7d76fe8a027a8df695132eca",
+            "exists": true
+        },
+        "heart_video": {
+            "path": "outputs\\video_analysis\\checkpoints\\best_video_model.pth",
+            "sha256": "8b40d9a2291c4fe128dba97d90bae9d36a0006d5f4d3e80e01f60eb7fca7fd43",
+            "exists": true
+        },
+        "brain_plane": {
+            "path": "outputs\\brain_plane_classification\\checkpoints\\best_model.pth",
+            "sha256": "e4cb4245eac742c6a6040d8d2c61391f055f70f83b3c3673d6e5f7d4971bf369",
+            "exists": true
+        },
+        "brain_abnormality": {
+            "path": "outputs\\phase10_brain_abnormality\\checkpoints\\best_model.pth",
+            "sha256": "f72f483d6c65ef343efbc923a6f4c628f712c34eb0efa967b592bed93aca5ab6",
+            "exists": true
+        }
+    },
+    "manifests": {
+        "frozen_fecho4d_test_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\frozen_fecho4d_test.csv",
+            "sha256": "7809b75f87e35264a84bdba0db936a480c2643662cdd10805ac63642222c35ab",
+            "exists": true
+        },
+        "cardium_test_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\cardium_test.csv",
+            "sha256": "93bc0eea9b7a95c6dab4081ff179dff7045a259551a865d125c29ca11f04b319",
+            "exists": true
+        },
+        "expanded_train_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\expanded_train.csv",
+            "sha256": "e95bf2ab14ae7ba3e5ea118a293709526ce1831a59d40fcc30b88a4afd73b344",
+            "exists": true
+        },
+        "expanded_val_csv": {
+            "path": "datasets\\Processed\\expanded_v1\\expanded_val.csv",
+            "sha256": "17c527a8fc681f12c5fd942c7e36524b35c62600ba5dd36ab0722e2debf39d01",
+            "exists": true
+        },
+        "raw_fecho4d_zip": {
+            "path": "datasets\\Raw\\FeEcho4D.zip",
+            "sha256": "25f58e17d00e0afd63e8a03736021b931b72474262f9163aa7b10cf80f95f9f4",
+            "exists": true
+        }
+    },
+    "model_manager_status": {
+        "device": "cpu",
+        "models_loaded": [
+            "heart_unet",
+            "heart_image_only",
+            "heart_roi_guided",
+            "heart_video",
+            "brain_plane",
+            "brain_abnormality"
+        ],
+        "checkpoint_paths": {
+            "heart_unet": "E:\\~Works\\Cookies\\fatel2\\outputs\\segmentation\\checkpoints\\best_unet_model.pth",
+            "heart_image_only": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification_expanded\\final\\heart_image_classifier_final.pth",
+            "heart_roi_guided": "E:\\~Works\\Cookies\\fatel2\\outputs\\heart_classification\\checkpoints\\ROIGuided_best.pth",
+            "heart_video": "E:\\~Works\\Cookies\\fatel2\\outputs\\video_analysis\\checkpoints\\best_video_model.pth",
+            "brain_plane": "E:\\~Works\\Cookies\\fatel2\\outputs\\brain_plane_classification\\checkpoints\\best_model.pth",
+            "brain_abnormality": "E:\\~Works\\Cookies\\fatel2\\outputs\\phase10_brain_abnormality\\checkpoints\\best_model.pth"
+        }
+    }
+}

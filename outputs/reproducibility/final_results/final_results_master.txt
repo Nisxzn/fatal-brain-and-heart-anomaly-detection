@@ -1,0 +1,66 @@
+========================================================================================================
+FATEL RISK: FINAL FROZEN MASTER RESULTS FOR IEEE DOCUMENTATION
+SINGLE SOURCE OF TRUTH (FROZEN PHASE 16 AUDIT)
+========================================================================================================
+
+PROJECT TITLE:
+Deep Learning-Based Detection of Fetal Heart and Brain Abnormalities from Ultrasound Images and Videos
+
+AUDIT TIMESTAMP: 2026-09-09 16:50:38 UTC
+STATUS: VERIFIED & FROZEN (ZERO RETRAINING / ZERO LEAKAGE)
+
+--------------------------------------------------------------------------------------------------------
+1. MASTER EXPERIMENTAL SUMMARY TABLE
+--------------------------------------------------------------------------------------------------------
+Phase     Task                        Model                       Evaluation Level   Accuracy  Precision  Recall   Specificity  F1/Dice  ROC-AUC  Test Support
+--------------------------------------------------------------------------------------------------------
+Phase 6   Heart Segmentation (LV)     U-Net                       Pixel-level        N/A       0.9126     0.8683   N/A          0.8899   N/A      592 frames (8 pts) [IoU: 0.8017]
+Phase 6   Heart Segmentation (MYO)    U-Net                       Pixel-level        N/A       0.6352     0.6920   N/A          0.6624   N/A      592 frames (8 pts) [IoU: 0.4952]
+Phase 7   Heart Image (Image-Only)    EfficientNet-B0             Patient-level      1.0000    1.0000     1.0000   1.0000       1.0000   1.0000   8 pts (1 CHD, 7 Healthy)
+Phase 7   Heart Image (ROI-Guided)    ROI-Guided EfficientNet-B0  Patient-level      0.7500    0.3333     1.0000   0.7143       0.5000   0.8571   8 pts (1 CHD, 7 Healthy)
+Phase 8   Heart Video (Temporal)      Temporal EfficientNet-B0    Sequence/Patient   0.7500    0.0000     0.0000   0.8571       0.0000   0.8571   8 pts (10 frames/pt)
+Phase 9   Anatomical Plane (6-class)  DualHeadFetalPlaneModel     Image-level        0.9421    0.9111     0.9586   N/A          0.9304   N/A      1,710 images (359 pts)
+Phase 9   Brain Subplane (4-class)    DualHeadFetalPlaneModel     Image-level        0.7358    0.6552     0.7505   N/A          0.6818   N/A      458 brain images
+Phase 10  Brain Abnormality (Binary)  DualHeadBrainModel          Case-level         0.9924    0.9643     0.9958   1.0000       0.9794   N/A      131 cases (13 Normal, 118 Abnormal)
+Phase 10  Brain Abnormality (16-cls)  DualHeadBrainModel          Case-level         0.8779    0.7817     0.7668   N/A          0.8714*  N/A      131 cases (14 active, 2 zero-support)
+--------------------------------------------------------------------------------------------------------
+* Note on Phase 10 16-Class Macro F1:
+  - Active 14-Class Macro F1: 0.8714 (evaluated strictly across the 14 classes with test samples).
+  - Nominal 16-Class Macro F1: 0.7625 (averaged across all 16 nominal classes, penalized for 2 zero-support test classes).
+
+--------------------------------------------------------------------------------------------------------
+2. DATASET COHORT & LEAKAGE VERIFICATION
+--------------------------------------------------------------------------------------------------------
+FeEcho4D:
+  - 52 annotated patients (47 Healthy, 5 CHD: 3 dTGA, 2 ToF).
+  - Train: 36 patients (33 Healthy, 3 CHD).
+  - Val:    8 patients (7 Healthy, 1 CHD).
+  - Test:   8 patients (7 Healthy, 1 CHD: Patient051).
+  - Patient Leakage: 0 shared patients across splits.
+  - Image Leakage:   0 shared frames across splits.
+
+FETAL_PLANES_DB:
+  - 12,400 images across 1,792 independent patients.
+  - Train: 8,680 images (1,254 patients).
+  - Val:   2,010 images (290 patients).
+  - Test:  1,710 images (248 patients).
+  - Patient Leakage: 0 shared patients across splits.
+
+fetal_brain_abnormalities:
+  - 870 case representatives (1,768 images).
+  - Train: 609 cases (1,237 images).
+  - Val:   130 cases (266 images).
+  - Test:  131 cases (265 images).
+  - Case Leakage: 0 shared cases across splits.
+  - Limitation: Case-level partitioning due to absence of subject tracking identifiers in public dataset.
+
+--------------------------------------------------------------------------------------------------------
+3. MANDATORY SCIENTIFIC LIMITATIONS
+--------------------------------------------------------------------------------------------------------
+1. Cardiac Sample Constraint: FeEcho4D contains only 5 annotated CHD patients total (1 in held-out test cohort).
+   Results demonstrate technical workflow and temporal feasibility, but are strictly exploratory.
+2. Temporal Frame vs Patient Disctinction: Frame count (10 frames/video) must never be conflated with patient sample size.
+3. Brain Modality Identity: Fetal brain datasets lack verified patient tracking IDs; partitioning is case-level.
+4. Multimodal Independence: Heart and Brain outputs are reported separately without mathematical combination into a single risk score.
+5. Clinical Status: Research prototype solely for algorithmic benchmarking — not clinically validated.
+========================================================================================================

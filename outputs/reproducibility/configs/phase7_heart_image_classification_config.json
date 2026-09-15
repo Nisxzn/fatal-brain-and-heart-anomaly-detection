@@ -1,0 +1,23 @@
+{
+    "task": "Heart Abnormality Classification (Image-Only and ROI-Guided)",
+    "model_architecture": "EfficientNet-B0 (Linear classifier head, 2 classes)",
+    "classes": {
+        "0": "Healthy",
+        "1": "CHD"
+    },
+    "input_size": [
+        224,
+        224
+    ],
+    "dataset": "FeEcho4D (52 annotated patients, 47 Healthy, 5 CHD)",
+    "roi_guidance": "Multiplication with U-Net predicted binary foreground mask (LV + MYO)",
+    "loss_function": "Weighted CrossEntropyLoss",
+    "optimizer": "AdamW (lr=1e-4)",
+    "batch_size": 16,
+    "epochs": 10,
+    "random_seed": 42,
+    "checkpoints": {
+        "ImageOnly": "outputs/heart_classification/checkpoints/ImageOnly_best.pth",
+        "ROIGuided": "outputs/heart_classification/checkpoints/ROIGuided_best.pth"
+    }
+}

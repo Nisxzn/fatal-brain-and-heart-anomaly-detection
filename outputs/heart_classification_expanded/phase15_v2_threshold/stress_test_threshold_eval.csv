@@ -1,0 +1,6 @@
+case,prob_chd,pred_Default (0.50),pred_Max F1,pred_Max Youden J,pred_Spec >= 80%,pred_Sens >= 90%,pred_Balanced Operating Point
+1_FP_Normal,0.868493,CHD,CHD,CHD,CHD,CHD,CHD
+2_FN_VSD_Like,0.907817,CHD,CHD,CHD,CHD,CHD,CHD
+3_FN_ToF,0.238097,Healthy,Healthy,Healthy,Healthy,Healthy,Healthy
+4_TP_Correct_CHD,0.75098,CHD,CHD,CHD,CHD,CHD,CHD
+5_TN_Correct_Healthy,0.787393,CHD,CHD,CHD,CHD,CHD,CHD

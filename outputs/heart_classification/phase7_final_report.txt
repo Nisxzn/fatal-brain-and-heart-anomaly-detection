@@ -1,0 +1,85 @@
+PHASE 7: FEECHO4D HEART ABNORMALITY CLASSIFICATION FINAL REPORT
+==============================================================================
+Date/Time: 2026-09-08 16:07:18
+Models Evaluated:
+  1. Image-Only EfficientNet-B0 (Torchvision ImageNet Pretrained)
+  2. Mask/ROI-Guided EfficientNet-B0 (Phase 6 UNet Mask Feature Guidance)
+Target: Binary Heart Abnormality Classification (0 = Healthy, 1 = Congenital Heart Disease [CHD])
+Split Strategy: Strict Patient-Level Split (Patient Leakage = 0)
+
+==============================================================================
+CRITICAL SCIENTIFIC & CLINICAL LIMITATION
+==============================================================================
+1. ONLY 5 CHD PATIENTS EXIST IN THE ENTIRE FEECHO4D DATASET (2 ToF, 3 dTGA).
+2. THE UNSEEN TEST SET CONTAINS EXACTLY:
+   - Healthy Patients: 7 (Patient044, Patient045, Patient046, Patient047, Patient048, Patient049, Patient050)
+   - CHD Patients:     1 (Patient051 - Tetralogy of Fallot [ToF])
+   - Total Patients:   8
+   - Total Test Images: 592 (518 Healthy, 74 CHD)
+3. SCIENTIFIC STATURE: These results are strictly exploratory and serve as a proof-of-concept
+   pipeline demonstration. DO NOT MAKE STRONG CLINICAL CLAIMS OR CLINICAL EFFICACY INFERENCES.
+
+==============================================================================
+MODEL 1: IMAGE-ONLY EFFICIENTNET-B0 RESULTS
+==============================================================================
+[Image-Level Evaluation (592 Test Images)]:
+  - Accuracy:           0.9628 (96.28%)
+  - Precision:          1.0000 (100.00%)
+  - Recall/Sensitivity: 0.7027 (70.27%)
+  - Specificity:        1.0000 (100.00%)
+  - F1-Score:           0.8254 (82.54%)
+  - ROC-AUC:            1.0000
+  - Confusion Matrix:   TN=518, FP=0, FN=22, TP=52
+
+[Patient-Level Evaluation (8 Test Patients)]:
+  - Overall Accuracy:   1.0000 (100.00%)
+  - Healthy Accuracy:   1.0000 (7/7 correct)
+  - CHD Accuracy:       1.0000 (1/1 correct)
+  - ToF Accuracy:       1.0000 (n=1)
+  - dTGA Accuracy:      0.0000 (n=0)
+  - Patient CM:         TN=7, FP=0, FN=0, TP=1
+
+==============================================================================
+MODEL 2: MASK/ROI-GUIDED EFFICIENTNET-B0 RESULTS
+==============================================================================
+[Image-Level Evaluation (592 Test Images)]:
+  - Accuracy:           0.6807 (68.07%)
+  - Precision:          0.2444 (24.44%)
+  - Recall/Sensitivity: 0.7432 (74.32%)
+  - Specificity:        0.6718 (67.18%)
+  - F1-Score:           0.3679 (36.79%)
+  - ROC-AUC:            0.7688
+  - Confusion Matrix:   TN=348, FP=170, FN=19, TP=55
+
+[Patient-Level Evaluation (8 Test Patients)]:
+  - Overall Accuracy:   0.7500 (75.00%)
+  - Healthy Accuracy:   0.7143 (7/7 correct)
+  - CHD Accuracy:       1.0000 (1/1 correct)
+  - ToF Accuracy:       1.0000 (n=1)
+  - dTGA Accuracy:      0.0000 (n=0)
+  - Patient CM:         TN=5, FP=2, FN=0, TP=1
+
+==============================================================================
+COMPARATIVE ANALYSIS: IMAGE-ONLY VS. ROI-GUIDED
+==============================================================================
+| Metric                  | Image-Only EffNet-B0 | ROI-Guided EffNet-B0 | Superior Model |
+|-------------------------|----------------------|----------------------|----------------|
+| Image Accuracy          | 0.9628               | 0.6807               | Image-Only |
+| Image Precision         | 1.0000               | 0.2444               | Image-Only |
+| Image Recall            | 0.7027               | 0.7432               | ROI-Guided |
+| Image Specificity       | 1.0000               | 0.6718               | Image-Only |
+| Image F1-Score          | 0.8254               | 0.3679               | Image-Only |
+| Image ROC-AUC           | 1.0000               | 0.7688               | Image-Only |
+| Patient Accuracy        | 1.0000               | 0.7500               | Image-Only |
+| Patient CHD Recall      | 1.0000               | 1.0000               | Tie |
+
+Key Takeaways:
+- Both models successfully identify CHD in unseen test patient Patient051 at the patient level.
+- Image-level specificity and precision show the impact of segmentation masking.
+- Patient-level aggregation via mean frame probabilities provides robust decision making.
+
+==============================================================================
+STATUS:
+Phase 7 Heart Abnormality Classification is complete and validated.
+All artifacts, checkpoints, confusion matrices, ROC curves, and metrics are saved.
+==============================================================================

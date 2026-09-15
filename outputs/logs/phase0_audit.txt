@@ -1,0 +1,105 @@
+================================================================================
+FATEL2 - PHASE 0: DATASET & ENVIRONMENT AUDIT REPORT
+Generated: 2026-09-04T21:59:11.152268
+Project Root: E:\~Works\Cookies\fatel2
+================================================================================
+
+EXECUTIVE SUMMARY:
+----------------------------------------
+  check1_environment                 : [WARNING]
+  check2_packages                    : [WARNING]
+  check3_dataset_paths               : [PASS]
+  check4_fecho4d_reduced_integrity   : [PASS]
+  check5_datasets_readability        : [PASS]
+  check6_scripts_and_configs         : [WARNING]
+
+1. ENVIRONMENT & PYTHON:
+----------------------------------------
+  Python Version : 3.10.6 (64bit)
+  Executable     : C:\Users\ADMIN\AppData\Local\Programs\Python\Python310\python.exe
+  Virtual Env    : False
+  Note           : Python 3.10.6 is compatible with standard deep learning toolchains.
+  Note           : No active virtual environment or conda environment detected (using base/system Python). Recommended to isolate dependencies.
+
+2. PACKAGES & HARDWARE ACCELERATION:
+----------------------------------------
+  CUDA Available : False
+  Installed Packages:
+    - torch          : v2.13.0+cpu     (Required)
+    - torchvision    : v0.28.0+cpu     (Required)
+    - numpy          : v2.2.6          (Required)
+    - pandas         : v2.2.3          (Required)
+    - scipy          : v1.15.3         (Required)
+    - sklearn        : v1.7.2          (Required)
+    - cv2            : v4.12.0         (Required)
+    - PIL            : v12.3.0         (Required)
+    - matplotlib     : v3.10.6         (Required)
+    - seaborn        : v0.13.2         (Required)
+    - yaml           : v6.0.3          (Required)
+    - tqdm           : v4.67.3         (Required)
+    - albumentations : v2.0.8          (Required)
+    - openpyxl       : v3.1.5          (Required)
+    - pydantic       : v2.12.5         (Optional/Future)
+    - monai          : NOT INSTALLED   (Optional/Future)
+    - timm           : NOT INSTALLED   (Optional/Future)
+    - torchaudio     : NOT INSTALLED   (Optional/Future)
+  Note           : Missing recommended packages for medical DL phases: monai, timm, torchaudio (e.g., 'monai' for medical segmentation, 'timm' for model architectures)
+  Note           : PyTorch is running on CPU only. CUDA is not available. GPU acceleration will be needed for model training phases.
+
+3. TARGET DATASET PATHS:
+----------------------------------------
+  [FOUND] fecho4d_zip:
+         Path: datasets/Raw/FeEcho4D.zip
+         Size: 10.639 GB (11,423,073,355 bytes)
+  [FOUND] fetal_brain_abnormalities:
+         Path: datasets/Raw/fetal_brain_abnormalities
+         Size: 0.053 GB (56,416,145 bytes)
+  [FOUND] fetal_planes_db:
+         Path: datasets/Raw/fetal_planes_db
+         Size: 1.945 GB (2,088,026,430 bytes)
+  [FOUND] fecho4d_reduced:
+         Path: datasets/Processed/FeEcho4D_reduced
+         Size: 0.347 GB (372,960,049 bytes)
+
+4. FEECHO4D_REDUCED DATASET INTEGRITY:
+----------------------------------------
+  Total Images          : 3848
+  Total Masks           : 3848
+  Matched Pairs         : 3848
+  Unmatched Images      : 0
+  Unmatched Masks       : 0
+  Corrupt/Invalid Files : 0
+  Total Patients        : 52
+  Patient Diagnoses     :
+    - healthy     : 47 patients
+    - dtga        : 3 patients
+    - tof         : 2 patients
+  Image Diagnoses       :
+    - healthy     : 3478 images
+    - dtga        : 222 images
+    - tof         : 148 images
+  Phase Distribution    :
+    - ED          : 1924 images
+    - ES          : 1924 images
+  Metadata Files Status :
+    - patient_metadata_csv     : True
+    - image_metadata_csv       : True
+    - extraction_summary_json  : True
+    - phase_dir_exists         : True
+    - phase_csvs_count         : 0
+
+5. DATASET READABILITY:
+----------------------------------------
+  - fecho4d_zip              : [PASS] Successfully opened ZIP archive (883606 members indexed) and verified member reads.
+  - fetal_brain_abnormalities: [PASS] Verified 1768 images across 16 classes in train/valid/test splits.
+  - fetal_planes_db          : [PASS] Successfully parsed CSV (12400 entries) and verified 12400 images in Images/.
+
+6. SCRIPT CONSISTENCY & FUTURE CONFIGURATIONS:
+----------------------------------------
+  - extract_fecho4d.py       : References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased.
+  - inspect_cfg.py           : References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased.
+  - inspect_zip.py           : References 'datasets/FeEcho4D.zip' instead of 'datasets/Raw/FeEcho4D.zip'. Running this script directly will fail unless updated or path aliased.
+  Missing Configuration Recommendations:
+    - requirements.txt: Package pinning and reproducibility
+    - .gitignore: Ignore large data files (*.zip, datasets/), logs, cache, checkpoints
+================================================================================

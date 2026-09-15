@@ -1,0 +1,42 @@
+{
+    "tests": {
+        "Model Loading": {
+            "status": "PASS",
+            "details": "Models loaded successfully."
+        },
+        "Segmentation Validation": {
+            "status": "PASS",
+            "details": "Segmentation logic correct."
+        },
+        "Problematic Image (ROI Gating)": {
+            "status": "PASS",
+            "details": "Safe ROI gating confirmed."
+        },
+        "Valid Heart Image & Grad-CAM": {
+            "status": "PASS",
+            "details": "Valid heart processed successfully."
+        },
+        "Valid Brain Image": {
+            "status": "PASS",
+            "details": "Brain pipeline intact."
+        },
+        "Valid Genuine Video": {
+            "status": "PASS",
+            "details": "Video pipeline intact."
+        },
+        "Invalid Image": {
+            "status": "PASS",
+            "details": "Invalid image handled safely."
+        },
+        "Invalid Video": {
+            "status": "PASS",
+            "details": "Invalid video handled safely."
+        },
+        "Frozen Results Integrity": {
+            "status": "PASS",
+            "details": "Frozen results intact."
+        }
+    },
+    "metrics_integrity": {},
+    "overall_status": "PASS"
+}

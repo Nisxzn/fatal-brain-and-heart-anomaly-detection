@@ -1,0 +1,19 @@
+{
+    "dataset_splits_verified": true,
+    "no_patient_leakage": true,
+    "no_image_leakage": true,
+    "phase6_metrics_verified": true,
+    "phase7_metrics_verified": true,
+    "phase8_metrics_verified": true,
+    "phase9_metrics_verified": true,
+    "phase10_metrics_verified": true,
+    "phase10_metric_discrepancy_resolved": true,
+    "checkpoints_verified": true,
+    "environment_captured": true,
+    "reproducibility_dry_run_completed": true,
+    "raw_zip_untouched": true,
+    "previous_results_untouched": true,
+    "final_results_master_generated": true,
+    "paper_ready_tables_generated": true,
+    "validation_status": "PASS"
+}

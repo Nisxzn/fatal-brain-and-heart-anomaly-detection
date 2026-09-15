@@ -1,0 +1,3 @@
+Task,Accuracy,Macro F1,Weighted F1,Test Samples,Weak Area
+6 Anatomical Planes,0.9421,0.9304,0.9426,"1,710 images",None (Strong performance across all 6 planes)
+4 Brain Subplanes,0.7358,0.6818,0.7369,458 brain images,"Trans-thalamic recall (0.6109), Other subplane precision (0.3793)"

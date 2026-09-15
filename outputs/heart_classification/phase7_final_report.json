@@ -1,0 +1,131 @@
+{
+    "timestamp": "2026-09-08 16:07:18",
+    "dataset": "FeEcho4D",
+    "scientific_limitation": {
+        "total_chd_patients": 5,
+        "test_chd_patients": 1,
+        "test_healthy_patients": 7,
+        "test_total_patients": 8,
+        "test_total_images": 592,
+        "warning": "Exploratory results only. Small CHD cohort (n=5 total, n=1 test). Do not make clinical claims."
+    },
+    "models": {
+        "ImageOnly_EfficientNet_B0": {
+            "image_level": {
+                "Accuracy": 0.9628378378378378,
+                "Precision": 1.0,
+                "Recall": 0.7027027027027027,
+                "Specificity": 1.0,
+                "F1": 0.8253968253968254,
+                "AUC": 1.0,
+                "CM": [
+                    [
+                        518,
+                        0
+                    ],
+                    [
+                        22,
+                        52
+                    ]
+                ],
+                "TN": 518,
+                "FP": 0,
+                "FN": 22,
+                "TP": 52
+            },
+            "patient_level": {
+                "Accuracy": 1.0,
+                "Precision": 1.0,
+                "Recall": 1.0,
+                "Specificity": 1.0,
+                "F1": 1.0,
+                "AUC": 1.0,
+                "CM": [
+                    [
+                        7,
+                        0
+                    ],
+                    [
+                        0,
+                        1
+                    ]
+                ],
+                "TN": 7,
+                "FP": 0,
+                "FN": 0,
+                "TP": 1
+            },
+            "patient_breakdown": {
+                "healthy_acc": 1.0,
+                "chd_acc": 1.0,
+                "tof_acc": 1.0,
+                "dtga_acc": 0.0,
+                "healthy_count": 7,
+                "chd_count": 1,
+                "tof_count": 1,
+                "dtga_count": 0
+            }
+        },
+        "ROIGuided_EfficientNet_B0": {
+            "image_level": {
+                "Accuracy": 0.6807432432432432,
+                "Precision": 0.24444444444444444,
+                "Recall": 0.7432432432432432,
+                "Specificity": 0.6718146718146718,
+                "F1": 0.36789297658862874,
+                "AUC": 0.7687832620265053,
+                "CM": [
+                    [
+                        348,
+                        170
+                    ],
+                    [
+                        19,
+                        55
+                    ]
+                ],
+                "TN": 348,
+                "FP": 170,
+                "FN": 19,
+                "TP": 55
+            },
+            "patient_level": {
+                "Accuracy": 0.75,
+                "Precision": 0.3333333333333333,
+                "Recall": 1.0,
+                "Specificity": 0.7142857142857143,
+                "F1": 0.5,
+                "AUC": 0.8571428571428572,
+                "CM": [
+                    [
+                        5,
+                        2
+                    ],
+                    [
+                        0,
+                        1
+                    ]
+                ],
+                "TN": 5,
+                "FP": 2,
+                "FN": 0,
+                "TP": 1
+            },
+            "patient_breakdown": {
+                "healthy_acc": 0.7142857142857143,
+                "chd_acc": 1.0,
+                "tof_acc": 1.0,
+                "dtga_acc": 0.0,
+                "healthy_count": 7,
+                "chd_count": 1,
+                "tof_count": 1,
+                "dtga_count": 0
+            }
+        }
+    },
+    "comparison": {
+        "superior_auc": "Image-Only",
+        "superior_f1": "Image-Only",
+        "both_identified_unseen_chd_patient": true
+    }
+}

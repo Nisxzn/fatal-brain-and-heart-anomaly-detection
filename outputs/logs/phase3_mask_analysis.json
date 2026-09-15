@@ -1,0 +1,39 @@
+{
+    "mask_label_verification": {
+        "unique_values_found": [
+            0,
+            255,
+            127
+        ],
+        "background_0_pixels": 1032778614,
+        "background_percentage": 85.92426442901316,
+        "lv_127_pixels": 112188094,
+        "lv_percentage": 9.33373263540775,
+        "myo_255_pixels": 56997162,
+        "myo_percentage": 4.742002935579087,
+        "unexpected_pixels": 0
+    },
+    "image_mask_alignment": {
+        "total_checked": 3848,
+        "valid_pairs": 3848,
+        "invalid_pairs": 0,
+        "dimension_mismatches": 0,
+        "filename_mismatches": 0
+    },
+    "morphology_stats": {
+        "lv_area_mean": 29154.70608108108,
+        "lv_area_std": 16247.051389619031,
+        "myo_area_mean": 14812.152027027027,
+        "myo_area_std": 5570.371258721047
+    },
+    "outliers": {
+        "total_flagged": 1043
+    },
+    "ed_es_findings": {
+        "mean_area_difference": 10562.317567567567
+    },
+    "recommended_cardiac_roi_strategy": {
+        "strategy": "C. Mask-guided ROI crop (dynamically expanded)",
+        "reasoning": "Full-image segmentation (A) wastes compute on empty ultrasound sweeps. Bounding-box (B) is too tight and removes surrounding cardiac structures necessary to identify CHD context (like great vessels in dTGA/ToF). A Mask-guided ROI crop dynamically expanded by a structural margin (e.g., +20% padding around the LV+Myo bounding box) preserves clinical context while rejecting irrelevant scan artifacts."
+    }
+}

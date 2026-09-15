@@ -1,0 +1,430 @@
+{
+  "timestamp": "2026-09-11 20:21:02",
+  "training_config": {
+    "head_epochs": 2,
+    "ft_epochs": 1,
+    "lr": 0.001,
+    "batch_size": 16,
+    "patience": 2,
+    "seed": 42,
+    "class_weights": [
+      0.6665540540540541,
+      2.0010141987829613
+    ],
+    "class_weight_ratio": 3.0020283975659225
+  },
+  "models": {
+    "HeartExpanded_ImageOnly": {
+      "best_epoch": 3,
+      "best_val_auc": 0.9602,
+      "best_val_f1": 0.7945,
+      "fecho_test": {
+        "image_level": {
+          "Accuracy": 0.9493243243243243,
+          "Precision": 1.0,
+          "Recall": 0.5945945945945946,
+          "Specificity": 1.0,
+          "F1": 0.7457627118644068,
+          "AUC": 0.9994521548575603,
+          "CM": [
+            [
+              518,
+              0
+            ],
+            [
+              30,
+              44
+            ]
+          ],
+          "TN": 518,
+          "FP": 0,
+          "FN": 30,
+          "TP": 44
+        },
+        "patient_level": {
+          "Accuracy": 1.0,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "Specificity": 1.0,
+          "F1": 1.0,
+          "AUC": 1.0,
+          "CM": [
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "TN": 7,
+          "FP": 0,
+          "FN": 0,
+          "TP": 1
+        },
+        "patient_breakdown": {
+          "healthy_acc": 1.0,
+          "chd_acc": 1.0,
+          "tof_acc": 1.0,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 7,
+          "chd_count": 1,
+          "tof_count": 1,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      },
+      "cardium_test": {
+        "image_level": {
+          "Accuracy": 0.5939849624060151,
+          "Precision": 0.5327510917030568,
+          "Recall": 0.991869918699187,
+          "Specificity": 0.2517482517482518,
+          "F1": 0.6931818181818182,
+          "AUC": 0.7719028938541134,
+          "CM": [
+            [
+              36,
+              107
+            ],
+            [
+              1,
+              122
+            ]
+          ],
+          "TN": 36,
+          "FP": 107,
+          "FN": 1,
+          "TP": 122
+        },
+        "patient_level": {
+          "Accuracy": 0.45454545454545453,
+          "Precision": 0.3793103448275862,
+          "Recall": 1.0,
+          "Specificity": 0.18181818181818182,
+          "F1": 0.55,
+          "AUC": 0.8388429752066116,
+          "CM": [
+            [
+              4,
+              18
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          "TN": 4,
+          "FP": 18,
+          "FN": 0,
+          "TP": 11
+        },
+        "patient_breakdown": {
+          "healthy_acc": 0.18181818181818182,
+          "chd_acc": 1.0,
+          "tof_acc": null,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 22,
+          "chd_count": 11,
+          "tof_count": 0,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      },
+      "training_history": {
+        "train_loss": [
+          0.4273,
+          0.3428,
+          0.2571,
+          0.205,
+          0.1788
+        ],
+        "val_loss": [
+          0.4123,
+          0.3759,
+          0.3108,
+          0.2252,
+          0.2831
+        ],
+        "val_auc": [
+          0.9047,
+          0.9248,
+          0.9538,
+          0.9602,
+          0.952
+        ],
+        "val_f1": [
+          0.7568,
+          0.7761,
+          0.7547,
+          0.7945,
+          0.7732
+        ]
+      }
+    },
+    "HeartExpanded_ROIGuided": {
+      "best_epoch": 1,
+      "best_val_auc": 0.9182,
+      "best_val_f1": 0.7981,
+      "fecho_test": {
+        "image_level": {
+          "Accuracy": 0.8108108108108109,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "Specificity": 0.9266409266409267,
+          "F1": 0.0,
+          "AUC": 0.3927788792653658,
+          "CM": [
+            [
+              480,
+              38
+            ],
+            [
+              74,
+              0
+            ]
+          ],
+          "TN": 480,
+          "FP": 38,
+          "FN": 74,
+          "TP": 0
+        },
+        "patient_level": {
+          "Accuracy": 0.875,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "Specificity": 1.0,
+          "F1": 0.0,
+          "AUC": 0.1428571428571429,
+          "CM": [
+            [
+              7,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "TN": 7,
+          "FP": 0,
+          "FN": 1,
+          "TP": 0
+        },
+        "patient_breakdown": {
+          "healthy_acc": 1.0,
+          "chd_acc": 0.0,
+          "tof_acc": 0.0,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 7,
+          "chd_count": 1,
+          "tof_count": 1,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      },
+      "cardium_test": {
+        "image_level": {
+          "Accuracy": 0.46616541353383456,
+          "Precision": 0.46387832699619774,
+          "Recall": 0.991869918699187,
+          "Specificity": 0.013986013986013986,
+          "F1": 0.6321243523316062,
+          "AUC": 0.4609699243845585,
+          "CM": [
+            [
+              2,
+              141
+            ],
+            [
+              1,
+              122
+            ]
+          ],
+          "TN": 2,
+          "FP": 141,
+          "FN": 1,
+          "TP": 122
+        },
+        "patient_level": {
+          "Accuracy": 0.3333333333333333,
+          "Precision": 0.3333333333333333,
+          "Recall": 1.0,
+          "Specificity": 0.0,
+          "F1": 0.5,
+          "AUC": 0.5227272727272727,
+          "CM": [
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              11
+            ]
+          ],
+          "TN": 0,
+          "FP": 22,
+          "FN": 0,
+          "TP": 11
+        },
+        "patient_breakdown": {
+          "healthy_acc": 0.0,
+          "chd_acc": 1.0,
+          "tof_acc": null,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 22,
+          "chd_count": 11,
+          "tof_count": 0,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      },
+      "training_history": {
+        "train_loss": [
+          0.4997,
+          0.4321,
+          0.3367
+        ],
+        "val_loss": [
+          0.5268,
+          0.4958,
+          0.3037
+        ],
+        "val_auc": [
+          0.8335,
+          0.8617,
+          0.9182
+        ],
+        "val_f1": [
+          0.6634,
+          0.7115,
+          0.7981
+        ]
+      }
+    },
+    "FrozenBaseline_ImageOnly": {
+      "fecho_test": {
+        "image_level": {
+          "Accuracy": 0.9628378378378378,
+          "Precision": 1.0,
+          "Recall": 0.7027027027027027,
+          "Specificity": 1.0,
+          "F1": 0.8253968253968254,
+          "AUC": 1.0,
+          "CM": [
+            [
+              518,
+              0
+            ],
+            [
+              22,
+              52
+            ]
+          ],
+          "TN": 518,
+          "FP": 0,
+          "FN": 22,
+          "TP": 52
+        },
+        "patient_level": {
+          "Accuracy": 1.0,
+          "Precision": 1.0,
+          "Recall": 1.0,
+          "Specificity": 1.0,
+          "F1": 1.0,
+          "AUC": 1.0,
+          "CM": [
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "TN": 7,
+          "FP": 0,
+          "FN": 0,
+          "TP": 1
+        },
+        "patient_breakdown": {
+          "healthy_acc": 1.0,
+          "chd_acc": 1.0,
+          "tof_acc": 1.0,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 7,
+          "chd_count": 1,
+          "tof_count": 1,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      },
+      "cardium_test": {
+        "image_level": {
+          "Accuracy": 0.5413533834586466,
+          "Precision": 0.6666666666666666,
+          "Recall": 0.016260162601626018,
+          "Specificity": 0.993006993006993,
+          "F1": 0.031746031746031744,
+          "AUC": 0.4941724941724942,
+          "CM": [
+            [
+              142,
+              1
+            ],
+            [
+              121,
+              2
+            ]
+          ],
+          "TN": 142,
+          "FP": 1,
+          "FN": 121,
+          "TP": 2
+        },
+        "patient_level": {
+          "Accuracy": 0.6666666666666666,
+          "Precision": 0.0,
+          "Recall": 0.0,
+          "Specificity": 1.0,
+          "F1": 0.0,
+          "AUC": 0.5867768595041323,
+          "CM": [
+            [
+              22,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "TN": 22,
+          "FP": 0,
+          "FN": 11,
+          "TP": 0
+        },
+        "patient_breakdown": {
+          "healthy_acc": 1.0,
+          "chd_acc": 0.0,
+          "tof_acc": null,
+          "vsd_acc": null,
+          "dtga_acc": null,
+          "healthy_count": 22,
+          "chd_count": 11,
+          "tof_count": 0,
+          "vsd_count": 0,
+          "dtga_count": 0
+        }
+      }
+    }
+  }
+}

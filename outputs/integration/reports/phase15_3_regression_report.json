@@ -1,0 +1,34 @@
+{
+    "timestamp": "2026-09-11T09:34:51Z",
+    "overall_status": "PASS",
+    "regression_results": {
+        "TEST_1_normal_heart": {
+            "status": "PASS",
+            "predicted_modality": "HEART",
+            "heart_validity": "VALID",
+            "brain_validity": "INVALID"
+        },
+        "TEST_2_abnormal_heart_chd": {
+            "status": "PASS",
+            "predicted_modality": "HEART",
+            "heart_validity": "VALID",
+            "brain_validity": "INVALID"
+        },
+        "TEST_3_normal_brain": {
+            "status": "PASS",
+            "predicted_modality": "BRAIN",
+            "heart_validity": "INVALID",
+            "brain_validity": "VALID"
+        },
+        "TEST_4_unsupported_anatomy": {
+            "status": "PASS",
+            "abdomen_modality": "OTHER",
+            "external_modality": "OTHER"
+        },
+        "TEST_5_invalid_input": {
+            "status": "PASS",
+            "handled_gracefully": true,
+            "error_type": "InvalidImageInput"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "task": "Dual-Head Binary and 16-Class Brain Abnormality Classification",
+    "model_architecture": "DualHeadBrainModel (EfficientNet-B0 backbone)",
+    "heads": {
+        "binary_head": [
+            "Normal",
+            "Abnormal"
+        ],
+        "multi_head": [
+            "normal",
+            "mild-ventriculomegaly",
+            "moderate-ventriculomegaly",
+            "encephalocele",
+            "arachnoid-cyst",
+            "cerebellah-hypoplasia",
+            "severe-ventriculomegaly",
+            "polencephaly",
+            "colphocephaly",
+            "intracranial-hemorrdge",
+            "anold-chiari-malformation",
+            "m-magna",
+            "hydracenphaly",
+            "holoprosencephaly",
+            "intracranial-tumor",
+            "vein-of-galen"
+        ]
+    },
+    "input_size": [
+        224,
+        224
+    ],
+    "dataset": "fetal_brain_abnormalities (870 case representatives, 1,768 images)",
+    "loss_function": "Weighted CrossEntropyLoss (Joint binary + multiclass)",
+    "optimizer": "AdamW (lr=1e-4)",
+    "batch_size": 16,
+    "epochs": 10,
+    "random_seed": 42,
+    "checkpoint": "outputs/phase10_brain_abnormality/checkpoints/best_model.pth"
+}

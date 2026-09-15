@@ -1,0 +1,2 @@
+Model,Sampling,Patient Accuracy,Sensitivity (CHD),Specificity (Healthy),ROC-AUC,Observed Behavior
+Temporal EfficientNet-B0,10 Uniform Frames / Sequence,0.75,0.0,0.8571,0.8571,"Patient047 FP (Healthy misclassified), Patient051 FN (CHD misclassified)"

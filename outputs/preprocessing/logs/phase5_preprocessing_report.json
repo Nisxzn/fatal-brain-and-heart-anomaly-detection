@@ -1,0 +1,41 @@
+{
+    "status": "completed",
+    "datasets": {
+        "FeEcho4D": {
+            "total_images": 3848,
+            "train": 2664,
+            "val": 592,
+            "test": 592,
+            "image_dimensions": [
+                224,
+                224,
+                3
+            ],
+            "patient_leakage": false
+        },
+        "FETAL_PLANES_DB": {
+            "total_images": 12400,
+            "train": 9029,
+            "val": 1661,
+            "test": 1710,
+            "image_dimensions": [
+                224,
+                224,
+                3
+            ],
+            "patient_leakage": false
+        },
+        "Brain_Abnormalities": {
+            "total_images": 870,
+            "train": 609,
+            "val": 130,
+            "test": 131,
+            "image_dimensions": [
+                224,
+                224,
+                3
+            ],
+            "patient_leakage": false
+        }
+    }
+}

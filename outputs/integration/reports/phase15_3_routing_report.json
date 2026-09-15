@@ -1,0 +1,21 @@
+{
+    "tests": {
+        "Test: Normal fetal heart image routes to HEART": {
+            "status": "PASS",
+            "details": "Heart image routed correctly."
+        },
+        "Test: Abnormal fetal heart image routes to HEART": {
+            "status": "PASS",
+            "details": "Abnormal Heart image routed correctly."
+        },
+        "Test: Normal fetal brain image routes to BRAIN": {
+            "status": "PASS",
+            "details": "Brain image routed correctly."
+        },
+        "Test: Ambiguous/non-target image routes to UNCERTAIN": {
+            "status": "PASS",
+            "details": "Ambiguous image routed correctly."
+        }
+    },
+    "overall_status": "PASS"
+}

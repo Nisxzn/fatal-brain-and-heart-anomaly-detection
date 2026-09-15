@@ -1,0 +1,1 @@
+case_id,image_path,diagnosis,view,source,router_prediction,router_confidence,routing_state,segmentation_state,image_only_probability,image_only_prediction,threshold,gradcam_status,label,is_fp,is_fn,is_tp,is_tn

@@ -1,0 +1,492 @@
+{
+  "metadata": {
+    "phase": "Phase 1: Complete Dataset Analysis",
+    "project": "Fatel2",
+    "timestamp": "2026-09-04T22:19:13.848992",
+    "project_root": "E:\\~Works\\Cookies\\fatel2"
+  },
+  "datasets": {
+    "fecho4d_reduced": {
+      "dataset_name": "FeEcho4D_reduced",
+      "patients": {
+        "total_patients": 52,
+        "healthy": 47,
+        "tof": 2,
+        "dtga": 3,
+        "distribution": {
+          "healthy": 47,
+          "dtga": 3,
+          "tof": 2
+        },
+        "images_per_patient": {
+          "min": 74,
+          "max": 74,
+          "mean": 74.0,
+          "median": 74.0
+        }
+      },
+      "images": {
+        "total_images": 3848,
+        "diagnosis_distribution": {
+          "healthy": 3478,
+          "dtga": 222,
+          "tof": 148
+        },
+        "ed_images": 1924,
+        "es_images": 1924,
+        "ed_es_complete_per_patient": true,
+        "dimensions": [
+          [
+            593,
+            590
+          ],
+          [
+            599,
+            606
+          ]
+        ],
+        "formats": [
+          "PNG"
+        ],
+        "channels_modes": [
+          "L"
+        ],
+        "file_size_bytes_mean": 93556.3154885655,
+        "file_size_bytes_total": 360004702,
+        "pixel_intensity_stats": {
+          "mean_intensity": 48.20163925170898,
+          "std_intensity": 53.03986152648926,
+          "min_intensity": 0.0,
+          "max_intensity": 255.0
+        },
+        "quality": {
+          "corrupt_or_unreadable": 0,
+          "zero_byte_files": 0,
+          "unexpected_dimensions_count": 2
+        }
+      },
+      "masks": {
+        "total_masks": 3848,
+        "matched_pairs": 3848,
+        "missing_masks": 0,
+        "orphan_masks": 0,
+        "mask_statistics": {
+          "unique_values": [
+            0,
+            127,
+            255
+          ],
+          "mask_dimensions": [
+            [
+              593,
+              590
+            ],
+            [
+              590,
+              587
+            ],
+            [
+              599,
+              606
+            ]
+          ],
+          "empty_masks_in_sample": 0,
+          "mean_fg_ratio_percent": 11.642599677939334,
+          "mean_lv_pixels": 25364.495,
+          "mean_myo_pixels": 15830.715,
+          "class_interpretation": {
+            "0": "Background",
+            "127": "Left Ventricle (LV) Blood Pool / Cavity",
+            "255": "Left Ventricular Myocardium"
+          }
+        }
+      },
+      "metadata_consistency": {
+        "missing_patient_ids": 0,
+        "missing_diagnoses": 0,
+        "missing_phases": 0,
+        "duplicate_metadata_rows": 0,
+        "images_without_metadata": 0,
+        "metadata_without_images": 0,
+        "relational_integrity": "PERFECT"
+      },
+      "duplicate_analysis": {
+        "unique_image_hashes": 3848,
+        "duplicate_image_hash_groups": 0,
+        "duplicate_image_instances": 0,
+        "unique_mask_hashes": 3848,
+        "duplicate_mask_hash_groups": 0,
+        "duplicate_mask_instances": 0,
+        "note": "No exact duplicate images found."
+      }
+    },
+    "fetal_planes_db": {
+      "dataset_name": "FETAL_PLANES_DB",
+      "dataset_statistics": {
+        "total_images_csv": 12400,
+        "total_images_disk": 12400,
+        "total_patients": 1792,
+        "images_per_patient": {
+          "min": 1,
+          "max": 88,
+          "mean": 6.919642857142857,
+          "median": 4.0
+        }
+      },
+      "plane_distribution": {
+        "counts": {
+          "Other": 4213,
+          "Fetal brain": 3092,
+          "Fetal thorax": 1718,
+          "Maternal cervix": 1626,
+          "Fetal femur": 1040,
+          "Fetal abdomen": 711
+        },
+        "percentages": {
+          "Other": 33.98,
+          "Fetal brain": 24.94,
+          "Fetal thorax": 13.85,
+          "Maternal cervix": 13.11,
+          "Fetal femur": 8.39,
+          "Fetal abdomen": 5.73
+        },
+        "brain_images_count": 3092,
+        "non_brain_images_count": 9308
+      },
+      "brain_plane_sub_distribution": {
+        "counts": {
+          "Not A Brain": 9308,
+          "Trans-thalamic": 1638,
+          "Trans-cerebellum": 714,
+          "Trans-ventricular": 597,
+          "Other": 143
+        },
+        "percentages": {
+          "Not A Brain": 75.06,
+          "Trans-thalamic": 13.21,
+          "Trans-cerebellum": 5.76,
+          "Trans-ventricular": 4.81,
+          "Other": 1.15
+        }
+      },
+      "patient_relationship": {
+        "patients_per_plane": {
+          "Fetal abdomen": 595,
+          "Fetal brain": 1082,
+          "Fetal femur": 754,
+          "Fetal thorax": 755,
+          "Maternal cervix": 917,
+          "Other": 734
+        },
+        "multi_plane_patients_count": 1069,
+        "multi_plane_patients_percent": 59.65
+      },
+      "metadata_consistency": {
+        "missing_on_disk": 12400,
+        "missing_in_csv": 12400,
+        "duplicate_csv_rows": 0,
+        "duplicate_image_names": 0,
+        "status": "FAIL"
+      },
+      "image_properties": {
+        "dimensions_sample": [
+          [
+            648,
+            377
+          ],
+          [
+            688,
+            425
+          ],
+          [
+            325,
+            381
+          ],
+          [
+            650,
+            383
+          ],
+          [
+            649,
+            382
+          ],
+          [
+            645,
+            386
+          ],
+          [
+            687,
+            424
+          ],
+          [
+            646,
+            381
+          ],
+          [
+            647,
+            381
+          ],
+          [
+            560,
+            378
+          ],
+          [
+            648,
+            390
+          ]
+        ],
+        "formats": [
+          "PNG"
+        ],
+        "modes": [
+          "RGBA",
+          "L"
+        ],
+        "file_size_mean_kb": 164.34,
+        "file_size_total_mb": 1990.06,
+        "mean_intensity": 43.91,
+        "std_intensity": 49.66
+      },
+      "duplicate_analysis": {
+        "unique_image_hashes": 11921,
+        "duplicate_image_groups": 384,
+        "duplicate_image_instances": 479,
+        "duplicate_groups_across_different_planes": 0,
+        "duplicate_groups_across_existing_train_split": 0
+      },
+      "existing_train_column": {
+        "counts": {
+          "1": 7129,
+          "0": 5271
+        },
+        "percentages": {
+          "1": 57.49,
+          "0": 42.51
+        },
+        "patient_level_leakage_in_original_split": 0,
+        "is_safe_for_patient_split": true,
+        "recommendation": "Original split appears patient-separated."
+      }
+    },
+    "fetal_brain_abnormalities": {
+      "dataset_name": "fetal_brain_abnormalities",
+      "structure": {
+        "total_images": 1768,
+        "splits": {
+          "train": 1418,
+          "valid": 174,
+          "test": 176
+        },
+        "dimensions": [
+          [
+            640,
+            640
+          ]
+        ],
+        "formats": [
+          "JPEG"
+        ],
+        "modes": [
+          "RGB"
+        ],
+        "file_size_mean_kb": 31.16,
+        "file_size_total_mb": 53.8
+      },
+      "class_distribution": {
+        "total_classes": 16,
+        "counts": {
+          "moderate-ventriculomegaly": 314,
+          "normal": 282,
+          "mild-ventriculomegaly": 246,
+          "encephalocele": 146,
+          "arachnoid-cyst": 139,
+          "cerebellah-hypoplasia": 130,
+          "severe-ventriculomegaly": 126,
+          "polencephaly": 98,
+          "colphocephaly": 90,
+          "intracranial-hemorrdge": 58,
+          "anold-chiari-malformation": 50,
+          "m-magna": 38,
+          "hydracenphaly": 20,
+          "intracranial-tumor": 14,
+          "holoprosencephaly": 12,
+          "vein-of-galen": 5
+        },
+        "percentages": {
+          "moderate-ventriculomegaly": 17.76,
+          "normal": 15.95,
+          "mild-ventriculomegaly": 13.91,
+          "encephalocele": 8.26,
+          "arachnoid-cyst": 7.86,
+          "cerebellah-hypoplasia": 7.35,
+          "severe-ventriculomegaly": 7.13,
+          "polencephaly": 5.54,
+          "colphocephaly": 5.09,
+          "intracranial-hemorrdge": 3.28,
+          "anold-chiari-malformation": 2.83,
+          "m-magna": 2.15,
+          "hydracenphaly": 1.13,
+          "intracranial-tumor": 0.79,
+          "holoprosencephaly": 0.68,
+          "vein-of-galen": 0.28
+        },
+        "normal_count": 282,
+        "abnormal_count": 1486,
+        "abnormal_ratio_percent": 84.05,
+        "by_split": {
+          "anold-chiari-malformation": {
+            "train": 44,
+            "valid": 3,
+            "test": 3
+          },
+          "arachnoid-cyst": {
+            "train": 112,
+            "valid": 14,
+            "test": 13
+          },
+          "cerebellah-hypoplasia": {
+            "train": 103,
+            "valid": 11,
+            "test": 16
+          },
+          "colphocephaly": {
+            "train": 72,
+            "valid": 7,
+            "test": 11
+          },
+          "encephalocele": {
+            "train": 113,
+            "valid": 18,
+            "test": 15
+          },
+          "holoprosencephaly": {
+            "train": 7,
+            "valid": 1,
+            "test": 4
+          },
+          "hydracenphaly": {
+            "train": 17,
+            "valid": 1,
+            "test": 2
+          },
+          "intracranial-hemorrdge": {
+            "train": 43,
+            "valid": 7,
+            "test": 8
+          },
+          "intracranial-tumor": {
+            "train": 14
+          },
+          "m-magna": {
+            "train": 32,
+            "valid": 2,
+            "test": 4
+          },
+          "mild-ventriculomegaly": {
+            "train": 195,
+            "valid": 27,
+            "test": 24
+          },
+          "moderate-ventriculomegaly": {
+            "train": 258,
+            "valid": 30,
+            "test": 26
+          },
+          "normal": {
+            "train": 227,
+            "valid": 31,
+            "test": 24
+          },
+          "polencephaly": {
+            "train": 83,
+            "valid": 8,
+            "test": 7
+          },
+          "severe-ventriculomegaly": {
+            "train": 94,
+            "valid": 13,
+            "test": 19
+          },
+          "vein-of-galen": {
+            "train": 4,
+            "valid": 1
+          }
+        }
+      },
+      "provenance_and_naming": {
+        "roboflow_hashed_files": 1768,
+        "offline_augmented_files": 1338,
+        "copy_of_prefixed_files": 1486,
+        "percent_augmented": 75.68,
+        "spelling_irregularities_found": [
+          "anold-chiari-malformation",
+          "cerebellah-hypoplasia",
+          "colphocephaly",
+          "hydracenphaly",
+          "intracranial-hemorrdge",
+          "polencephaly",
+          "m-magna"
+        ]
+      },
+      "duplicate_analysis": {
+        "unique_file_hashes": 1687,
+        "exact_duplicate_groups": 81,
+        "exact_duplicate_instances": 81,
+        "exact_duplicates_crossing_splits": 0
+      },
+      "base_case_and_leakage_analysis": {
+        "total_base_cases": 870,
+        "mean_images_per_base_case": 2.03,
+        "leaked_base_case_clusters": 208,
+        "percent_base_cases_leaked": 23.91,
+        "train_valid_leak_clusters": 108,
+        "train_test_leak_clusters": 105,
+        "valid_test_leak_clusters": 21,
+        "all_three_splits_leak_clusters": 13
+      },
+      "patient_identity_status": {
+        "patient_id_available": false,
+        "statement": "Patient-level split cannot currently be verified."
+      },
+      "suitability_assessment": {
+        "rating": "NOT SUITABLE",
+        "justification": [
+          "Severe Split Leakage: 208 source cases leak across train, valid, and test sets.",
+          "Synthetic Contamination: 1338 / 1768 (75.7%) images have pre-baked offline augmentations.",
+          "Exact File Duplicates: Found 81 exact duplicate hash groups (81 duplicate files).",
+          "No Clinical Patient IDs: Patient-level split cannot currently be verified or guaranteed.",
+          "Taxonomy Errors: 7 classes have significant medical spelling errors in folder names."
+        ]
+      }
+    }
+  },
+  "cross_dataset_analysis": {
+    "exact_byte_overlap": {
+      "confirmed_exact_overlap_count": 0,
+      "evidence": "NO EVIDENCE FOUND"
+    },
+    "filename_overlap": {
+      "identical_filenames_count": 0,
+      "evidence": "NO EVIDENCE FOUND"
+    },
+    "perceptual_provenance": {
+      "status": "NO DIRECT HARVESTING EVIDENCE DETECTED",
+      "notes": "fetal_brain_abnormalities images appear to originate from miscellaneous online case reports/journals rather than direct slicing from FETAL_PLANES_DB. Both datasets use distinct imaging resolutions and patient cohorts."
+    },
+    "pipeline_safety_assessment": {
+      "fecho4d_and_fetal_planes": {
+        "safe_to_use_together": true,
+        "reason": "FeEcho4D (Cardiac 4D ultrasound, 52 patients) and FETAL_PLANES_DB (Maternal-fetal screening planes, 1,792 patients) serve complementary functions in the two-stage pipeline (Anatomical Plane Identification -> Heart Segmentation & CHD). They originate from distinct patient populations and protocols with zero cross-leakage."
+      },
+      "brain_abnormalities_inclusion": {
+        "safe_to_use_in_main_pipeline": false,
+        "reason": "fetal_brain_abnormalities contains severe intra-dataset split leakage (208 clusters crossing train/test), pre-baked synthetic augmentations, and missing patient provenance. It must NOT be included in the primary pipeline."
+      }
+    }
+  },
+  "recommendations": {
+    "FeEcho4D_reduced": "PRIMARY",
+    "FETAL_PLANES_DB": "PRIMARY",
+    "fetal_brain_abnormalities": "NOT RECOMMENDED"
+  }
+}

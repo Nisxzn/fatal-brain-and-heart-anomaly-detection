@@ -1,0 +1,5 @@
+Category,Observation,Scientific Impact
+Cardiac Cohort Scarcity,"FeEcho4D dataset contains only 5 annotated CHD patients (3 dTGA, 2 ToF).",Held-out test set contains exactly 1 CHD patient (Patient051); statistical power is exploratory.
+Brain Longitudinal Identity,fetal_brain_abnormalities dataset lacks reliable subject tracking IDs.,Evaluations are strictly case-partitioned rather than patient-longitudinal.
+Zero-Support Rare Brain Anomalies,Two rare anomaly classes had 0 test instances in the split.,Macro F1 drops from 0.8714 (active 14) to 0.7625 (nominal 16).
+Multimodal Independence,Heart and Brain ultrasound originate from distinct screening views and datasets.,Models are evaluated as separate specialist modules; composite risk scores are avoided.

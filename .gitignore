@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments & virtualenvs
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Machine Learning Checkpoints & Weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+outputs/heart_classification_previous_backup/
+outputs/heart_classification_run1_backup/
+
+# Datasets, Archives, and Media
+datasets/
+!datasets/External_Test/
+!datasets/External_Test/metadata/
+!datasets/External_Test/metadata/*.csv
+!datasets/External_Test/external_cases.csv
+*.zip
+*.tar.gz
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+
+# Logs and Scratch
+scratch/
+*.log
+temp/
+tmp/

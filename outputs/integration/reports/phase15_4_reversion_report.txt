@@ -1,0 +1,48 @@
+===========================================================================
+PHASE 15.4 REVERSION AND ORIGINAL ROUTING RESTORATION REPORT
+===========================================================================
+
+Timestamp: 2026-09-11 10:14:49
+Overall Status: PASS
+
+1. EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+Reverted Phase 15.3 Dedicated Modality Router from active inference path. Restored original Phase 15 model-based anatomical routing (Fetal brain -> Brain, Other/Thorax -> Heart) while preserving the complete Phase 15.1 U-Net segmentation safety gate. Invalid segmentations strictly block downstream ROI-guided predictions.
+
+2. ROUTING BEHAVIOR SPECIFICATION
+----------------------------------------------------------------------
+- Fetal brain  -> BRAIN ANALYSIS (Phase 9 planes/subplanes + Phase 10 abnormality)
+- Fetal thorax -> HEART ANALYSIS
+- Other        -> HEART ANALYSIS (Routing heuristic; cardiac localization validated separately)
+- Other non-brain -> HEART ANALYSIS
+
+3. SEGMENTATION SAFETY GATE (PHASE 15.1 PRESERVED)
+----------------------------------------------------------------------
+- VALID segmentation   -> Generates ROI, executes ROI-guided classifier + Image-Only reference
+- INVALID segmentation -> Blocks ROI classifier (NOT AVAILABLE). Image-Only reference only.
+- Gating Rule: NEVER allows an invalid segmentation to produce ROI-guided CHD/Healthy predictions.
+
+4. REGRESSION SCENARIOS SUMMARY
+----------------------------------------------------------------------
+  * check_1_model_manager_state: PASS - {"status": "PASS", "active_models_count": 6, "modality_router_in_active_path": false, "checkpoint_preserved_on_disk": true}
+  * scenario_a_normal_fetal_heart: PASS - {"status": "PASS", "detected_plane": "Maternal cervix", "routing_decision": "Heart analysis", "routing_note": "Heart analysis selected based on anatomical routing. Cardiac localization is validated separately before ROI-guided prediction.", "segmentation_status": "VALID", "roi_prediction_blocked_if_invalid": true, "other_routes_to_heart": true}
+  * scenario_b_abnormal_heart_chd: PASS - {"status": "PASS", "detected_plane": "Fetal thorax", "routing_decision": "Heart analysis", "invalid_segmentation_safely_gated": true}
+  * scenario_c_brain_other_routing_and_gating: PASS - {"status": "PASS", "detected_plane": "Other", "routing_action": "Heart analysis", "scientific_note_present": true, "unet_status": "INVALID", "roi_prediction_blocked": true, "does_not_falsely_claim_heart": true, "does_not_falsely_claim_brain": true}
+  * scenario_d_fetal_brain: PASS - {"status": "PASS", "detected_plane": "Fetal brain", "routing_decision": "Brain analysis", "brain_subplane": "Trans-thalamic", "abnormality_prediction": "Normal", "abnormality_prob": 0.17901001870632172}
+
+5. SCIENTIFIC INTEGRITY & FROZEN CHECKPOINTS
+----------------------------------------------------------------------
+  * phase15_3_modality_router_inactive: PASS
+  * phase15_1_safety_gate_active: PASS
+  * invalid_segmentation_blocks_roi: PASS
+  * fecho4d_zip_untouched: PASS
+  * phase6_metrics_untouched: PASS
+  * phase7_metrics_untouched: PASS
+  * phase8_metrics_untouched: PASS
+  * phase9_metrics_untouched: PASS
+  * phase10_metrics_untouched: PASS
+  * phase16_reproducibility_master_untouched: PASS
+  * no_retraining_performed: PASS
+  * no_datasets_modified: PASS
+
+===========================================================================

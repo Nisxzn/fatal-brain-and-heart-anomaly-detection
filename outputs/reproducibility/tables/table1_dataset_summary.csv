@@ -1,0 +1,4 @@
+Dataset,Modality,Cases/Patients,Annotated Slices/Images,Primary Pathology
+FeEcho4D (Annotated),4D / Spatio-Temporal Echo,52 Patients,"68,265","Healthy (47), dTGA (3), ToF (2)"
+FETAL_PLANES_DB,2D Ultrasound Screening,"1,792 Patients","12,400","6 Planes, 4 Brain Subplanes"
+Fetal Brain Abnormalities,2D Ultrasound Diagnostics,870 Case Representatives,"1,768","Normal (160), 15 Congenital Anomaly Classes"

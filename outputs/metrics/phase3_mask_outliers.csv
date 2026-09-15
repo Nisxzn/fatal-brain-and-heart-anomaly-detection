@@ -1,0 +1,1044 @@
+image_path,patient_id,diagnosis,phase,reason_for_flagging
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice001time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice001time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice002time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice002time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice003time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice003time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice004time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice004time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice005time002.png,Patient001,healthy,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice005time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice006time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice006time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice007time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice007time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice008time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice008time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice009time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice009time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice010time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice010time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice011time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice011time017.png,Patient001,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice012time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice012time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice013time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice013time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice014time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice014time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice015time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice015time017.png,Patient001,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice016time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice017time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice017time017.png,Patient001,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice018time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice018time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice019time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice019time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice020time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice020time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice021time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice021time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice022time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice022time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice023time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice024time002.png,Patient001,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice024time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice025time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice026time002.png,Patient001,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice026time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice027time002.png,Patient001,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice027time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice028time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice029time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice030time002.png,Patient001,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice030time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice031time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice032time017.png,Patient001,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice033time017.png,Patient001,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice034time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice034time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice035time002.png,Patient001,healthy,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice035time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice036time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice036time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice037time002.png,Patient001,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient001_slice037time017.png,Patient001,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice001time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice002time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice003time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice004time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice005time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice006time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice007time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice008time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice009time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice010time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice011time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice012time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice015time006.png,Patient002,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice016time006.png,Patient002,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice018time006.png,Patient002,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice021time021.png,Patient002,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice031time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice032time021.png,Patient002,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice033time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice034time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice035time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice036time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient002_slice037time021.png,Patient002,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice001time021.png,Patient004,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice006time021.png,Patient004,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice014time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice014time021.png,Patient004,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice020time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice021time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice026time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice027time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice027time021.png,Patient004,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice028time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice031time006.png,Patient004,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice035time021.png,Patient004,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice036time021.png,Patient004,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient004_slice037time021.png,Patient004,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice002time004.png,Patient005,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice007time013.png,Patient005,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice008time004.png,Patient005,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice010time004.png,Patient005,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice011time004.png,Patient005,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice014time013.png,Patient005,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice026time004.png,Patient005,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice029time013.png,Patient005,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice030time013.png,Patient005,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient005_slice031time013.png,Patient005,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice001time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice002time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice003time023.png,Patient006,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice003time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice004time023.png,Patient006,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice004time009.png,Patient006,healthy,ES,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice005time023.png,Patient006,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice005time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice006time023.png,Patient006,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice006time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice007time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice008time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice009time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice010time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice010time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice012time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice014time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice019time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice020time009.png,Patient006,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice021time009.png,Patient006,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice026time009.png,Patient006,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice027time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice031time009.png,Patient006,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice032time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice035time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice036time023.png,Patient006,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice036time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice037time023.png,Patient006,healthy,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient006_slice037time009.png,Patient006,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice001time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice002time013.png,Patient007,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice003time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice004time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice005time003.png,Patient007,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice005time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice006time013.png,Patient007,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice007time013.png,Patient007,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice009time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice012time013.png,Patient007,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice014time013.png,Patient007,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice018time013.png,Patient007,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice019time003.png,Patient007,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice019time013.png,Patient007,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice026time013.png,Patient007,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice029time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice030time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice031time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice032time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice033time013.png,Patient007,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice034time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice035time003.png,Patient007,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice035time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice036time003.png,Patient007,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice036time013.png,Patient007,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient007_slice037time013.png,Patient007,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient009_slice005time021.png,Patient009,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient009_slice011time021.png,Patient009,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient009_slice011time007.png,Patient009,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient009_slice020time021.png,Patient009,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient009_slice026time007.png,Patient009,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice001time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice002time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice003time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice004time028.png,Patient010,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice004time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice005time028.png,Patient010,healthy,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice005time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice006time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice007time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice008time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice009time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice011time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice011time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice013time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice016time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice019time013.png,Patient010,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice022time013.png,Patient010,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice023time013.png,Patient010,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice024time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice025time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice026time013.png,Patient010,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice029time013.png,Patient010,healthy,ES,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice030time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice031time013.png,Patient010,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice032time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice033time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice033time013.png,Patient010,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice034time013.png,Patient010,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice035time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice036time028.png,Patient010,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice036time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient010_slice037time013.png,Patient010,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice001time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice002time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice003time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice004time004.png,Patient012,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice004time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice005time004.png,Patient012,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice005time020.png,Patient012,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice006time004.png,Patient012,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice006time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice007time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice008time004.png,Patient012,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice008time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice009time004.png,Patient012,healthy,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice009time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice010time020.png,Patient012,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice011time020.png,Patient012,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice012time020.png,Patient012,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice013time020.png,Patient012,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice019time004.png,Patient012,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice025time004.png,Patient012,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice031time020.png,Patient012,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice032time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice033time020.png,Patient012,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice034time004.png,Patient012,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice034time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice035time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice036time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient012_slice037time020.png,Patient012,healthy,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient013_slice008time016.png,Patient013,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient013_slice023time016.png,Patient013,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient013_slice024time016.png,Patient013,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice002time017.png,Patient014,healthy,ES,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice007time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice009time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice010time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice011time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice012time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice013time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice014time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice014time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice015time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice015time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice016time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice016time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice017time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice017time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice018time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice019time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice020time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice021time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice022time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice027time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice028time017.png,Patient014,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice030time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice031time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice031time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice033time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice034time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice035time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice036time017.png,Patient014,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient014_slice037time007.png,Patient014,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice002time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice005time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice006time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice010time037.png,Patient017,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice018time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice030time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice031time037.png,Patient017,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice033time018.png,Patient017,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient017_slice036time037.png,Patient017,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice001time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice002time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice008time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice010time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice011time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice013time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice014time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice016time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice017time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice023time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice024time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice024time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice026time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice029time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice029time003.png,Patient018,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice030time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient018_slice031time023.png,Patient018,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice002time006.png,Patient019,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice006time024.png,Patient019,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice012time006.png,Patient019,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice024time024.png,Patient019,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice030time006.png,Patient019,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient019_slice032time006.png,Patient019,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice001time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice003time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice007time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice012time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice016time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice022time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice023time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice035time006.png,Patient020,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient020_slice037time024.png,Patient020,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient021_slice014time021.png,Patient021,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient021_slice023time021.png,Patient021,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient021_slice036time021.png,Patient021,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient021_slice037time021.png,Patient021,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice001time020.png,Patient023,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice002time020.png,Patient023,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice003time020.png,Patient023,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice005time020.png,Patient023,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice020time040.png,Patient023,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient023_slice027time020.png,Patient023,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice001time019.png,Patient025,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice011time004.png,Patient025,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice012time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice013time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice014time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice015time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice016time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice017time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice018time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice019time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice020time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice021time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice022time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice023time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice024time004.png,Patient025,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice025time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice025time019.png,Patient025,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice026time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice026time019.png,Patient025,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice027time004.png,Patient025,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice028time004.png,Patient025,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice032time004.png,Patient025,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice033time004.png,Patient025,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient025_slice034time004.png,Patient025,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice001time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice002time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice009time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice010time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice014time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice015time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice015time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice017time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice018time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice018time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice019time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice019time018.png,Patient028,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice020time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice020time018.png,Patient028,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice021time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice021time018.png,Patient028,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice022time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice022time018.png,Patient028,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice023time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice024time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice025time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice026time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice026time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice028time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice028time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice029time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice030time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice030time018.png,Patient028,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice031time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice032time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice033time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice034time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice036time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient028_slice037time004.png,Patient028,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice001time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice001time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice002time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice002time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice003time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice004time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice005time036.png,Patient029,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice006time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice007time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice008time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice009time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice010time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice010time016.png,Patient029,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice011time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice011time016.png,Patient029,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice012time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice013time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | mask touching boundary
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice014time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2) | mask touching boundary
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice015time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | mask touching boundary
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice015time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice016time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice017time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice018time036.png,Patient029,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice019time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice020time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice021time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice022time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice023time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice023time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice024time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice024time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice025time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice025time016.png,Patient029,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice026time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice026time016.png,Patient029,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice027time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice027time016.png,Patient029,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice028time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice029time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice030time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice030time016.png,Patient029,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice031time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice031time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice032time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice032time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice033time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice033time016.png,Patient029,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice034time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice034time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice035time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice036time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice037time036.png,Patient029,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient029_slice037time016.png,Patient029,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice001time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice001time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice002time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice002time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice003time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice003time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice004time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice004time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice005time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice006time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice006time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice007time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice007time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice008time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice009time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice009time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice010time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice011time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice012time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice012time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice013time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice013time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice014time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice014time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice015time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice015time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice016time036.png,Patient030,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice016time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice017time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice017time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice018time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice018time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice019time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice019time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice020time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice020time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice021time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice021time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice022time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice022time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice023time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice023time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice024time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice024time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice025time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice025time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice026time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice026time017.png,Patient030,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice027time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice027time017.png,Patient030,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice028time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice028time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice029time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice029time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice030time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice030time017.png,Patient030,healthy,ES,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice031time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice031time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice032time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice032time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice033time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice033time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice034time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice034time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice035time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice035time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice036time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice036time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice037time036.png,Patient030,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient030_slice037time017.png,Patient030,healthy,ES,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice001time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice002time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice008time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice008time011.png,Patient031,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice010time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice011time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice015time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice024time011.png,Patient031,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice025time011.png,Patient031,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice029time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice031time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice032time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient031_slice033time030.png,Patient031,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice001time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice002time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice003time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice006time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice007time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice008time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice014time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice014time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice022time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice026time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice030time005.png,Patient033,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient033_slice030time026.png,Patient033,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice007time022.png,Patient034,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice008time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice011time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice012time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice013time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice027time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice028time022.png,Patient034,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice029time004.png,Patient034,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient034_slice033time022.png,Patient034,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice003time038.png,Patient035,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice005time020.png,Patient035,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice010time038.png,Patient035,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice015time020.png,Patient035,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice024time020.png,Patient035,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice026time020.png,Patient035,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice028time020.png,Patient035,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient035_slice031time038.png,Patient035,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice005time038.png,Patient036,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice007time019.png,Patient036,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice018time038.png,Patient036,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice023time019.png,Patient036,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice027time038.png,Patient036,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice028time038.png,Patient036,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient036_slice032time019.png,Patient036,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice001time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice002time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice003time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice003time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice004time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice005time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice006time003.png,Patient037,healthy,ED,extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice007time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice008time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice009time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice009time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice010time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice011time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice011time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice012time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice013time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice014time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice015time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice016time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice016time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice017time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice017time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice018time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice019time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice019time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice020time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice020time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice021time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice021time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice022time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice022time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice023time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice023time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice024time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice024time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice025time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice025time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice026time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice026time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice027time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice027time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice028time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice028time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice029time003.png,Patient037,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice029time023.png,Patient037,healthy,ES,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice030time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice030time023.png,Patient037,healthy,ES,extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice031time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice031time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice032time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice032time023.png,Patient037,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice033time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice034time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice035time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice036time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient037_slice037time003.png,Patient037,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice001time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice003time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice005time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice006time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice010time003.png,Patient038,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice010time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice011time003.png,Patient038,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice013time003.png,Patient038,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice014time003.png,Patient038,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice015time003.png,Patient038,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice016time003.png,Patient038,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice017time003.png,Patient038,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice018time003.png,Patient038,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice019time003.png,Patient038,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice020time003.png,Patient038,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice020time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice021time003.png,Patient038,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice022time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice023time003.png,Patient038,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice024time003.png,Patient038,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice027time003.png,Patient038,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice027time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice029time003.png,Patient038,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice036time003.png,Patient038,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient038_slice036time023.png,Patient038,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice003time002.png,Patient040,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice003time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice006time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice010time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice019time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice025time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice026time002.png,Patient040,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice034time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient040_slice037time020.png,Patient040,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice002time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice005time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice014time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice015time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice016time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice022time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice023time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice027time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice030time011.png,Patient043,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient043_slice030time026.png,Patient043,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice005time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice007time038.png,Patient044,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice008time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice012time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice013time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice015time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice017time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice021time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice033time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient044_slice035time020.png,Patient044,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice009time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice012time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice013time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice014time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice015time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice017time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice020time019.png,Patient045,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice022time019.png,Patient045,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient045_slice029time001.png,Patient045,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice007time016.png,Patient047,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice008time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice010time016.png,Patient047,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice013time016.png,Patient047,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice014time016.png,Patient047,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice015time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice016time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice019time016.png,Patient047,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice020time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice023time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient047_slice036time034.png,Patient047,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice003time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice013time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice015time018.png,Patient048,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice020time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice023time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice027time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice030time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice032time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient048_slice036time037.png,Patient048,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice001time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice003time036.png,Patient049,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice003time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice008time036.png,Patient049,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice009time036.png,Patient049,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice012time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice014time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice015time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice018time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice023time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice024time036.png,Patient049,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice027time036.png,Patient049,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice031time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice032time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient049_slice037time017.png,Patient049,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice001time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice001time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice002time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice002time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice003time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice003time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice004time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice004time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice005time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice005time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice006time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice006time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice007time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice007time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice008time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice008time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice009time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice009time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice010time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice010time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice011time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice011time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice012time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice012time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice013time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice013time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice014time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice014time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice015time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice015time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice016time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice016time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice017time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice017time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice018time007.png,Patient052,tof,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice018time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice019time007.png,Patient052,tof,ED,extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice019time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice020time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice020time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice021time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice021time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice022time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice023time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice024time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice024time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice025time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice025time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice026time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice027time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice027time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice028time007.png,Patient052,tof,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice028time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice029time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice029time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice030time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice030time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice031time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice031time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice032time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice032time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice033time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice033time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice034time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice034time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice035time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice035time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice036time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice036time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice037time007.png,Patient052,tof,ED,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient052_slice037time017.png,Patient052,tof,ES,extremely small LV | extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice004time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice005time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice006time015.png,Patient008,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice008time015.png,Patient008,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice011time015.png,Patient008,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice020time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice021time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice022time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice027time015.png,Patient008,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice029time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice030time002.png,Patient008,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient008_slice034time015.png,Patient008,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice001time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice002time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice003time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice007time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice007time018.png,Patient015,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice009time018.png,Patient015,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice012time018.png,Patient015,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice016time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice028time018.png,Patient015,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice031time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice032time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice035time038.png,Patient015,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient015_slice036time018.png,Patient015,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice001time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice004time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice005time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice008time027.png,Patient024,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice018time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice020time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice028time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice033time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice034time027.png,Patient024,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice035time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice037time008.png,Patient024,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient024_slice037time027.png,Patient024,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice005time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice005time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice011time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice014time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice015time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice017time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice018time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice018time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice020time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice023time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice025time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice026time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice027time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice027time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice028time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice031time020.png,Patient027,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice032time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice034time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient027_slice037time006.png,Patient027,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice003time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice004time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice007time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice008time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice010time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice010time011.png,Patient032,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice011time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice011time011.png,Patient032,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice012time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice015time029.png,Patient032,healthy,ED,disconnected LV components (7) | disconnected Myo components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice020time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice026time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice027time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice031time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice031time011.png,Patient032,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice032time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice033time029.png,Patient032,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice033time011.png,Patient032,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient032_slice034time011.png,Patient032,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice001time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice009time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice014time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice017time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice018time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice019time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice020time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice020time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice021time007.png,Patient039,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice023time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice029time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient039_slice030time028.png,Patient039,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice014time025.png,Patient042,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice015time005.png,Patient042,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice017time005.png,Patient042,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice018time005.png,Patient042,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice018time025.png,Patient042,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient042_slice025time005.png,Patient042,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice001time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice003time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice005time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice006time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice008time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice009time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice016time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice017time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice018time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice019time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice019time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice022time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice023time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice025time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice028time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice029time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice030time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice033time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice036time025.png,Patient051,tof,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/tof/Patient051_slice036time013.png,Patient051,tof,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice001time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice003time025.png,Patient003,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice004time014.png,Patient003,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice004time025.png,Patient003,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice005time014.png,Patient003,healthy,ED,extremely small Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice005time025.png,Patient003,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice006time025.png,Patient003,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice007time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice007time025.png,Patient003,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice008time025.png,Patient003,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice010time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice014time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice014time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice021time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice027time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice028time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice029time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice029time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice032time014.png,Patient003,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice032time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient003_slice034time025.png,Patient003,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice001time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice002time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice004time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice005time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice007time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice007time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice009time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice012time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice013time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice013time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice014time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice015time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice016time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice018time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice019time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice031time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice033time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice034time020.png,Patient011,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice035time020.png,Patient011,healthy,ES,extremely small LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice036time004.png,Patient011,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice036time020.png,Patient011,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient011_slice037time020.png,Patient011,healthy,ES,extremely small LV
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice009time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice012time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice019time021.png,Patient016,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice021time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice025time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice026time021.png,Patient016,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice028time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice029time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice031time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice031time021.png,Patient016,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice033time002.png,Patient016,dtga,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/dtga/Patient016_slice034time021.png,Patient016,dtga,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient022_slice001time040.png,Patient022,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient022_slice004time018.png,Patient022,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient022_slice007time018.png,Patient022,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient022_slice011time018.png,Patient022,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient022_slice027time018.png,Patient022,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice001time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice002time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice003time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice004time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice005time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice010time010.png,Patient026,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice015time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice016time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice017time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice018time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice018time023.png,Patient026,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice019time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice020time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice021time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice022time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice023time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice024time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice025time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice026time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice027time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice028time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice029time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient026_slice030time010.png,Patient026,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice003time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice004time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice005time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice006time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice008time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice009time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice010time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice011time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice011time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice012time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice014time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice014time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice017time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice020time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice026time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice027time022.png,Patient041,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient041_slice030time001.png,Patient041,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice001time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice002time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice004time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice004time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice006time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice008time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice013time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice014time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice018time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice019time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice020time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice021time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice028time036.png,Patient046,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice030time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice031time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient046_slice037time016.png,Patient046,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice001time036.png,Patient050,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice002time036.png,Patient050,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice004time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice005time036.png,Patient050,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice005time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice006time036.png,Patient050,healthy,ED,extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice009time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice010time036.png,Patient050,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice011time036.png,Patient050,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice011time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice012time036.png,Patient050,healthy,ED,extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice012time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice013time036.png,Patient050,healthy,ED,extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice014time036.png,Patient050,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice014time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice015time036.png,Patient050,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice015time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice016time036.png,Patient050,healthy,ED,extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice017time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice017time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice018time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice018time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice019time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice019time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice020time036.png,Patient050,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice021time036.png,Patient050,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice021time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice022time036.png,Patient050,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice023time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice024time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice025time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice026time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice027time036.png,Patient050,healthy,ED,extremely large LV | extremely large Myo
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice027time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice028time036.png,Patient050,healthy,ED,extremely large LV | disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice029time036.png,Patient050,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice030time036.png,Patient050,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice031time036.png,Patient050,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice032time036.png,Patient050,healthy,ED,extremely large LV
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice033time036.png,Patient050,healthy,ED,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice033time017.png,Patient050,healthy,ES,disconnected LV components (2)
+datasets/Processed/FeEcho4D_reduced\images/healthy/Patient050_slice035time017.png,Patient050,healthy,ES,disconnected LV components (2)

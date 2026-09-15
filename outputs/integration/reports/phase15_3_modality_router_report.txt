@@ -1,0 +1,70 @@
+======================================================================
+PHASE 15.3 � DEDICATED MODALITY ROUTER REPORT
+Classes: 0=HEART (FeEcho4D), 1=BRAIN (FETAL_PLANES_DB), 2=OTHER (FETAL_PLANES_DB)
+======================================================================
+
+Timestamp: 2026-09-10 19:39:07
+Status: PASS
+
+1. DATA LEAKAGE & PATIENT SPLITTING VERIFICATION
+----------------------------------------------------------------------
+   Patient Overlap: Train-Val=0, Train-Test=0, Val-Test=0
+   Exact Image MD5 Hash Overlap: Train-Val=0, Train-Test=0, Val-Test=0
+   Verification Status: ZERO_LEAKAGE_VERIFIED
+   Excluded: 'Fetal thorax' was strictly removed to prevent cardiac view confusion.
+
+2. OPTIMAL CONFIDENCE THRESHOLD (VALIDATION-DERIVED)
+----------------------------------------------------------------------
+  � Selected Threshold: 0.95
+  � Criteria: Precision >= 0.95 on target classes (HEART and BRAIN) with balanced rejection rate.
+
+3. OVERALL TEST PERFORMANCE
+----------------------------------------------------------------------
+  � Test Accuracy: 0.9880
+  � Test Macro F1: 0.9880
+  � Test Weighted F1: 0.9880
+  � Rejected (Confidence < 0.95): 15/750 (2.0%)
+
+4. PER-CLASS TEST PERFORMANCE
+----------------------------------------------------------------------
+  Class: HEART
+    - Precision: 1.0000
+    - Recall:    1.0000
+    - F1 Score:  1.0000
+    - ROC-AUC:   1.0000
+    - PR-AUC:    1.0000
+    - Confidence: Mean=0.999, Median=1.000, Min=0.997, Max=1.000
+
+  Class: BRAIN
+    - Precision: 0.9918
+    - Recall:    0.9720
+    - F1 Score:  0.9818
+    - ROC-AUC:   0.9964
+    - PR-AUC:    0.9959
+    - Confidence: Mean=0.988, Median=1.000, Min=0.507, Max=1.000
+
+  Class: OTHER
+    - Precision: 0.9725
+    - Recall:    0.9920
+    - F1 Score:  0.9822
+    - ROC-AUC:   0.9987
+    - PR-AUC:    0.9971
+    - Confidence: Mean=0.998, Median=1.000, Min=0.606, Max=1.000
+
+5. CONFUSION MATRIX (True \ Pred)
+----------------------------------------------------------------------
+               Pred HEART    Pred BRAIN    Pred OTHER
+  True HEART:     250          0             0         
+  True BRAIN:     0            243           7         
+  True OTHER:     0            2             248       
+
+6. REGRESSION & UNCERTAINTY PROFILE
+----------------------------------------------------------------------
+  � HEART: 0 samples below threshold (0.0%)
+  � BRAIN: 14 samples below threshold (5.6%)
+  � OTHER: 1 samples below threshold (0.4%)
+
+7. DISCLAIMER
+----------------------------------------------------------------------
+  Research prototype only. Results are exploratory and have not been clinically validated. Model predictions should not be used for medical diagnosis or treatment decisions.
+======================================================================

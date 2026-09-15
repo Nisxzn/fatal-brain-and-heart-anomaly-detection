@@ -1,0 +1,89 @@
+{
+    "models_used": [
+        "Phase 7 ImageOnly EfficientNet-B0",
+        "Phase 7 ROIGuided EfficientNet-B0",
+        "Phase 8 Temporal EfficientNet-B0",
+        "Phase 9 DualHead EfficientNet-B0",
+        "Phase 10 DualHead Brain Abnormality EfficientNet-B0"
+    ],
+    "examples_analyzed": 9,
+    "successful_visualizations": 9,
+    "failed_cases": 0,
+    "heart_image_observations": [
+        {
+            "model": "ImageOnly",
+            "type": "Correct_Healthy",
+            "patient_id": "Patient044",
+            "true": 0,
+            "pred": 0,
+            "prob": 0.9999980926513672,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\heart_image\\correct\\ImageOnly_Correct_Healthy_Patient044.png"
+        },
+        {
+            "model": "ImageOnly",
+            "type": "Correct_CHD",
+            "patient_id": "Patient051",
+            "true": 1,
+            "pred": 1,
+            "prob": 0.12884986400604248,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\heart_image\\correct\\ImageOnly_Correct_CHD_Patient051.png"
+        },
+        {
+            "model": "ROIGuided",
+            "type": "Correct_Healthy",
+            "patient_id": "Patient044",
+            "true": 0,
+            "pred": 0,
+            "prob": 0.9999983310699463,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\heart_image\\correct\\ROIGuided_Correct_Healthy_Patient044.png"
+        },
+        {
+            "model": "ROIGuided",
+            "type": "Correct_CHD",
+            "patient_id": "Patient051",
+            "true": 1,
+            "pred": 1,
+            "prob": 0.11439564824104309,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\heart_image\\correct\\ROIGuided_Correct_CHD_Patient051.png"
+        },
+        {
+            "model": "ROIGuided",
+            "type": "False_Positive",
+            "patient_id": "Patient046",
+            "true": 0,
+            "pred": 1,
+            "prob": 0.10073946416378021,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\heart_image\\false_positive\\ROIGuided_False_Positive_Patient046.png"
+        }
+    ],
+    "heart_video_observations": [],
+    "brain_plane_observations": [
+        {
+            "sample_type": "Other",
+            "true_plane": "Other",
+            "predicted_plane": "Other",
+            "predicted_prob": 0.9974898099899292,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\brain_plane\\Phase9_Plane_Other.png"
+        }
+    ],
+    "brain_abnormality_observations": [
+        {
+            "sample_type": "Binary_Correct_Normal",
+            "true_class": "normal",
+            "predicted_prob_abnormal": 0.003743579611182213,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\brain_abnormality\\Phase10_Binary_Correct_Normal.png"
+        },
+        {
+            "sample_type": "Binary_Correct_Abnormal",
+            "true_class": "anold-chiari-malformation",
+            "predicted_prob_abnormal": 0.9991040825843811,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\brain_abnormality\\Phase10_Binary_Correct_Abnormal.png"
+        },
+        {
+            "sample_type": "16Class_normal",
+            "true_class": "normal",
+            "predicted_prob": 0.916799008846283,
+            "output_file": "E:\\~Works\\Cookies\\fatel2\\outputs\\explainability\\brain_abnormality\\Phase10_16Class_normal.png"
+        }
+    ]
+}

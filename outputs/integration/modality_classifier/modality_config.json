@@ -1,0 +1,17 @@
+{
+    "architecture": "EfficientNet-B0",
+    "num_classes": 3,
+    "classes": {
+        "0": "HEART",
+        "1": "BRAIN",
+        "2": "OTHER"
+    },
+    "optimal_confidence_threshold": 0.95,
+    "training_metadata": {
+        "epochs": 3,
+        "batch_size": 32,
+        "optimizer": "AdamW",
+        "lr": 0.0005,
+        "best_val_macro_f1": 0.9933331666624999
+    }
+}

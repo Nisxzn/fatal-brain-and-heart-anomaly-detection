@@ -1,0 +1,9 @@
+patient_id,true_label,predicted_label,mean_probability,diagnosis,correct,total_frames
+Patient044,0,0,0.04879986434263913,healthy,True,74
+Patient045,0,0,0.004803397249386486,healthy,True,74
+Patient046,0,1,0.7157076012997611,healthy,False,74
+Patient047,0,1,0.5118782162049634,healthy,False,74
+Patient048,0,0,0.43742227506971026,healthy,True,74
+Patient049,0,0,0.312944966915766,healthy,True,74
+Patient050,0,0,0.25728771695747865,healthy,True,74
+Patient051,1,1,0.7066666261997778,tof,True,74

@@ -1,0 +1,56 @@
+[
+    {
+        "component_name": "heart_unet",
+        "checkpoint_path": "outputs\\segmentation\\checkpoints\\best_unet_model.pth",
+        "exists": true,
+        "file_size_mb": 7.46,
+        "sha256_prefix": "3501a14335960a95...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    },
+    {
+        "component_name": "heart_image_only",
+        "checkpoint_path": "outputs\\heart_classification\\checkpoints\\ImageOnly_best.pth",
+        "exists": true,
+        "file_size_mb": 15.59,
+        "sha256_prefix": "41365a5c8008ab75...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    },
+    {
+        "component_name": "heart_roi_guided",
+        "checkpoint_path": "outputs\\heart_classification\\checkpoints\\ROIGuided_best.pth",
+        "exists": true,
+        "file_size_mb": 23.05,
+        "sha256_prefix": "a1f40c16f797f018...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    },
+    {
+        "component_name": "heart_video",
+        "checkpoint_path": "outputs\\video_analysis\\checkpoints\\best_video_model.pth",
+        "exists": true,
+        "file_size_mb": 15.57,
+        "sha256_prefix": "c3bd32958a692f54...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    },
+    {
+        "component_name": "brain_plane",
+        "checkpoint_path": "outputs\\brain_plane_classification\\checkpoints\\best_model.pth",
+        "exists": true,
+        "file_size_mb": 15.62,
+        "sha256_prefix": "a87765d33218bfb2...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    },
+    {
+        "component_name": "brain_abnormality",
+        "checkpoint_path": "outputs\\phase10_brain_abnormality\\checkpoints\\best_model.pth",
+        "exists": true,
+        "file_size_mb": 46.59,
+        "sha256_prefix": "13fc45247ee3dafb...",
+        "load_status": "SUCCESS",
+        "device": "cpu"
+    }
+]

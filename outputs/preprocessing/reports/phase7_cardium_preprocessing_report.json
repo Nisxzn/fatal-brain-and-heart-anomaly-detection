@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-09-11 16:31:08",
+  "phase": 7,
+  "cohort": "CARDIUM expanded_v1",
+  "total_images_processed": 1839,
+  "elapsed_seconds": 67.06,
+  "split_summary": {
+    "train": {
+      "images": 1282,
+      "patients": 156,
+      "healthy": 518,
+      "chd": 764
+    },
+    "val": {
+      "images": 291,
+      "patients": 33,
+      "healthy": 110,
+      "chd": 181
+    },
+    "test": {
+      "images": 266,
+      "patients": 33,
+      "healthy": 143,
+      "chd": 123
+    }
+  },
+  "phenotype_summary": {
+    "healthy_patients": 148,
+    "chd_patients": 74,
+    "vsd_patients": 39,
+    "tof_patients": 3,
+    "dtga_patients": 3,
+    "avsd_patients": 5,
+    "hlhs_patients": 3,
+    "other_defects_patients": 46,
+    "total_defect_instances": 103
+  },
+  "audit_results": {
+    "counts": {
+      "train_actual": 1282,
+      "train_expected": 1282,
+      "train_passed": true,
+      "val_actual": 291,
+      "val_expected": 291,
+      "val_passed": true,
+      "test_actual": 266,
+      "test_expected": 266,
+      "test_passed": true
+    },
+    "missing_files": {
+      "missing_count": 0,
+      "passed": true
+    },
+    "corrupted_files": {
+      "corrupt_count": 0,
+      "passed": true
+    },
+    "duplicate_images": {
+      "intra_split_path_duplicates": 0,
+      "cross_patient_duplicates": 0,
+      "cross_split_hash_duplicates": 0,
+      "intra_patient_cine_freeze_frames": 20,
+      "passed": true
+    },
+    "patient_leakage": {
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0,
+      "passed": true
+    },
+    "cross_split_image_leakage": {
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0,
+      "passed": true
+    },
+    "fecho4d_test_contamination": {
+      "overlap_count": 0,
+      "passed": true
+    },
+    "efficientnet_compatibility": {
+      "normalization_errors": 0,
+      "tensor_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "passed": true
+    },
+    "label_integrity": {
+      "mismatches": 0,
+      "passed": true
+    },
+    "baseline_immutability": {
+      "passed": true,
+      "log": []
+    }
+  },
+  "status": "PREPROCESSING COMPLETE \u2014 READY FOR PHASE 8 TRAINING"
+}

@@ -1,0 +1,50 @@
+PHASE 7: FEECHO4D HEART ABNORMALITY CLASSIFICATION REPORT
+=========================================================
+Models: torchvision EfficientNet-B0 (ImageNet Pretrained)
+Objective: Classify Healthy (0) vs CHD (1)
+Evaluation Strategy: Patient-level splits, evaluated on unseen test patients.
+
+** IMPORTANT SCIENTIFIC LIMITATION **
+There are only 5 CHD patients total in the dataset (2 ToF + 3 dTGA).
+This classification experiment is purely exploratory. The model's performance on CHD is severely 
+limited by the lack of positive examples. DO NOT MAKE STRONG CLINICAL CLAIMS.
+
+---------------------------------------------------------
+RESULTS: IMAGE-ONLY EFFICIENTNET-B0
+---------------------------------------------------------
+Image-Level Metrics:
+- Accuracy:    0.6875
+- Precision:   1.0000
+- Recall/Sens: 0.3750
+- Specificity: 1.0000
+- F1-Score:    0.5455
+- ROC-AUC:     0.8281
+
+Patient-Level Metrics:
+- Accuracy:    0.5000 (Healthy: 1.00, CHD: 0.00)
+- Breakdown:   ToF (0.00 acc, n=1), dTGA (0.00 acc, n=0)
+
+---------------------------------------------------------
+RESULTS: MASK/ROI-GUIDED EFFICIENTNET-B0
+---------------------------------------------------------
+Image-Level Metrics:
+- Accuracy:    0.5625
+- Precision:   0.5714
+- Recall/Sens: 0.5000
+- Specificity: 0.6250
+- F1-Score:    0.5333
+- ROC-AUC:     0.5312
+
+Patient-Level Metrics:
+- Accuracy:    0.5000 (Healthy: 0.00, CHD: 1.00)
+- Breakdown:   ToF (1.00 acc, n=1), dTGA (0.00 acc, n=0)
+
+---------------------------------------------------------
+COMPARISON & CONCLUSION
+---------------------------------------------------------
+(Analysis of Image-only vs ROI-guided models)
+- Which model performed better on ROC-AUC? Image-Only
+- Did segmentation guidance improve CHD sensitivity? Yes
+
+STATUS:
+Phase 7 Classification is complete.

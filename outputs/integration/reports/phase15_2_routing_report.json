@@ -1,0 +1,21 @@
+{
+    "tests": {
+        "Test Routing: Other -> UNCERTAIN": {
+            "status": "PASS",
+            "details": "'Other' correctly routed to UNCERTAIN."
+        },
+        "Test Routing: Low Confidence -> UNCERTAIN": {
+            "status": "PASS",
+            "details": "Low confidence correctly routed to UNCERTAIN."
+        },
+        "Test Routing: Fetal brain -> BRAIN": {
+            "status": "PASS",
+            "details": "Fetal brain correctly routed to Brain analysis."
+        },
+        "Test Routing: Fetal thorax -> HEART": {
+            "status": "PASS",
+            "details": "Fetal thorax correctly routed to Heart analysis."
+        }
+    },
+    "overall_status": "PASS"
+}

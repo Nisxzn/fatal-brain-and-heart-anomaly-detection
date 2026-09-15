@@ -1,0 +1,68 @@
+==================================================
+PHASE 3 FeEcho4D MASK & CARDIAC ROI ANALYSIS REPORT
+==================================================
+
+1. Mask label verification
+   - Unique values found: [0, 255, 127]
+   - Background (0): 1032778614 pixels (85.92%)
+   - LV (127): 112188094 pixels (9.33%)
+   - Myocardium (255): 56997162 pixels (4.74%)
+   - Unexpected pixels: 0
+
+2. Image-mask alignment status
+   - Total pairs checked: 3848
+   - Valid pairs: 3848
+   - Invalid pairs: 0
+   - Dimension mismatches: 0
+   - Filename mismatches: 0
+
+3. Mask quality
+   - Identified 1043 flags based on structural and percentile bounds.
+   - Outliers include disconnected components and bounding box touches.
+
+4. LV statistics
+   - Mean area: 29154.7 px
+   - Std area: 16247.1 px
+
+5. Myocardium statistics
+   - Mean area: 14812.2 px
+   - Std area: 5570.4 px
+
+6. ED vs ES findings
+   - Mean LV Area ED: 34435.9 px
+   - Mean LV Area ES: 23873.5 px
+   - Expected positive ED-ES difference representing contraction.
+   - NOTE: These are image/mask-derived area measurements, not validated clinical Ejection Fraction (EF).
+
+7. Diagnosis-wise exploratory findings
+   - Average LV Area (Healthy): 29925.7 px
+   - Average LV Area (dTGA): 25822.0 px
+   - Average LV Area (ToF): 16034.5 px
+   - (Exploratory only due to sample sizes)
+
+8. Patient-level consistency
+   - 52 total patients
+   - 47 Healthy
+   - 3 dTGA
+   - 2 ToF
+   - 3,848 images total (1,924 ED, 1,924 ES).
+
+9. Outlier count
+   - 1043 masks flagged.
+
+10. Connected-component findings
+   - LV multi-component count: 570
+   - Myo multi-component count: 1
+
+11. Recommended cardiac ROI strategy
+   Recommended: Mask-guided ROI crop (Option C with spatial padding).
+   Reasoning: Preserves crucial surrounding anatomical context for structural CHD (ToF/dTGA) while ignoring irrelevant borders and annotations.
+
+12. Limitations
+   - Because abnormality patients are extremely limited (3 dTGA, 2 ToF), we do not overinterpret morphology differences.
+
+==================================================
+PHASE 3 COMPLETE
+
+Recommended FeEcho4D pipeline:
+Image -> Mask-guided ROI crop -> Segmentation -> Heart representation -> Classification

@@ -1,0 +1,22 @@
+{
+    "task": "Temporal Heart Video Abnormality Classification",
+    "model_architecture": "Temporal EfficientNet-B0 (AdaptiveAvgPool1d over temporal dimension)",
+    "classes": {
+        "0": "Healthy",
+        "1": "CHD"
+    },
+    "input_size": [
+        3,
+        10,
+        224,
+        224
+    ],
+    "temporal_sampling": "10 uniform ordered frames preserving chronological sequence",
+    "dataset": "FeEcho4D genuine cineloops (52 annotated patients)",
+    "loss_function": "Weighted CrossEntropyLoss",
+    "optimizer": "AdamW (lr=1e-4, weight_decay=1e-4)",
+    "batch_size": 2,
+    "epochs": 10,
+    "random_seed": 42,
+    "checkpoint": "outputs/video_analysis/checkpoints/best_video_model.pth"
+}

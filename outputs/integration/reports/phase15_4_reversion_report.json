@@ -1,0 +1,62 @@
+{
+    "title": "Phase 15.4 Reversion and Original Routing Restoration Report",
+    "timestamp": "2026-09-11 10:14:49",
+    "overall_status": "PASS",
+    "summary": "Reverted Phase 15.3 Dedicated Modality Router from active inference path. Restored original Phase 15 model-based anatomical routing (Fetal brain -> Brain, Other/Thorax -> Heart) while preserving the complete Phase 15.1 U-Net segmentation safety gate. Invalid segmentations strictly block downstream ROI-guided predictions.",
+    "active_models_count": 6,
+    "test_results": {
+        "check_1_model_manager_state": {
+            "status": "PASS",
+            "active_models_count": 6,
+            "modality_router_in_active_path": false,
+            "checkpoint_preserved_on_disk": true
+        },
+        "scenario_a_normal_fetal_heart": {
+            "status": "PASS",
+            "detected_plane": "Maternal cervix",
+            "routing_decision": "Heart analysis",
+            "routing_note": "Heart analysis selected based on anatomical routing. Cardiac localization is validated separately before ROI-guided prediction.",
+            "segmentation_status": "VALID",
+            "roi_prediction_blocked_if_invalid": true,
+            "other_routes_to_heart": true
+        },
+        "scenario_b_abnormal_heart_chd": {
+            "status": "PASS",
+            "detected_plane": "Fetal thorax",
+            "routing_decision": "Heart analysis",
+            "invalid_segmentation_safely_gated": true
+        },
+        "scenario_c_brain_other_routing_and_gating": {
+            "status": "PASS",
+            "detected_plane": "Other",
+            "routing_action": "Heart analysis",
+            "scientific_note_present": true,
+            "unet_status": "INVALID",
+            "roi_prediction_blocked": true,
+            "does_not_falsely_claim_heart": true,
+            "does_not_falsely_claim_brain": true
+        },
+        "scenario_d_fetal_brain": {
+            "status": "PASS",
+            "detected_plane": "Fetal brain",
+            "routing_decision": "Brain analysis",
+            "brain_subplane": "Trans-thalamic",
+            "abnormality_prediction": "Normal",
+            "abnormality_prob": 0.17901001870632172
+        }
+    },
+    "integrity_checks": {
+        "phase15_3_modality_router_inactive": true,
+        "phase15_1_safety_gate_active": true,
+        "invalid_segmentation_blocks_roi": true,
+        "fecho4d_zip_untouched": true,
+        "phase6_metrics_untouched": true,
+        "phase7_metrics_untouched": true,
+        "phase8_metrics_untouched": true,
+        "phase9_metrics_untouched": true,
+        "phase10_metrics_untouched": true,
+        "phase16_reproducibility_master_untouched": true,
+        "no_retraining_performed": true,
+        "no_datasets_modified": true
+    }
+}

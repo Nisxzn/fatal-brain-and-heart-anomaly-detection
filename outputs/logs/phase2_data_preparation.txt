@@ -1,0 +1,43 @@
+==================================================
+PHASE 2 DATA PREPARATION REPORT
+==================================================
+
+1. Original dataset counts:
+   - FeEcho4D (images): 3848
+   - FETAL_PLANES_DB (images): 12400
+   - fetal_brain_abnormalities (images): 1768
+
+2. Clean/derived dataset counts:
+   - Brain abnormalities recovered cases: 870
+
+5. Recovered case clusters: 870
+6. Representative brain images retained: 870
+
+7. Train/validation/test counts:
+   - FeEcho4D images: 2664/592/592
+   - Planes images: 9029/1661/1710
+   - Brain cases: 609/130/131
+
+8. Patient counts per split:
+   - FeEcho4D: 36 Train, 8 Val, 8 Test
+   - Planes: 1254 Train, 269 Val, 269 Test
+
+9. Case counts per split (Brain):
+   - 609 Train, 130 Val, 131 Test
+   "Case-level split was used because reliable patient IDs were unavailable."
+
+11. Leakage verification:
+   - Cross-split patient leakage in FeEcho4D: 0
+   - Cross-split patient leakage in FETAL_PLANES_DB: 0
+   - Cross-split case leakage in Brain: 0
+   - Cross-dataset exact hash duplicates:
+     * FeEcho4D vs Planes: 0
+     * FeEcho4D vs Brain: 0
+     * Planes vs Brain: 0
+
+13. Final recommendation for each dataset:
+   FeEcho4D: PRIMARY — heart segmentation + CHD classification
+   FETAL_PLANES_DB: PRIMARY — anatomical plane + fetal brain plane classification
+   fetal_brain_abnormalities: SECONDARY/EXPERIMENTAL — brain abnormality classification
+
+PHASE 2 COMPLETE

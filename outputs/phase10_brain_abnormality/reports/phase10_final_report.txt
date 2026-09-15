@@ -1,0 +1,47 @@
+======================================================================
+PHASE 10: FETAL BRAIN ABNORMALITY CLASSIFICATION - FINAL REPORT
+======================================================================
+
+PRIMARY TASK: BINARY (Normal vs Abnormal)
+Accuracy:    99.24%
+Macro F1:    0.9794
+Weighted F1: 0.9925
+
+              precision    recall  f1-score   support
+
+      Normal       0.93      1.00      0.96        13
+    Abnormal       1.00      0.99      1.00       118
+
+    accuracy                           0.99       131
+   macro avg       0.96      1.00      0.98       131
+weighted avg       0.99      0.99      0.99       131
+
+
+SECONDARY TASK: 16-CLASS ABNORMALITY (EXPERIMENTAL)
+Accuracy:    87.79%
+Macro F1:    0.8714
+Weighted F1: 0.8770
+
+                           precision    recall  f1-score   support
+
+                   normal       0.93      1.00      0.96        13
+    mild-ventriculomegaly       0.87      0.87      0.87        23
+moderate-ventriculomegaly       0.74      0.88      0.80        16
+            encephalocele       0.93      0.93      0.93        14
+           arachnoid-cyst       0.89      1.00      0.94         8
+    cerebellah-hypoplasia       0.89      1.00      0.94         8
+  severe-ventriculomegaly       0.67      0.80      0.73         5
+             polencephaly       1.00      0.85      0.92        13
+            colphocephaly       1.00      0.62      0.76        13
+   intracranial-hemorrdge       1.00      1.00      1.00         7
+anold-chiari-malformation       1.00      0.67      0.80         3
+                  m-magna       0.60      1.00      0.75         3
+            hydracenphaly       1.00      0.67      0.80         3
+        holoprosencephaly       0.00      0.00      0.00         0
+       intracranial-tumor       1.00      1.00      1.00         2
+            vein-of-galen       0.00      0.00      0.00         0
+
+                 accuracy                           0.88       131
+                macro avg       0.78      0.77      0.76       131
+             weighted avg       0.89      0.88      0.88       131
+

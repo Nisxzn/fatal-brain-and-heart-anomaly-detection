@@ -1,0 +1,4 @@
+Structure,Dice Similarity,IoU (Jaccard),Precision,Recall
+Left Ventricle (LV),0.8899,0.8017,0.9126,0.8683
+Myocardium (MYO),0.6624,0.4952,0.6352,0.692
+Mean Foreground,0.7761,0.6484,0.7739,0.7801

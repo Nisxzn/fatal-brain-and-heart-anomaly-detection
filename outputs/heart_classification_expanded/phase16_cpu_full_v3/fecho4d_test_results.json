@@ -1,0 +1,38 @@
+{
+    "Image_Level": {
+        "Accuracy": 0.8885135135135135,
+        "Precision": 1.0,
+        "Recall": 0.10810810810810811,
+        "Specificity": 1.0,
+        "F1": 0.1951219512195122,
+        "AUC": 1.0,
+        "CM": [
+            [
+                518,
+                0
+            ],
+            [
+                66,
+                8
+            ]
+        ]
+    },
+    "Patient_Level": {
+        "Accuracy": 0.875,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Specificity": 1.0,
+        "F1": 0.0,
+        "AUC": 1.0,
+        "CM": [
+            [
+                7,
+                0
+            ],
+            [
+                1,
+                0
+            ]
+        ]
+    }
+}

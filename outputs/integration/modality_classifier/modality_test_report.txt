@@ -1,0 +1,2 @@
+Test Accuracy: 0.8583
+Test Macro F1: 0.8546
