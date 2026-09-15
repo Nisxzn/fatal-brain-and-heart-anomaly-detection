@@ -20,13 +20,10 @@ ENV/
 Thumbs.db
 
 # Machine Learning Checkpoints & Weights
-*.pth
 *.pt
 *.onnx
 *.h5
 *.ckpt
-outputs/heart_classification_previous_backup/
-outputs/heart_classification_run1_backup/
 
 # Raw Datasets and Archives
 datasets/Raw/
