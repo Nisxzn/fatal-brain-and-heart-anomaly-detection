@@ -1,0 +1,35 @@
+﻿# Phase 7: FeEcho4D Heart Abnormality Classification — Training Status (Paused)
+
+Timestamp: 2026-09-07 18:23 IST
+Status: PAUSED & SAVED
+
+---
+
+### Completed Milestones
+
+#### 1. Image-Only EfficientNet-B0 (Completed & Saved)
+- Model Checkpoint: outputs/heart_classification/checkpoints/ImageOnly_best.pth (16.3 MB)
+- Backup Checkpoint: outputs/heart_classification/checkpoints/ImageOnly_best.pth.bak
+- ROC Curve: outputs/heart_classification/figures/ImageOnly_roc_curve.png
+- Test Metrics JSON: outputs/heart_classification/metrics/ImageOnly_test_metrics.json
+
+Evaluation Results (Image-Level):
+- Accuracy: 99.49% (589 / 592 test images)
+- ROC-AUC: 1.000
+- Precision: 96.10%
+- Recall (Sensitivity): 100.0%
+- Specificity: 99.42%
+- F1-Score: 98.01%
+- Confusion Matrix: [[TN=515, FP=3], [FN=0, TP=74]]
+
+Evaluation Results (Patient-Level):
+- Healthy Patients Correct: 7 / 7 (100%)
+- CHD Patients Correct: 1 / 1 (100%)
+- Overall Patient Accuracy: 100.0%
+
+---
+
+### Preserved Progress & Resumption Capability
+- The training processes have been safely stopped.
+- Checkpoints and evaluation metrics have been duplicated to .bak files for protection.
+- scripts/phase7_fecho4d_classification.py has been updated with auto-resume logic.
