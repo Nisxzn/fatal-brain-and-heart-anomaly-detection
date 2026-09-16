@@ -66,5 +66,5 @@ Status: PASS
 
 7. DISCLAIMER
 ----------------------------------------------------------------------
-  Research prototype only. Results are exploratory and have not been clinically validated. Model predictions should not be used for medical diagnosis or treatment decisions.
+  Research prototype only. Results are exploratory and hajve not been clinically validated. Model predictions should not be used for medical diagnosis or treatment decisions.
 ======================================================================

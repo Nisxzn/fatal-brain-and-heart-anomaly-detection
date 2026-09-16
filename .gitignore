@@ -25,9 +25,10 @@ Thumbs.db
 *.h5
 *.ckpt
 
-# Raw Datasets and Archives
-datasets/Raw/
+# Large Archives (>100MB) and Duplicate Raw Archives
 *.zip
+!datasets/Raw/focus/FOCUS-dataset.zip
+datasets/Raw/cardium/
 *.tar.gz
 *.tar
 *.gz
