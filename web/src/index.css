@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* FetalSense AI LIGHT THEME */
+    --background: 210 33% 98%;      /* #F8FAFC */
+    --foreground: 220 49% 8%;       /* #0B1220 */
+
+    --card: 0 0% 100%;              /* #FFFFFF */
+    --card-hover: 210 33% 98%;      /* Same as bg for subtle contrast or slight darker */
+    --card-foreground: 220 49% 8%;  /* #0B1220 */
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 49% 8%;
+ 
+    --primary: 221 83% 53%;         /* #2563EB */
+    --primary-hover: 221 83% 45%;
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 215 16% 95%;       /* Light gray for secondary elements */
+    --secondary-foreground: 215 16% 47%; /* #64748B */
+ 
+    --muted: 214 32% 96%;
+    --muted-foreground: 215 16% 47%; /* #64748B */
+ 
+    --accent: 214 32% 96%;
+    --accent-foreground: 220 49% 8%; /* #0B1220 */
+
+    --ai-accent: 189 94% 43%;       /* #06B6D4 */
+    --ai-foreground: 0 0% 100%;
+ 
+    --destructive: 0 72% 51%;       /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;          /* #E2E8F0 */
+    --input: 214 32% 91%;
+    --ring: 221 83% 53%;
+ 
+    --radius: 0.75rem;              /* Increased for premium rounded feel */
+
+    /* MEDICAL STATUS COLORS */
+    --status-normal: 142 76% 36%;   /* #16A34A */
+    --status-abnormal: 0 72% 51%;   /* #DC2626 */
+    --status-uncertain: 32 95% 44%; /* #D97706 */
+    --status-invalid: 215 16% 47%;
+  }
+ 
+  .dark {
+    /* FetalSense AI DARK THEME */
+    --background: 215 64% 7%;       /* #07111F - Dark sections */
+    --foreground: 210 33% 98%;
+ 
+    --card: 217 60% 10%;
+    --card-hover: 215 50% 14%;
+    --card-foreground: 210 33% 98%;
+ 
+    --popover: 217 60% 10%;
+    --popover-foreground: 210 33% 98%;
+ 
+    --primary: 221 83% 53%;         /* #2563EB */
+    --primary-hover: 221 83% 65%;
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 215 50% 14%;
+    --secondary-foreground: 214 32% 91%;
+ 
+    --muted: 215 50% 14%;
+    --muted-foreground: 215 16% 65%;
+ 
+    --accent: 215 50% 14%;
+    --accent-foreground: 210 33% 98%;
+
+    --ai-accent: 189 94% 43%;       /* #06B6D4 */
+    --ai-foreground: 215 64% 7%;
+ 
+    --destructive: 0 72% 51%;       /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+ 
+    --border: 215 50% 14%;
+    --input: 215 50% 14%;
+    --ring: 221 83% 53%;
+
+    /* MEDICAL STATUS COLORS */
+    --status-normal: 142 76% 45%;
+    --status-abnormal: 0 72% 55%;
+    --status-uncertain: 32 95% 54%;
+    --status-invalid: 215 16% 47%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* SETTINGS: INTERFACE DENSITY */
+html.density-compact .p-6,
+html.density-compact .p-8 {
+  padding: 1rem !important;
+}
+html.density-compact .py-10,
+html.density-compact .py-8 {
+  padding-top: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+}
+html.density-compact .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 1.25rem !important;
+}
+html.density-compact .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.875rem !important;
+}
+html.density-compact .gap-6 {
+  gap: 1rem !important;
+}
+html.density-compact .mb-12,
+html.density-compact .mb-16 {
+  margin-bottom: 1.75rem !important;
+}
+
+/* SETTINGS: REDUCE ANIMATIONS & MOTION */
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* SETTINGS: LARGER TEXT SCALE */
+html.larger-text {
+  font-size: 112.5% !important;
+}
+
+/* SETTINGS: HIGH CONTRAST */
+html.high-contrast {
+  --border: 215 32% 65%;
+  --muted-foreground: 220 49% 25%;
+}
+html.high-contrast.dark {
+  --border: 215 40% 48%;
+  --muted-foreground: 210 33% 85%;
+}
+html.high-contrast .border,
+html.high-contrast .border-border {
+  border-color: hsl(var(--border)) !important;
+  border-width: 1.5px !important;
+}
+html.high-contrast .text-muted-foreground {
+  color: hsl(var(--foreground)) !important;
+  opacity: 0.9 !important;
+}
+html.high-contrast .bg-card {
+  box-shadow: 0 0 0 1px hsl(var(--foreground) / 0.15) !important;
+}
+

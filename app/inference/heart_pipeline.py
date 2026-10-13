@@ -176,9 +176,26 @@ def run_heart_image_pipeline(
     )
     if io_cam_result.get("success"):
         io_cam_result["message"] = "Heart Image-Only Grad-CAM (Phase 10-A Unweighted)"
+        
+        cam = io_cam_result["cam"]
+        # Calculate overlap with UNet mask
+        mask_resized = cv2.resize((seg_preds > 0).astype(np.float32), (cam.shape[1], cam.shape[0]), interpolation=cv2.INTER_NEAREST)
+        cam_in = np.sum(cam * mask_resized)
+        cam_out = np.sum(cam * (1 - mask_resized))
+        total_cam = cam_in + cam_out
+        
+        io_cam_result["cardiac_overlap_pct"] = float(round((cam_in / total_cam * 100.0) if total_cam > 0 else 0.0, 1))
+        io_cam_result["background_overlap_pct"] = float(round((cam_out / total_cam * 100.0) if total_cam > 0 else 0.0, 1))
+        
+        # Generate Cardiac Region + AI Highlights overlay
+        heatmap = io_cam_result["heatmap"]
+        roi_contour_overlay = rgb_disp.copy()
+        contours, _ = cv2.findContours((seg_preds > 0).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        cv2.drawContours(roi_contour_overlay, contours, -1, (0, 255, 0), 2)
+        io_cam_result["overlay_with_roi"] = cv2.addWeighted(roi_contour_overlay, 0.5, heatmap, 0.5, 0)
 
     image_only_data = {
-        "status": "REFERENCE_ONLY",
+        "status": "SUCCESS",
         "predicted_class": HEART_CLASSES[io_pred_idx],
         "class_index": io_pred_idx,
         "probability": float(io_probs[io_pred_idx]),
@@ -192,7 +209,7 @@ def run_heart_image_pipeline(
         "disclaimer": "Model prediction: research prototype result — not a clinical diagnosis."
     }
 
-    # 2. ROI-Guided Heart Classification (Primary) - Only run if valid
+    # 2. ROI-Guided Heart Classification (Removed)
     roi_guided_data = {
         "status": "NOT_AVAILABLE",
         "predicted_class": None,
@@ -204,43 +221,15 @@ def run_heart_image_pipeline(
         "chd_prob": None
     }
     
-    cam_result = {"success": False, "message": "Explainability not generated"}
-
-    if val_result["status"] != "INVALID":
-        roi_model = model_mgr.get_model('heart_roi_guided')
-        with torch.no_grad():
-            roi_logits = roi_model(tensor)
-            roi_probs = F.softmax(roi_logits, dim=1).squeeze(0).cpu().numpy()
-            roi_pred_idx = int(np.argmax(roi_probs))
-
-        primary_pred_label = HEART_CLASSES[roi_pred_idx]
-        primary_prob = float(roi_probs[roi_pred_idx])
-        chd_prob = float(roi_probs[1])
-        
-        roi_guided_data.update({
-            "status": "SUCCESS",
-            "predicted_class": primary_pred_label,
-            "class_index": roi_pred_idx,
-            "probability": primary_prob,
-            "chd_probability": chd_prob,
-            "confidence_percentage": round(primary_prob * 100.0, 1),
-            "healthy_prob": float(roi_probs[0]),
-            "chd_prob": float(roi_probs[1])
-        })
-
-        # 4. Grad-CAM Explainability - Only on ROI-Guided if valid
-        target_layer = roi_model.classifier.backbone.features[-1]
-        cam_result = generate_gradcam_safe(
-            model=roi_model,
-            target_layer=target_layer,
-            tensor=tensor,
-            orig_imgs=rgb_disp,
-            class_idx=roi_pred_idx
-        )
-    else:
-        # Invalid segmentation blocks ROI classifier and ROI Grad-CAM.
-        # Fall back to Image-Only Grad-CAM from the final frozen model.
-        cam_result = io_cam_result
+    print("="*50)
+    print("[PRODUCTION VERIFICATION]")
+    print("Classifier:\nPhase 10-A Image-Only")
+    print("Checkpoint:\noutputs/heart_classification_expanded/final/heart_image_classifier_final.pth")
+    print("Architecture:\nEfficientNet-B0 Image-Only")
+    print("Masking:\nU-Net masking NOT applied to classifier input")
+    print("="*50)
+    
+    cam_result = io_cam_result
 
     result = {
         "status": "success",

@@ -6,10 +6,26 @@ __pycache__/
 
 # Environments & virtualenvs
 .env
+.env*.local
+*.env
+!.env.example
+!web/.env.example
 .venv
 env/
 venv/
 ENV/
+
+# Node / Frontend dependencies & builds
+node_modules/
+web/node_modules/
+dist/
+web/dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # IDEs and OS files
 .idea/
@@ -35,8 +51,10 @@ datasets/Raw/cardium/
 *.mp4
 *.avi
 
-# Logs and Scratch
+# Logs, Diagnostics & Scratch
 scratch/
 *.log
 temp/
 tmp/
+debug_*.png
+debug_*.py
