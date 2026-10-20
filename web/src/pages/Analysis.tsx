@@ -156,12 +156,12 @@ export function Analysis() {
 
 
   return (
-    <div className="flex flex-col max-w-4xl mx-auto w-full">
-      <div className="text-center mb-10 space-y-3">
-        <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-foreground">
+    <div className="flex flex-col max-w-3xl mx-auto w-full py-2 sm:py-6 flex-1 justify-center">
+      <div className="text-center mb-6 sm:mb-8 space-y-2">
+        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
           Start a new analysis
         </h1>
-        <p className="text-base text-muted-foreground max-w-lg mx-auto">
+        <p className="text-sm sm:text-base text-muted-foreground max-w-md mx-auto">
           Upload an ultrasound image or cardiac video to begin.
         </p>
       </div>

@@ -1,213 +1,166 @@
 import { motion } from "framer-motion"
 import { Link } from "react-router-dom"
 import { 
-  BookOpen, 
   Heart, 
   Brain, 
   Film, 
   Sparkles,
-  Info,
-  ShieldAlert,
-  Image as ImageIcon,
-  Activity,
-  ChevronRight
+  ArrowRight,
+  UploadCloud,
+  Scale
 } from "lucide-react"
 
 export function Guide() {
   return (
     <motion.div 
-      initial={{ opacity: 0, y: 10 }}
+      initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
-      className="max-w-5xl mx-auto px-6 py-10 space-y-16 pb-24"
+      transition={{ duration: 0.2 }}
+      className="max-w-3xl mx-auto space-y-12 pb-16"
     >
-      {/* Hero Section */}
-      <section className="text-center max-w-2xl mx-auto space-y-4">
-        <div className="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-sm">
-          <BookOpen className="w-8 h-8" />
-        </div>
-        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-foreground">
-          Understand Your Ultrasound
+      {/* Header */}
+      <div className="space-y-2 pt-2">
+        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-foreground">
+          Learn &amp; Documentation
         </h1>
-        <p className="text-xl text-muted-foreground leading-relaxed">
-          Learn how FetalSense AI assists in understanding ultrasound analysis, and how to get the most accurate results.
+        <p className="text-[15px] sm:text-base text-muted-foreground leading-relaxed max-w-xl">
+          An overview of the machine learning pipelines, supported ultrasound formats, and guidance on interpreting AI confidence metrics.
         </p>
-      </section>
-
-      {/* Learning Cards Grid */}
-      <section>
-        <div className="grid md:grid-cols-2 gap-6">
-          <Link to="/analysis?mode=heart">
-            <motion.div whileHover={{ y: -2 }} className="group p-6 bg-card border border-border rounded-2xl shadow-sm hover:shadow-md transition-all h-full flex flex-col">
-              <div className="w-10 h-10 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-4">
-                <Heart className="w-5 h-5" />
-              </div>
-              <h3 className="text-lg font-bold mb-2">Fetal Heart Ultrasound</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-grow">
-                Our cardiac models focus on standard view planes (e.g., the 4-chamber view) to assess structural normality and potential congenital heart defects.
-              </p>
-              <div className="text-primary text-sm font-semibold flex items-center mt-auto">
-                Try Heart Analysis <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </motion.div>
-          </Link>
-
-          <Link to="/analysis?mode=brain">
-            <motion.div whileHover={{ y: -2 }} className="group p-6 bg-card border border-border rounded-2xl shadow-sm hover:shadow-md transition-all h-full flex flex-col">
-              <div className="w-10 h-10 bg-ai/10 text-ai rounded-xl flex items-center justify-center mb-4">
-                <Brain className="w-5 h-5" />
-              </div>
-              <h3 className="text-lg font-bold mb-2">Fetal Brain Ultrasound</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-grow">
-                Brain analysis automatically classifies standard anatomical planes (Trans-thalamic, Trans-ventricular) and evaluates structural development.
-              </p>
-              <div className="text-ai text-sm font-semibold flex items-center mt-auto">
-                Try Brain Analysis <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </motion.div>
-          </Link>
-
-          <Link to="/analysis?mode=video">
-            <motion.div whileHover={{ y: -2 }} className="group p-6 bg-card border border-border rounded-2xl shadow-sm hover:shadow-md transition-all h-full flex flex-col">
-              <div className="w-10 h-10 bg-emerald-500/10 text-emerald-500 rounded-xl flex items-center justify-center mb-4">
-                <Film className="w-5 h-5" />
-              </div>
-              <h3 className="text-lg font-bold mb-2">Cardiac Video</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-grow">
-                Video analysis processes continuous cine sequences over the cardiac cycle, aggregating probabilities across multiple frames for robust insight.
-              </p>
-              <div className="text-emerald-500 text-sm font-semibold flex items-center mt-auto">
-                Try Video Analysis <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </motion.div>
-          </Link>
-
-          <motion.div whileHover={{ y: -2 }} className="group p-6 bg-card border border-border rounded-2xl shadow-sm hover:shadow-md transition-all h-full flex flex-col cursor-default">
-            <div className="w-10 h-10 bg-purple-500/10 text-purple-500 rounded-xl flex items-center justify-center mb-4">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <h3 className="text-lg font-bold mb-2">Understanding AI Highlights</h3>
-            <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-grow">
-              The AI overlay (Grad-CAM) illuminates regions the model focused on. It acts as a visual guide to the model's 'attention', not a clinical diagnosis.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      <div className="grid md:grid-cols-2 gap-12">
-        {/* Getting Better Results */}
-        <section className="space-y-6">
-          <h2 className="text-2xl font-bold tracking-tight border-b border-border pb-4">Getting Better Results</h2>
-          <div className="space-y-4">
-            <div className="flex gap-4 p-4 bg-secondary/30 rounded-xl border border-border/50">
-              <ImageIcon className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-              <div>
-                <h4 className="font-semibold mb-1">Use Clear Images</h4>
-                <p className="text-sm text-muted-foreground">Upload standard views without excessive noise, text overlays, or measurement calipers covering the anatomy.</p>
-              </div>
-            </div>
-            <div className="flex gap-4 p-4 bg-secondary/30 rounded-xl border border-border/50">
-              <Film className="w-6 h-6 text-emerald-500 shrink-0 mt-0.5" />
-              <div>
-                <h4 className="font-semibold mb-1">Upload Clear Cine Sequences</h4>
-                <p className="text-sm text-muted-foreground">For cardiac videos, provide an uninterrupted clip showing at least one full cardiac cycle.</p>
-              </div>
-            </div>
-            <div className="flex gap-4 p-4 bg-secondary/30 rounded-xl border border-border/50">
-              <Info className="w-6 h-6 text-purple-500 shrink-0 mt-0.5" />
-              <div>
-                <h4 className="font-semibold mb-1">Interpret Cautiously</h4>
-                <p className="text-sm text-muted-foreground">AI highlights are for interpretability. High confidence does not replace the judgment of a trained sonographer.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Understanding Your Results */}
-        <section className="space-y-6">
-          <h2 className="text-2xl font-bold tracking-tight border-b border-border pb-4">Understanding Your Results</h2>
-          <ul className="space-y-6">
-            <li className="flex items-start gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-              <div>
-                <span className="font-bold block mb-0.5">Prediction</span>
-                <span className="text-sm text-muted-foreground">The model's primary classification (e.g., Normal vs Abnormal).</span>
-              </div>
-            </li>
-            <li className="flex items-start gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-              <div>
-                <span className="font-bold block mb-0.5">Confidence</span>
-                <span className="text-sm text-muted-foreground">The statistical certainty of the model's prediction, expressed as a percentage.</span>
-              </div>
-            </li>
-            <li className="flex items-start gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-              <div>
-                <span className="font-bold block mb-0.5">AI Highlights</span>
-                <span className="text-sm text-muted-foreground">Visual overlays indicating which pixels were most influential in generating the result.</span>
-              </div>
-            </li>
-            <li className="flex items-start gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-              <div>
-                <span className="font-bold block mb-0.5">Cardiac Region</span>
-                <span className="text-sm text-muted-foreground">A specialized bounding mask focusing the analysis strictly on the fetal heart.</span>
-              </div>
-            </li>
-            <li className="flex items-start gap-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0" />
-              <div>
-                <span className="font-bold block mb-0.5">Frame Analysis</span>
-                <span className="text-sm text-muted-foreground">For videos, the AI breaks down the prediction frame-by-frame on a timeline.</span>
-              </div>
-            </li>
-          </ul>
-        </section>
       </div>
 
-      {/* AI Highlights Explained */}
-      <section className="p-8 bg-card border border-border rounded-3xl shadow-sm">
-        <div className="flex flex-col md:flex-row gap-8 items-center">
-          <div className="flex-1 space-y-4">
-            <h2 className="text-2xl font-bold tracking-tight">AI Highlights Explained</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              FetalSense AI uses Explainable AI (XAI) techniques to build trust in its predictions. 
-              The highlighted regions (often shown as heatmaps) represent the areas that most strongly influenced the model's final prediction.
-            </p>
-            <p className="text-sm font-semibold text-primary">
-              These highlights are strictly for interpretability. They do not represent a definitive anatomical localization or a clinical diagnosis.
-            </p>
-          </div>
-          <div className="w-full md:w-1/3 aspect-square bg-secondary/50 rounded-2xl flex items-center justify-center border border-border overflow-hidden relative group">
-            {/* Native CSS representation of a heatmap overlay instead of external image placeholder */}
-            <div className="absolute inset-0 bg-gradient-to-br from-secondary via-background to-secondary" />
-            <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 via-transparent to-red-500/30 mix-blend-multiply dark:mix-blend-screen" />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-28 h-28 bg-red-500/30 rounded-full blur-2xl" />
-            <div className="absolute top-1/3 left-1/3 w-16 h-16 bg-yellow-500/30 rounded-full blur-xl" />
-            
-            <div className="relative z-10 flex flex-col items-center gap-3">
-              <div className="w-12 h-12 bg-background/80 backdrop-blur-sm rounded-xl flex items-center justify-center border border-border shadow-sm">
-                <Activity className="w-6 h-6 text-primary" />
+      {/* Analysis Modalities */}
+      <div className="space-y-4">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          Analysis Capabilities
+        </h2>
+        
+        <div className="grid sm:grid-cols-3 gap-4">
+          {/* Heart */}
+          <Link
+            to="/analysis?mode=heart"
+            className="group p-5 bg-card border border-border rounded-lg hover:border-foreground/30 transition-colors flex flex-col justify-between"
+          >
+            <div className="space-y-2.5">
+              <div className="w-8 h-8 rounded-md border border-border flex items-center justify-center text-muted-foreground group-hover:text-foreground">
+                <Heart className="w-4 h-4 stroke-[1.5]" />
               </div>
-              <span className="text-xs font-bold uppercase tracking-wider text-foreground/80 bg-background/50 backdrop-blur-md px-3 py-1 rounded-full border border-border/50">
-                AI Focus Map
-              </span>
+              <h3 className="text-lg font-semibold text-foreground">Fetal Heart</h3>
+              <p className="text-[14px] text-muted-foreground leading-relaxed">
+                Standard 4-chamber view analysis for structural screening and congenital heart anomalies.
+              </p>
             </div>
-          </div>
-        </div>
-      </section>
+            <div className="mt-4 flex items-center gap-1 text-[13px] font-medium text-muted-foreground group-hover:text-foreground">
+              Analyze <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </div>
+          </Link>
 
-      {/* Important Notice */}
-      <section className="bg-amber-500/10 border border-amber-500/20 rounded-2xl p-6 flex gap-4">
-        <ShieldAlert className="w-6 h-6 text-amber-600 shrink-0 mt-0.5" />
-        <div>
-          <h4 className="font-bold text-amber-900 dark:text-amber-300 mb-1">Important Notice</h4>
-          <p className="text-sm text-amber-800/90 dark:text-amber-200/90 leading-relaxed">
-            FetalSense AI is a research prototype. Its outputs—including predictions, probabilities, and highlights—are provided for educational and interpretability purposes only. They have not been cleared by regulatory authorities and do not constitute a clinically validated diagnosis.
+          {/* Brain */}
+          <Link
+            to="/analysis?mode=brain"
+            className="group p-5 bg-card border border-border rounded-lg hover:border-foreground/30 transition-colors flex flex-col justify-between"
+          >
+            <div className="space-y-2.5">
+              <div className="w-8 h-8 rounded-md border border-border flex items-center justify-center text-muted-foreground group-hover:text-foreground">
+                <Brain className="w-4 h-4 stroke-[1.5]" />
+              </div>
+              <h3 className="text-lg font-semibold text-foreground">Fetal Brain</h3>
+              <p className="text-[14px] text-muted-foreground leading-relaxed">
+                Automatic anatomical plane classification and cranial morphology assessment.
+              </p>
+            </div>
+            <div className="mt-4 flex items-center gap-1 text-[13px] font-medium text-muted-foreground group-hover:text-foreground">
+              Analyze <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </div>
+          </Link>
+
+          {/* Video */}
+          <Link
+            to="/analysis?mode=video"
+            className="group p-5 bg-card border border-border rounded-lg hover:border-foreground/30 transition-colors flex flex-col justify-between"
+          >
+            <div className="space-y-2.5">
+              <div className="w-8 h-8 rounded-md border border-border flex items-center justify-center text-muted-foreground group-hover:text-foreground">
+                <Film className="w-4 h-4 stroke-[1.5]" />
+              </div>
+              <h3 className="text-lg font-semibold text-foreground">Cardiac Video</h3>
+              <p className="text-[14px] text-muted-foreground leading-relaxed">
+                Multi-frame cine analysis aggregating temporal cardiac cycles into a unified confidence metric.
+              </p>
+            </div>
+            <div className="mt-4 flex items-center gap-1 text-[13px] font-medium text-muted-foreground group-hover:text-foreground">
+              Analyze <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            </div>
+          </Link>
+        </div>
+      </div>
+
+      {/* Explanations & AI Highlights */}
+      <div className="space-y-4">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          Explainable AI (Grad-CAM)
+        </h2>
+        <div className="p-5 bg-card border border-border rounded-lg space-y-3">
+          <div className="flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-muted-foreground" />
+            <h3 className="text-lg font-semibold text-foreground">Understanding AI Highlights</h3>
+          </div>
+          <p className="text-[14.5px] text-muted-foreground leading-relaxed">
+            AI Highlights utilize gradient-weighted class activation mapping (Grad-CAM) to visualize the acoustic regions that contributed most to the model prediction. High activation areas illustrate the model's visual focus, serving as an interpretability aid rather than a definitive anatomical pathology contour.
           </p>
         </div>
-      </section>
+      </div>
 
+      {/* Input Guidance & Interpretation */}
+      <div className="grid sm:grid-cols-2 gap-4">
+        {/* Suitable Inputs */}
+        <div className="p-5 bg-card border border-border rounded-lg space-y-3">
+          <div className="flex items-center gap-2">
+            <UploadCloud className="w-4 h-4 text-muted-foreground" />
+            <h3 className="text-lg font-semibold text-foreground">Suitable Inputs</h3>
+          </div>
+          <ul className="text-[14px] text-muted-foreground space-y-2 leading-relaxed">
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Images:</strong> Standard PNG or JPG ultrasound scans with clear view orientation (e.g. 4-chamber heart or transventricular brain).</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Videos:</strong> MP4 format with steady cine playback capturing at least one complete systolic-diastolic cycle.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Avoid:</strong> Heavy motion blur, cropped anatomy, or excessive diagnostic calipers overlaying regions of interest.</span>
+            </li>
+          </ul>
+        </div>
+
+        {/* Responsible Interpretation */}
+        <div className="p-5 bg-card border border-border rounded-lg space-y-3">
+          <div className="flex items-center gap-2">
+            <Scale className="w-4 h-4 text-muted-foreground" />
+            <h3 className="text-lg font-semibold text-foreground">Interpreting AI Confidence</h3>
+          </div>
+          <ul className="text-[14px] text-muted-foreground space-y-2 leading-relaxed">
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Confidence Value:</strong> Represents model certainty on the trained dataset, not the biological severity of a condition.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Uncertain Outcomes:</strong> Scans falling within borderline decision boundaries are flagged for manual clinical review.</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="text-foreground">·</span>
+              <span><strong>Research Scope:</strong> This prototype is intended strictly to aid workflow exploration and research.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Research Disclaimer */}
+      <p className="text-xs text-muted-foreground/80 text-center">
+        FetalSense AI is a research prototype. Its outputs are not clinically validated diagnoses.
+      </p>
     </motion.div>
   )
 }

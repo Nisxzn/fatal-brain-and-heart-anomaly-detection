@@ -1,5 +1,6 @@
 import type { AnalysisResult } from "@/lib/mock/results"
-import { Sparkles, CheckCircle2, AlertTriangle, HelpCircle } from "lucide-react"
+import { CheckCircle2, AlertTriangle, HelpCircle } from "lucide-react"
+import { cn } from "@/lib/utils"
 
 interface MainResultCardProps {
   result: AnalysisResult
@@ -21,7 +22,6 @@ export function MainResultCard({ result, showProbabilityDistribution = true }: M
     isAbnormal = predictionText === "Abnormal"
     confidenceVal = Number(result.abnormalityConfidence ?? result.probability ?? 0)
   } else {
-    // Heart image or video
     const rawPred = result.prediction
     if (rawPred === "CHD" || rawPred === "Abnormal") {
       predictionText = "CHD"
@@ -46,7 +46,6 @@ export function MainResultCard({ result, showProbabilityDistribution = true }: M
 
   const confidenceFormatted = `${confidenceVal.toFixed(1)}%`
 
-  // Calculate Normal vs CHD (or Normal vs Abnormal) probabilities
   let normalProb = 0
   let abnormalProb = 0
 
@@ -78,128 +77,82 @@ export function MainResultCard({ result, showProbabilityDistribution = true }: M
     }
   }
 
-  // Format to 1 decimal place
   const normalFormatted = Number(normalProb.toFixed(1))
   const abnormalFormatted = Number((100 - normalFormatted).toFixed(1))
 
-  // Color tokens:
-  let statusBadgeBg = "bg-primary/10 text-primary border-primary/20"
-  let predictionColor = "text-foreground"
-  let iconBg = "bg-primary/20 text-primary"
-  let StatusIcon = HelpCircle
+  const StatusIcon = isNormal ? CheckCircle2 : isAbnormal ? AlertTriangle : HelpCircle
 
-  if (isNormal) {
-    statusBadgeBg = "bg-status-normal/10 text-status-normal border-status-normal/20"
-    predictionColor = "text-status-normal"
-    iconBg = "bg-status-normal/20 text-status-normal"
-    StatusIcon = CheckCircle2
-  } else if (isAbnormal) {
-    statusBadgeBg = "bg-status-abnormal/10 text-status-abnormal border-status-abnormal/20"
-    predictionColor = "text-status-abnormal"
-    iconBg = "bg-status-abnormal/20 text-status-abnormal"
-    StatusIcon = AlertTriangle
-  }
+  const statusColor = isNormal
+    ? "text-status-normal"
+    : isAbnormal
+    ? "text-status-abnormal"
+    : "text-muted-foreground"
+
+  const badgeLabel = isNormal
+    ? (isBrain ? "Normal morphology" : "Normal findings")
+    : isAbnormal
+    ? (isBrain ? "Abnormal morphology" : "CHD detected")
+    : "Inconclusive"
 
   return (
-    <div className="w-full bg-card border border-border rounded-[22px] shadow-sm hover:shadow-md transition-all duration-300 p-6 md:p-8 relative overflow-hidden">
-      {/* Top ambient color glow */}
-      <div 
-        className={`absolute -top-24 -right-24 w-60 h-60 rounded-full blur-3xl opacity-15 pointer-events-none ${
-          isNormal ? 'bg-status-normal' : isAbnormal ? 'bg-status-abnormal' : 'bg-primary'
-        }`} 
-      />
-
-      {/* Main Prediction & Confidence Top Row */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 relative z-10">
-        {/* Left: Classification & Badge */}
-        <div className="space-y-3">
-          <div className="flex items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold tracking-wide border bg-secondary text-secondary-foreground border-border">
-              <Sparkles className="w-3.5 h-3.5 text-primary" />
-              AI-assisted result
-            </span>
-            <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border ${statusBadgeBg}`}>
-              <StatusIcon className="w-3 h-3" />
-              {isNormal ? "Standard Findings" : isAbnormal ? (isBrain ? "Abnormal Morphology" : "Congenital Heart Defect") : "Inconclusive"}
-            </span>
+    <div className="w-full bg-card border border-border rounded-lg p-6 space-y-6">
+      {/* Result row */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        {/* Left: prediction */}
+        <div className="space-y-2">
+          <div className={cn("inline-flex items-center gap-1.5 text-xs font-medium", statusColor)}>
+            <StatusIcon className="w-3.5 h-3.5" />
+            {badgeLabel}
           </div>
-
-          <div>
-            <p className="text-xs uppercase tracking-widest font-semibold text-muted-foreground mb-1">
-              Primary Assessment
-            </p>
-            <div className="flex items-center gap-3">
-              <div className={`p-2 rounded-xl shrink-0 ${iconBg}`}>
-                <StatusIcon className="w-6 h-6 md:w-7 md:h-7" />
-              </div>
-              <h1 className={`text-3xl md:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-none ${predictionColor}`}>
-                {predictionText === "CHD" ? "CHD Detected" : predictionText}
-              </h1>
-            </div>
-          </div>
+          <h2 className={cn("text-3xl sm:text-4xl font-bold tracking-tight", statusColor)}>
+            {predictionText === "CHD" ? "CHD Detected" : predictionText}
+          </h2>
+          <p className="text-xs text-muted-foreground leading-relaxed max-w-sm">
+            {isNormal
+              ? "The model found no signs consistent with structural abnormality in this image."
+              : isAbnormal
+              ? "The model identified patterns consistent with structural abnormality. Review with a qualified clinician."
+              : "The model could not reach a confident conclusion. Consider repeating with a clearer image."}
+          </p>
         </div>
 
-        {/* Right: Prominent Confidence Metric */}
-        <div className="flex flex-col md:items-end md:text-right pt-4 md:pt-0 border-t md:border-t-0 border-border">
-          <p className="text-xs uppercase tracking-widest font-semibold text-muted-foreground mb-1">
-            Model Confidence
+        {/* Right: confidence */}
+        <div className="sm:text-right space-y-1 sm:shrink-0">
+          <p className="text-xs text-muted-foreground uppercase tracking-wider font-medium">AI Confidence</p>
+          <p className="text-4xl font-bold tabular-nums tracking-tight text-foreground">
+            {confidenceFormatted}
           </p>
-          <div className="flex items-baseline md:justify-end gap-1.5">
-            <span className="text-4xl md:text-5xl font-black tracking-tight text-foreground tabular-nums">
-              {confidenceFormatted}
-            </span>
-          </div>
-          <p className="text-xs text-muted-foreground mt-1 max-w-[220px]">
-            Statistical confidence computed across neural feature representations
-          </p>
+          <p className="text-xs text-muted-foreground">Decision threshold: 50.0%</p>
         </div>
       </div>
 
-      {/* Normal vs CHD / Abnormal Probability Bars */}
+      {/* Probability distribution */}
       {showProbabilityDistribution && (
-        <div className="mt-7 pt-6 border-t border-border">
-          <div className="flex items-center justify-between mb-3">
-            <span className="text-xs uppercase tracking-wider font-semibold text-muted-foreground">
-              Probability Distribution
-            </span>
-            <span className="text-[11px] font-medium text-muted-foreground">
-              Decision Threshold: 50.0%
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {/* Normal Probability Bar */}
-            <div className="p-3.5 rounded-xl bg-secondary/30 border border-border/60">
-              <div className="flex justify-between items-center text-xs font-semibold mb-2">
-                <span className="flex items-center gap-1.5 text-foreground">
-                  <span className="w-2 h-2 rounded-full bg-status-normal" />
-                  Normal Probability
-                </span>
-                <span className="font-mono text-status-normal tabular-nums text-sm font-bold">
-                  {normalFormatted.toFixed(1)}%
-                </span>
+        <div className="pt-4 border-t border-border space-y-3">
+          <p className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Probability Distribution</p>
+          <div className="space-y-2.5">
+            {/* Normal bar */}
+            <div className="space-y-1">
+              <div className="flex justify-between text-xs font-medium">
+                <span className="text-muted-foreground">Normal</span>
+                <span className="tabular-nums text-status-normal font-semibold">{normalFormatted.toFixed(1)}%</span>
               </div>
-              <div className="h-2 w-full bg-secondary rounded-full overflow-hidden border border-border/20">
-                <div 
+              <div className="h-1 w-full bg-secondary rounded-full overflow-hidden">
+                <div
                   className="h-full bg-status-normal rounded-full transition-all duration-700"
                   style={{ width: `${Math.min(100, Math.max(0, normalFormatted))}%` }}
                 />
               </div>
             </div>
 
-            {/* CHD / Abnormal Probability Bar */}
-            <div className="p-3.5 rounded-xl bg-secondary/30 border border-border/60">
-              <div className="flex justify-between items-center text-xs font-semibold mb-2">
-                <span className="flex items-center gap-1.5 text-foreground">
-                  <span className="w-2 h-2 rounded-full bg-status-abnormal" />
-                  {isBrain ? "Abnormal Probability" : "CHD Probability"}
-                </span>
-                <span className="font-mono text-status-abnormal tabular-nums text-sm font-bold">
-                  {abnormalFormatted.toFixed(1)}%
-                </span>
+            {/* Abnormal bar */}
+            <div className="space-y-1">
+              <div className="flex justify-between text-xs font-medium">
+                <span className="text-muted-foreground">{isBrain ? "Abnormal" : "CHD"}</span>
+                <span className="tabular-nums text-status-abnormal font-semibold">{abnormalFormatted.toFixed(1)}%</span>
               </div>
-              <div className="h-2 w-full bg-secondary rounded-full overflow-hidden border border-border/20">
-                <div 
+              <div className="h-1 w-full bg-secondary rounded-full overflow-hidden">
+                <div
                   className="h-full bg-status-abnormal rounded-full transition-all duration-700"
                   style={{ width: `${Math.min(100, Math.max(0, abnormalFormatted))}%` }}
                 />
@@ -211,4 +164,3 @@ export function MainResultCard({ result, showProbabilityDistribution = true }: M
     </div>
   )
 }
-

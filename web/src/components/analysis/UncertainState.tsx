@@ -8,19 +8,19 @@ interface UncertainStateProps {
 
 export function UncertainState({ onRetry }: UncertainStateProps) {
   return (
-    <div className="flex flex-col items-center justify-center py-20 w-full max-w-2xl mx-auto text-center bg-white rounded-[24px] border border-slate-200 shadow-[0_10px_40px_rgba(15,23,42,0.04)]">
-      <div className="w-16 h-16 rounded-full bg-amber-50 text-amber-500 flex items-center justify-center mb-6">
-        <AlertCircle className="h-8 w-8" />
+    <div className="flex flex-col items-center justify-center py-16 px-6 w-full max-w-xl mx-auto text-center bg-card rounded-lg border border-border">
+      <div className="w-10 h-10 rounded-md bg-secondary text-muted-foreground flex items-center justify-center mb-4">
+        <AlertCircle className="h-5 w-5 stroke-[1.5]" />
       </div>
       
-      <h2 className="text-3xl font-bold tracking-tight text-slate-900 mb-3">Analysis requires review</h2>
-      <p className="text-slate-500 text-lg mb-10">
-        The model could not confidently complete this analysis.
+      <h2 className="text-base font-semibold tracking-tight text-foreground mb-1.5">Analysis requires review</h2>
+      <p className="text-xs text-muted-foreground mb-6 max-w-sm">
+        The model could not confidently complete this analysis. Try submitting a clearer image or another plane.
       </p>
 
-      <div className="flex gap-4">
-        <Button onClick={onRetry} className="bg-slate-900 hover:bg-slate-800 text-white rounded-xl px-6 h-12 shadow-sm transition-all hover:-translate-y-0.5">
-          <FileWarning className="h-4 w-4 mr-2" /> Try Another File
+      <div className="flex gap-2">
+        <Button onClick={onRetry} size="sm" className="rounded-md h-8 text-xs font-medium">
+          <FileWarning className="h-3.5 w-3.5 mr-1.5" /> Try Another File
         </Button>
       </div>
     </div>

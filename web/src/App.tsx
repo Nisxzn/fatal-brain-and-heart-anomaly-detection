@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom"
+import { BrowserRouter, Routes, Route } from "react-router-dom"
 import { ThemeProvider } from "./components/theme-provider"
 import { SettingsProvider, useSettings } from "./context/settings-context"
 import { MotionConfig } from "framer-motion"
@@ -31,7 +31,7 @@ export default function App() {
           <BrowserRouter>
             <Routes>
               <Route path="/" element={<AppShell />}>
-                <Route index element={<Navigate to="/dashboard" replace />} />
+                <Route index element={<Dashboard />} />
                 <Route path="dashboard" element={<Dashboard />} />
                 <Route path="analysis" element={<Analysis />} />
                 <Route path="results" element={<Results />} />

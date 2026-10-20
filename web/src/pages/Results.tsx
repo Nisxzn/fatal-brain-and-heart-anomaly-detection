@@ -87,8 +87,7 @@ export function Results() {
             title="Analysis Results" 
             description="View detailed AI predictions, confidence metrics, and explainability visualizations."
             breadcrumbs={[
-              { label: "Dashboard", href: "/dashboard" },
-              { label: "Analysis", href: "/analysis" },
+              { label: "New Analysis", href: "/analysis" },
               { label: "Results" }
             ]}
           />
@@ -148,9 +147,8 @@ export function Results() {
 
         <ResultHeader result={result} />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full animate-in fade-in duration-300">
-          
-          {/* HERO RESULT */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 w-full">
+          {/* PRIMARY RESULT */}
           <div className="col-span-1 lg:col-span-12">
             {isVideo ? (
               <VideoAnalysisCard
@@ -166,24 +164,30 @@ export function Results() {
             )}
           </div>
 
-          {/* TWO-COLUMN GRID */}
-          <div className="col-span-1 lg:col-span-8 flex flex-col gap-6">
-            {!isVideo && (
-              <ImageViewer 
-                originalUrl={result.base64Image}
-                aiHighlightsUrl={result.base64GradCam}
-                cardiacRegionUrl={result.base64Overlay || result.base64Mask}
-                isBrain={isBrain}
-                defaultTab={settings.showAiHighlightsAutomatically ? "highlights" : "original"}
-              />
-            )}
-          </div>
+          {/* MAIN VISUAL GRID: ~65% VIEWER (8 cols) & ~35% SUMMARY (4 cols) */}
+          {!isVideo ? (
+            <>
+              <div className="col-span-1 lg:col-span-8 flex flex-col gap-6">
+                <ImageViewer 
+                  originalUrl={result.base64Image}
+                  aiHighlightsUrl={result.base64GradCam}
+                  cardiacRegionUrl={result.base64Overlay || result.base64Mask}
+                  isBrain={isBrain}
+                  defaultTab={settings.showAiHighlightsAutomatically ? "highlights" : "original"}
+                />
+              </div>
 
-          <div className="col-span-1 lg:col-span-4 flex flex-col gap-6">
-            <AnalysisSummaryCard result={result} />
-          </div>
+              <div className="col-span-1 lg:col-span-4 flex flex-col gap-6">
+                <AnalysisSummaryCard result={result} />
+              </div>
+            </>
+          ) : (
+            <div className="col-span-1 lg:col-span-12">
+              <AnalysisSummaryCard result={result} />
+            </div>
+          )}
 
-          {/* AI EXPLANATION */}
+          {/* EXPLAINABLE AI */}
           <div className="col-span-1 lg:col-span-12">
             <AiExplanationCard result={result} />
           </div>
@@ -197,19 +201,20 @@ export function Results() {
         </div>
 
         {/* Action Bar / Disclaimer */}
-        <div className="pt-6 pb-2 border-t border-border/50 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pt-6 pb-2 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
           <Button
             variant="outline"
+            size="sm"
             onClick={() => navigate(`/report/${result.id}`)}
-            className="font-medium px-4 py-2.5 rounded-xl gap-2 w-full sm:w-auto"
+            className="h-8 rounded-md gap-2 w-full sm:w-auto font-medium"
           >
-            <FileText className="w-4 h-4 text-muted-foreground" />
+            <FileText className="w-3.5 h-3.5 text-muted-foreground" />
             Analysis Report
           </Button>
 
-          <div className="flex items-center gap-2 text-xs text-muted-foreground text-center sm:text-right">
-            <span>FetalSense AI is a research prototype. Its outputs are not clinically validated diagnoses.</span>
-          </div>
+          <span>
+            FetalSense AI is a research prototype. Its outputs are not clinically validated diagnoses.
+          </span>
         </div>
       </div>
     </motion.div>

@@ -1,7 +1,6 @@
-import { Upload, FileVideo, Image as ImageIcon, ArrowRight } from "lucide-react"
+import { Upload, FileVideo, Image as ImageIcon } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useState } from "react"
-import { motion } from "framer-motion"
 
 interface UploadZoneProps {
   onFileSelect: (file: File) => void
@@ -36,73 +35,89 @@ export function UploadZone({ onFileSelect, onMockSelect }: UploadZoneProps) {
   }
 
   return (
-    <div className="flex flex-col items-center">
-      <motion.div 
-        whileHover={{ scale: 1.01 }} 
-        transition={{ duration: 0.2 }}
-        className="w-full max-w-2xl"
+    <div className="flex flex-col items-center gap-6 w-full">
+      {/* Upload area */}
+      <div
+        className={`w-full border-2 border-dashed rounded-xl transition-all duration-200 ${
+          isDragging
+            ? "border-foreground/50 bg-secondary/50 scale-[1.005]"
+            : "border-border/90 bg-card hover:border-foreground/30 hover:bg-secondary/20 shadow-xs"
+        }`}
+        onDragOver={handleDragOver}
+        onDragLeave={handleDragLeave}
+        onDrop={handleDrop}
       >
-        <div 
-          className={`relative overflow-hidden bg-card rounded-[24px] border ${
-            isDragging ? "border-primary ring-4 ring-primary/10" : "border-border"
-          } shadow-sm transition-all duration-300 hover:shadow-md`}
-          onDragOver={handleDragOver}
-          onDragLeave={handleDragLeave}
-          onDrop={handleDrop}
-        >
-          {/* Subtle hover glow */}
-          <div className="absolute inset-0 opacity-0 hover:opacity-100 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 to-transparent transition-opacity duration-500 pointer-events-none" />
-          
-          <div className="flex flex-col items-center justify-center py-12 px-6 text-center relative z-10">
-            <div className={`w-16 h-16 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 ${
-              isDragging ? "bg-primary/20 text-primary scale-110" : "bg-secondary text-secondary-foreground"
-            }`}>
-              <Upload className="w-8 h-8" />
-            </div>
-            
-            <h3 className="text-2xl font-bold tracking-tight text-foreground mb-2">
-              {isDragging ? "Drop to upload" : "Drop your file here"}
-            </h3>
-            
-            <p className="text-muted-foreground mb-6 text-lg">
-              or browse from your computer
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 items-center">
-              <Button size="lg" className="rounded-xl h-12 px-8 shadow-sm transition-all hover:-translate-y-0.5" onClick={() => document.getElementById("file-upload")?.click()}>
-                Browse Files <ArrowRight className="w-4 h-4 ml-2" />
-              </Button>
-              <input 
-                id="file-upload" 
-                type="file" 
-                className="hidden" 
-                accept="image/png, image/jpeg, image/jpg, video/mp4" 
-                onChange={handleFileInput} 
-              />
-            </div>
+        <div className="flex flex-col items-center justify-center py-12 sm:py-14 px-6 text-center">
+          <div className={`w-12 h-12 rounded-xl border flex items-center justify-center mb-4 transition-all ${
+            isDragging ? "border-foreground/40 bg-foreground/10 text-foreground scale-105" : "border-border bg-secondary/40 text-muted-foreground"
+          }`}>
+            <Upload className="w-6 h-6 stroke-[1.75]" />
+          </div>
 
-            <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-muted-foreground font-medium">
-              <div className="flex items-center gap-2"><ImageIcon className="h-4 w-4" /> PNG, JPG, JPEG</div>
-              <div className="flex items-center gap-2"><FileVideo className="h-4 w-4" /> MP4 Video</div>
-            </div>
+          <p className="text-base sm:text-lg font-semibold text-foreground mb-1">
+            {isDragging ? "Drop file to upload" : "Drag and drop your file"}
+          </p>
+          <p className="text-xs sm:text-sm text-muted-foreground mb-5">
+            or click to browse from your device
+          </p>
+
+          <Button
+            size="sm"
+            variant="outline"
+            className="rounded-lg h-9 sm:h-10 px-5 text-sm font-medium shadow-xs hover:bg-secondary hover:text-foreground transition-all cursor-pointer"
+            onClick={() => document.getElementById("file-upload")?.click()}
+          >
+            Browse Files
+          </Button>
+
+          <input
+            id="file-upload"
+            type="file"
+            className="hidden"
+            accept="image/png, image/jpeg, image/jpg, video/mp4"
+            onChange={handleFileInput}
+          />
+
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs text-muted-foreground">
+            <span className="flex items-center gap-1.5">
+              <ImageIcon className="h-3.5 w-3.5" />
+              PNG, JPG, JPEG
+            </span>
+            <span className="text-border">·</span>
+            <span className="flex items-center gap-1.5">
+              <FileVideo className="h-3.5 w-3.5" />
+              MP4 Video
+            </span>
+            <span className="text-border">·</span>
+            <span>Max 500 MB</span>
           </div>
         </div>
-      </motion.div>
+      </div>
 
-      <div className="mt-12 flex flex-col items-center gap-4">
-        <div className="flex gap-4">
-          <button onClick={() => onMockSelect("heart")} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            Try Cardiac Image
-          </button>
-          <span className="text-muted-foreground/30">•</span>
-          <button onClick={() => onMockSelect("brain")} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            Try Brain Image
-          </button>
-          <span className="text-muted-foreground/30">•</span>
-          <button onClick={() => onMockSelect("video")} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-            Try Cardiac Video
-          </button>
-        </div>
+      {/* Demo samples */}
+      <div className="flex flex-wrap items-center justify-center gap-2 text-xs sm:text-[13px] text-muted-foreground">
+        <span>Try with a sample:</span>
+        <button
+          type="button"
+          onClick={() => onMockSelect("heart")}
+          className="px-2.5 py-1 rounded-md border border-border bg-secondary/40 hover:bg-secondary text-foreground text-xs font-medium transition-colors cursor-pointer"
+        >
+          Cardiac image
+        </button>
+        <button
+          type="button"
+          onClick={() => onMockSelect("brain")}
+          className="px-2.5 py-1 rounded-md border border-border bg-secondary/40 hover:bg-secondary text-foreground text-xs font-medium transition-colors cursor-pointer"
+        >
+          Brain image
+        </button>
+        <button
+          type="button"
+          onClick={() => onMockSelect("video")}
+          className="px-2.5 py-1 rounded-md border border-border bg-secondary/40 hover:bg-secondary text-foreground text-xs font-medium transition-colors cursor-pointer"
+        >
+          Cardiac video
+        </button>
       </div>
     </div>
   )
